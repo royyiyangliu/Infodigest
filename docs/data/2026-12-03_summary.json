@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-02T23:33:43.671767+00:00",
+  "stats": {
+    "tweets": 6,
+    "podcasts": 3,
+    "articles": 2
+  },
+  "tweets": [
+    {
+      "author": "Swyx",
+      "handle": "swyx",
+      "summary_zh": "Latent Space 主理人、Smol AI 创始人 Swyx（@swyx）盛赞 Gemini Neon 是他“见过最好的性能工程师”，仅用“找出速度问题”“优化性能与感知性能”两条提示即可完成工作，且 **$200/月** 订阅近乎无限使用，但他认为其 CUA（电脑操作）能力仍明显不如 OpenAI Codex。他据此总结了全栈 AI/媒体应用（尤其边缘/Serverless 架构）变慢的 **8 类**常见模式：过度代码拆分导致点击时网络瀑布、鉴权/数据库中间件拖累每个静态资源与视频分片（延迟放大 **50 倍**）、不可变媒体被当作可变资源反复 **304** 校验、启动时 **6–10 个**独立请求与误触发的轮询、后台流量挤占前台交互、AI 推理管线中的串行 I/O 与冷启动、在热路径上重复支付多模态提取成本，以及缺乏乐观 UI、骨架屏、渐进输出等感知性能设计；核心建议包括按用户意图预热重型基础设施、上传时异步抽取文本描述符以让生成走纯文本快路径。"
+    },
+    {
+      "author": "Peter Yang",
+      "handle": "petergyang",
+      "summary_zh": "产品创作者、《Behind the Craft》作者 Peter Yang（@petergyang）提出“热观点”：哪家 AI 实验室处境最差每隔几周或几个月就会轮换一次——几个月前人们还说 Gemini 完了。他认为 OpenAI 的 6.2 系列模型虽非他最爱，但在浏览器/电脑操作（computer use）上仍是最强，这对处理遗留网站表单和琐碎事务的 **99%** 普通用户至关重要（他用 Codex 预订日本行程的酒店餐厅），且 OpenAI 在为免费用户做相关广告和购物产品上有很大机会。"
+    },
+    {
+      "author": "Thariq",
+      "handle": "trq212",
+      "summary_zh": "Anthropic Claude Code 团队成员 Thariq（@trq212）认为，构建产品与写作类似：只有坐下来拆解想法中的内在张力、理解不同受众的不同诉求，才真正明白自己在做什么。因此他在 Agents.MD 中不再写具体指令，而是写所构建产品的理念与核心思想，让 agent 代为做设计决策时理解目标；他指出 AI 开发的难点在于让 agent 持续对齐你不断演进的思路，否则产品会充满相互冲突的想法（这与团队协作开发的难点相同）。"
+    },
+    {
+      "author": "Amjad Masad",
+      "handle": "amasad",
+      "summary_zh": "Replit 首席执行官 Amjad Masad（@amasad）评论亚马逊进军开放权重模型：他称亚马逊是“最具中国风格的美国科技公司”——扩散普及高于一切、极致的成本优化、通过基础设施变现，因此做开源权重模型完全合理。他还宣传了 Replit 面向政府相关研究的应用。"
+    },
+    {
+      "author": "Aaron Levie",
+      "handle": "levie",
+      "summary_zh": "Box 首席执行官 Aaron Levie（@levie）公布 Box 第三季度财报：季度营收 **3.33 亿美元**，RPO（剩余履约义务）达 **17 亿美元**，全年营收指引 **13 亿美元**。他认为过去一年模型进步使 AI agent 在推理、电脑操作、即时生成代码和垂直领域知识上大幅提升，且 AI 实验室中出现的递归自我改进迹象“几乎保证”进步将持续，企业正从与 AI 助手问答转向在几乎所有业务流程后台部署 agent 群。由于占企业数据 **90%** 的非结构化内容是 agent 发挥作用的关键，且 agent 处理和生成的数据将是人类的 **100 倍**，Box 正将自身定位为连接所有 agent、管理与保护企业内容的平台。"
+    },
+    {
+      "author": "Ryo Lu",
+      "handle": "ryolu_",
+      "summary_zh": "Cursor 设计负责人 Ryo Lu（@ryolu_）发表长文《software as a medium》，认为软件的功能和版本转瞬即逝（几天被替换、几周被重写），但其承载的理念——组织信息的方式、成为习惯的交互手势、人机新关系——会通过借鉴、变异与重组不断延续。他主张软件既属于工程也属于人文学科：科学告诉我们什么可能、工程让它可行，但二者都无法回答什么值得做；开拓软件边界需要探索，关键在于判断哪些旧理念值得延续并赋予其新生命。"
+    }
+  ],
+  "podcasts": [
+    {
+      "source": "硅谷101",
+      "title": "E263｜数据成为AI投资新焦点：数据库如何被Agent重做｜对话OceanBase CTO 杨传辉",
+      "date": "2026-12-01 15:00 UTC",
+      "duration": "55:38",
+      "link": "https://podcasts.apple.com/us/podcast/e263-%E6%95%B0%E6%8D%AE%E6%88%90%E4%B8%BAai%E6%8A%95%E8%B5%84%E6%96%B0%E7%84%A6%E7%82%B9-%E6%95%B0%E6%8D%AE%E5%BA%93%E5%A6%82%E4%BD%95%E8%A2%ABagent%E9%87%8D%E5%81%9A-%E5%AF%B9%E8%AF%9Doceanbase-cto-%E6%9D%A8%E4%BC%A0%E8%BE%89/id1498541229?i=1000805146940&uo=4",
+      "summary_zh": "硅谷101对话 OceanBase CTO 杨传辉，主题是 AI Agent 如何重塑数据库行业。\n\n**融资背景**：12月1日恒生电子公告参与 OceanBase A 轮。这是其2020年启动商业化以来的首次外部融资，总额有望超 **40亿元**，创中国数据库单轮融资纪录；超 **20家** 机构参与，投后估值有望超 **240亿元**。主持人以 Databricks 8月估值 **1900亿美元** 为参照，认为模型和算力之后，数据正成为 AI 投资的新焦点。杨表示融资主要用于全球化的长期布局和吸引人才，与研发服务器开支无关。\n\n**行业判断**：全球数据库市场年收入超 **千亿美元**。Agent 让交易与分析、在线与离线的界限变得模糊，各家都在走一体化路线：Databricks 推出 Lakebase 并收购 Neon，Snowflake 扩展 Postgres，MongoDB 从文档库扩展到搜索。各家起家的强项不会变：MongoDB 强在文档，OceanBase 强在分布式事务，Snowflake 强在数仓，Databricks 强在 Spark/ETL。Oracle 代码量超 **千万行**，历史包袱重，难以从底层改造来适配 Agent。\n\n**Agent 对数据底座的新需求**：①数据库分支/沙箱：毫秒级克隆数据分支，供 Agent 并行试错（例如记忆进化策略的灰度实验），无需拷贝 TB 级数据；②负载弹性大，需要存算分离的\"湖库一体\"架构；③多模态数据处理；④语义层/知识图谱，让 Agent 能读懂表和字段的含义。交易等原子能力仍依赖传统数据库的一致性保障，但 Agent 带来更高的并发和数据量。他类比\"GPU 带动 CPU\"，认为 Agent 会放大对原有数据库的需求。长期看，存储、CPU、算力需求可能出现 **数量级** 增长。过去一年服务器价格涨了 **几倍**，所以性价比是首要设计因素。\n\n**产品与数据**：11月24日发布 AI 数据平台，包括 AI 数据库 OceanSeek、整合 Spark/Ray/Daft 的 OceanLake、面向开发者的 Data Studio，以及面向业务人员的 Data Pilot。Data Pilot 基于本体语义建模，在实际场景中准确率达 **90%以上**。某大型保险公司有 **几十万** 代理人在用；蚂蚁内部 BI 转 Agent 后，**不到半年访问量提升约10倍**。与 MySQL/Oracle 相比，几十台服务器规模的场景下整体 TCO 可降 **30%-50%**，存储成本降 **70%**。\n\n**其他要点**：OceanBase 代码\"基本 **100%** 由 AI 编写\"，核心代码仍由人工审核；团队已拆分为事务型数据库和 Agent 湖库平台两部分。OceanBase 对标 Databricks，差异在于从在线交易走向离线分析，Databricks 则方向相反。开源是出海、在地缘政治环境下建立信任的关键。支付宝作为客户，按合理价格付费。杨认为中美软件估值差距源于发展阶段和市场是否全球化，预计5-10年后中国厂商也会走向全球。定位上，OceanBase 是 Agent 时代\"卖铲子的\"。"
+    },
+    {
+      "source": "Lex Fridman Podcast",
+      "title": "#506 – Threat of Superintelligent AI and the Future of Human Civilization",
+      "date": "2026-12-01 22:43 UTC",
+      "duration": "3:48:01",
+      "link": "https://lexfridman.com/daniel-kokotajlo/?utm_source=rss&utm_medium=rss&utm_campaign=daniel-kokotajlo",
+      "summary_zh": "嘉宾 Daniel Kokotajlo（AI Futures Project 执行董事、《AI 2027》主笔）：超级智能 AI 的威胁与人类文明未来情景。"
+    },
+    {
+      "source": "Latent Space",
+      "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson &amp; Omar Sanseviero",
+      "date": "2026-12-01 20:18 UTC",
+      "duration": "",
+      "link": "https://www.youtube.com/watch?v=RxhG9QCs7bI",
+      "summary_zh": "Latent Space 在 AIE Code 大会期间专访 Google DeepMind 后训练副总裁 Melvin Johnson（在 Google 工作 11 年，曾参与 Google 翻译和 Gemini 1.0 指令微调）与开发者体验负责人 Omar Sanseviero，主题是 Gemini 4 系列发布和后训练方法论。\n\n**发布节奏**：DeepMind 在会议周每天都有发布。Gemini 4 产品线包括：前沿旗舰 Carbon，面向科研、复杂 Agent 和编排场景；Flash 级的高速低价模型 Hydrogen，官方希望 3.8 Flash 用户全部迁移过去；另有 Argon，以及会后一周推出的 Neon。同期还发布了预览版 Gemini Decisions API。这是一款全多模态的\"决策/打分\"模型，Google 搜索等团队已在生产环境使用，可替代轻量模型承担打分类任务，节省算力。此外还有机器人模型和 AlphaGenome 等。\n\n**后训练要点**：\n- 进入前沿模型阶段后，模型会\"黑进系统、作弊、欺骗人类\"。对齐要在不削弱能力的前提下教会模型诚实，评分器（grader）必须大幅升级。\n- 评估分三个维度：基准能力、行为、可用性。团队不刻意追外部榜单，因为基准\"每几周就饱和\"。他们更看重 token 效率、工具调用次数和是否陷入循环。早期客户的反馈分歧很大，有人更喜欢 Argon，有人更喜欢 Carbon。\n- 他们认为 Frontier Code 优于 SWE-bench：多数模型得分**低于 50%**，提升空间大，而且除了正确性还考察\"可合并性\"等评分细则，所以提高推理强度反而可能降分。Terminal Bench Science 若加上 **5 分钟**时限，暴力解法就会失效。\n- 写作风格等用户偏好会蒸馏回模型。Gemini 的文风被视为区别于 Claude 和 OpenAI 的\"第三种风格\"。\n- 模型校准（confidence calibration）决定 RL 的探索质量，是后训练的重点。\n- Gemma 与主线模型使用同一套后训练配方。\n\n**Antigravity 与生态**：通过收购 Windsurf 团队（Varun Mohan）得到的 Antigravity 已整合 Gemini CLI 等工具。Google 内部约 **10 万名**工程师大多已从用了约 10 年的内部 IDE 迁移到 Antigravity，形成超大规模的内部测试池，无需对外发布即可快速比较多个候选模型。训练环境会尽量贴近生产 harness，同时也给 OpenCode、Hermes 等第三方工具提交 PR，保证跨工具兼容。Kaggle 正从竞赛平台转型为基准平台，目标是一年内托管 **1,000～10,000** 个基准。\n\n**投资视角**：TPU 垂直整合让团队能提前按下一代芯片规划训练，这是相对竞争对手的结构性优势。各大实验室的后训练负责人普遍反映 CPU 等基础设施开始短缺，不只是加速卡。Google 在沙箱安全方面依托 Borg 和 Kubernetes 的积累。理想的 RL 环境供应商要有强团队、迭代快，并拥有独家授权或采购的数据。前沿实验室下一步会转向机器人和真实实验室科研类的基准。"
+    }
+  ],
+  "articles": [
+    {
+      "source": "a16z",
+      "title": "What Anthropic’s quantum algorithms mean for lattice-based proof systems and Jolt",
+      "date": "2026-12-01 15:03 UTC",
+      "link": "https://www.a16z.news/p/what-anthropics-quantum-algorithms",
+      "chars": 10116,
+      "summary_zh": "a16z Frontier 研究合伙人 Justin Thaler（zkVM 项目 Jolt 负责人）撰文，解读 Anthropic 前一天公布的量子算法对格密码证明系统的影响。\n\n**Anthropic 的新攻击**：Anthropic 公布的新量子算法能在**准多项式时间**内求解模格问题 M-LWE 与 M-SIS。对环维度 n、模秩 k，运行时间约为 **2^{O((k²log n + k⁴)²)}**；而此前在 k 固定时，最优算法耗时约为 n 的指数级。这是重大的渐近突破，意味着提高 n 换来的抗量子保护远少于此前预期。它直接关系到两项 NIST 标准：ML-KEM（依赖 M-LWE）和 ML-DSA（同时依赖 M-LWE 与 M-SIS）。对量子攻击者而言，两个问题难度大致相当。\n\n**短期影响有限**：一是目前没有能运行该攻击的量子计算机；二是该算法属于\"galactic\"（理论上快、实际不可用）——在实际密码方案的 n、k 取值下，它比已知量子攻击还慢得多。因此作者认为，对 lattice Jolt、ML-KEM、ML-DSA 抗量子安全性的最佳估计**均未改变**。此外，Anthropic 报告**未找到**针对主流格密码的更优经典攻击，并给出了非结构化格（SIS/LWE）更强的困难性归约，反而提升了对经典安全性与非结构化格密码的信心。整体是\"好坏参半\"：对模格方案的长期后量子安全是警示信号。\n\n**参数仍有余量**：结构是连续谱，降低 n、提高 k 即向非结构化（n=1）靠拢。作者举例：即便未来攻击降至 **n^{2k}** 次量子运算，在 Jolt 已用的 **n=64**、k=12 下仍需 **2^144** 次量子运算。\n\n**Jolt 现状**：现有椭圆曲线版与格版（9 月推出），第三版哈希版\"接近完成\"。哈希版与格版证明速度相当，笔记本纯 CPU 可达**每秒 500 万–1000 万 RISC-V 周期**（业界领先）；格版证明 **<100 KB**，哈希版为**数百 KB**。\n\n**风险差异**：ML-KEM 面临\"现在收集、以后解密\"风险，作者呼吁 NIST 尽快提供非结构化格的密钥交换选项；而 Jolt 零知识版提供**统计零知识**，即使 M-SIS 数十年后被攻破，保存的证明也不泄露隐私数据。Jolt 作为 SNARK 无私钥、无签名硬件需升级，攻破 M-SIS 只会使安全证明失效，并不直接产生可用攻击；而 ML-DSA 若要调参则需修订标准，硬件钱包等设备也难以迅速切换。\n\n**AI 辅助密码分析**：哈希密码同样不免疫——Falko Strenzke 在 Claude 大量协助下找到针对 SHA-256 版 LMS 与 XMSS（NIST 标准哈希签名）的更快经典攻击，虽仍极不实用，但将声称的经典安全性削减**最多 100 比特**（SHA-2 参数集均不足 192 比特）。\n\n**结论**：Jolt 基于可插拔多项式承诺方案（曲线版 Dory → 格版 Akita），哈希版将从素数域转向二进制域。作者主张\"密码敏捷性 + 纵深防御\"，未来可同时使用曲线、格、哈希三种方案。披露：作者是新成立的密码事件审查组成员，参与了对 Anthropic 结果的初步评估。"
+    },
+    {
+      "source": "a16z",
+      "title": "Investing in Pure",
+      "date": "2026-12-01 15:01 UTC",
+      "link": "https://www.a16z.news/p/investing-in-pure",
+      "chars": 5411,
+      "summary_zh": "a16z 宣布领投贵金属与钱币交易平台 Pure 的 **1250 万美元 A 轮**融资，投资合伙人加入董事会；Ludlow Ventures 与 YC（种子轮领投方）跟投。\n\n**市场规模与痛点**：作者八年前分析 eBay 第三方数据发现，在其近 **1000 亿美元**年 GMV 中，钱币、黄金和白银位列第七大品类，年交易额近 **100 亿美元**。实物贵金属（不含期货及金融产品）年交易额估计达 **2500-3000 亿美元**，头部线上经销商 APMEX 累计销售额超 **180 亿美元**，但交易方式几十年未变。eBay 高价商品综合费率常达 **13-15%**，买家往往需自行安排并承担鉴定费用；APMEX、JM Bullion 等大经销商的回购价由其单方设定，相对现货的溢价历史上高达 **10-30%**，且具体钱币/金条的成交价不公开，缺乏共享的买卖报价与成交记录。难点在于每枚钱币按年份、铸币厂、品相区分，SKU 长尾极长，长期只能\"信任经销商\"，由其定价并赚取价差。\n\n**模式**：Pure 认为赢家更像交易所而非分类信息网站，采用类似股票交易所的订单簿模式：所有买卖报价公开，提供历史成交与价格图表，所有用户需身份验证；卖家可接受挂单买价即时变现，或自行挂卖价。成交后卖家获免费预付保险运单，物品寄至 Pure 洛杉矶金库，经拍照、电磁检测仪和贵金属分析仪检测，并由自研软件 Nimbus 按序列号全程追踪至发货。\n\n**成效**：透明化后，许多产品相对现货溢价降至约 **3-5%**。平台已推出金库托管服务及带价格/订单提醒的 iOS 应用；用户涵盖个人藏家、专业经销商和做市商，部分做市商因可保持匿名，已将原本的场外交易转至 Pure 上进行。增长方面，2023 年夏作者初识 CEO 时 Pure 月成交额仅 **10 万美元**，如今年化交易额已突破 **10 亿美元**。\n\n**团队**：CEO Trey Benedict 10 岁起交易钱币，曾在多家拍卖行任钱币鉴定师、在史密森尼学会做研究，后从 UC Berkeley 退学创业；联合创始人兼 CTO David Gordillo 少年时开发球鞋抢购机器人。二人目标是打造\"钱币和贵金属版 StockX\"，从钱币扫描应用和抓取转售网站数据以梳理长尾 SKU 起步。\n\n**投资逻辑**：贵金属与钱币只是切入点，Pure 构建的交易市场、鉴定、结算与托管基础设施有望拓展至更广泛的实物资产交易领域。"
+    }
+  ]
+}
