@@ -1,0 +1,78 @@
+Source  : a16z
+Title   : Infinite Hands: Healthcare’s Robotics Moment
+Date    : 2026-12-03 18:30 UTC
+Link    : https://www.a16z.news/p/infinite-hands-healthcares-robotics
+────────────────────────────────────────────────────────────
+
+The spreading wide my narrow Hands
+To gather Paradise —
+Emily Dickinson, “I dwell in Possibility”
+AI is democratizing the world’s medical knowledge, but healthcare still has a physical bottleneck:
+human hands
+.
+You can feel a lump, ask an AI model about it, and find a clinician who will order you a biopsy. You can understand exactly why you need it and still lie awake at night for weeks waiting for someone to perform it.
+Robotics can fix this. The ambition is to bring
+infinite healthcare
+into the physical world. We call this
+infinite hands:
+technology that makes a specialist’s physical skills available to patients everywhere, far beyond the reach of their own hands.
+Imagine a surgeon could replace your knee without making a single cut by hand. We’re partway there. In
+about one in six
+US knee replacements, a robot is already in the OR: typically, the surgeon plans each cut on a 3D model, then guides a robotic arm that keeps the saw on course.
+One FDA-cleared product
+already goes a step further, making the cuts itself and following the surgeon’s plan. We envision a future where a robot will be able to do some procedures end to end, with one surgeon supervising several at once.
+This may sound like a distant future, but clinical robots are rapidly coming. The FDA just authorized
+the first blood-drawing robot
+, allowing one human phlebotomist to supervise three robots at once. Companies like Vital Robotics and Faction are already working to bring robotic ultrasound to market, so a robotic arm could perform echocardiograms instead of sonographers. As these products prove viable in noninvasive procedures like ultrasound, we see a near future where robots can independently perform minimally invasive procedures, like the biopsy mentioned above, and eventually more invasive surgery. Companies like Aleph Surgical are seeking to build autonomous surgical robots capable of learning any surgery.
+For years, robotics was a notoriously hard business to scale, and beyond a few large incumbents, relatively little investment reached new healthcare robotics companies. Today, investment is surging: in 2025, robotics and physical AI startups raised
+roughly $28B
+, double the year before, and funding for
+humanoid robotics alone roughly quadrupled to over $6B
+. Medical and healthcare robotics drew just 7% of the total, less than a third of what humanoids attracted.
+We believe some of the best businesses in robotics will be built in healthcare:
+the economics are better than in most fields robots are built for today, data and regulatory hurdles create real moats, and improvements in the technical foundation for general-purpose robots are lowering what it costs to build.
+HEALTHCARE’S FAVORABLE ECONOMICS
+Most robots today are built to take on industrial, repetitive work (e.g. packing boxes in warehouses), where their value is capped by the cost of the labor they replace or augment. In healthcare, the opposite is true: robots supplement highly skilled, highly paid labor in short supply which creates a high willingness-to-pay. We invest enormously in every surgeon – often a decade or more of training – yet each one can only be in one operating room at a time. Extending their reach is massively valuable to hospitals.
+Complex surgeries can cost hundreds of thousands of dollars
+. Automating even part of a procedure, or simply being able to do more of them, could change its economics entirely and provide ample ROI. Surgeons may even welcome this: surgery is physically grueling, and a robot that makes each step more efficient and precise lets a surgeon reach more patients.
+AI only strengthens the case: as it becomes easier to find out what care you need, demand for physical care will likely rise, and the gap between that demand and the hands available to meet it will only widen.
+HEALTHCARE’S DATA & REGULATORY MOATS
+We believe that a general-purpose robot that can fold laundry may soon be able to deliver supplies or move equipment around a hospital. Clinical and surgical work is a different story: it will take specialized systems. That’s what makes it such a compelling space to build, since it comes with two moats most robotics companies don’t have.
+The first is regulatory.
+Getting a clinical robot through the FDA takes years of testing and clinical evidence. It is hard work, but it creates a massive barrier for new entrants and a head start on distribution.
+The second is data.
+You can spin up a warehouse and have a robot simulate picking boxes all day. But to teach a robot to replace a knee, you need real surgical video, which means convincing hospitals and surgeons to partner with you (no small feat). And whose operations you learn from matters - you want to train on the best surgeons’ technique!
+Even then, surgical video captures only
+part of the story
+. Unlike in coding or math, where you can instantly check whether an answer is right, you can’t tell from surgical video alone whether or not a procedure went well.
+Let’s go back to the knee replacement. Say a surgeon changes the angle of a cut mid-procedure. The patient history, pre-op scan and surgical plan tell you what was supposed to happen going into the operating room. The surgical video, annotated by the surgeon and synced with the robot’s instrument movements, shows what actually happened, when they changed course and why. And months later, the follow-up tells you how well the patient can walk. Without all three, a model can’t tell a procedure that went entirely to plan from one that succeeded because of a surgeon’s split-second decision to re-direct, and can’t learn which choices actually led to a good outcome.
+When a company puts these pieces together, the advantage compounds. Each annotated procedure gives the robot another edge case to learn from. As the product gets more reliable, surgeons use it more often and on harder cases, generating even more data and deepening hospital partnerships. A competitor can build similar hardware and still be years behind on the experience that actually makes the learning loop work.
+WHY NOW? ROBOTICISTS NO LONGER START FROM SCRATCH
+Historically, automating a single clinical task meant building nearly an entire robotic system from scratch: the hardware, the training data, and the software, plus regulatory review and a long sales cycle, all justified by the market for one product. Much of that work had to be repeated for every new procedure.
+Today, more of the underlying technology is becoming reusable;
+pretrained robotics models
+let teams build on capabilities learned across robots and tasks. And in early research, general-purpose frontier models have shown strong performance as a robot’s high-level planner: understanding the situation, planning the next steps, and deciding what to do when something changes. Increasingly, robots can train in simulation, rehearsing a procedure thousands of times on thousands of simulated anatomies before ever touching a patient. And a growing corpus of general training data, from surgical video to robot demonstrations, gives teams a baseline to start from instead of collecting everything from scratch.
+That frees up capital for the work clinical applications still require: gathering the procedure-specific, expert-labeled data no one can buy off the shelf, adapting instruments, and, most importantly, proving the system is safe and accurate.
+THE ERA OF SUPERVISED AUTONOMY
+We see two paths forward to broader supervised autonomy
+.
+The first is vertical:
+companies that go deep on a procedure and automate more and more of it over time.
+The second is horizontal:
+companies that automate discrete, repetitive tasks that show up across different surgeries.
+On the vertical side, the early procedures we’re most interested in are ones where hardware is already in the operating room or where a robot can clearly map the anatomy. In abdominal surgery, systems like Intuitive’s da Vinci have made teleoperation routine, so autonomy can be layered onto hardware and workflows surgeons already use. In orthopedics, bone is more rigid than soft tissue, so a pre-op plan is more likely to stay accurate in the OR. In vascular procedures, imaging shows the vessels in real time, which helps with planning and tracking.
+On the horizontal side, early tasks will be repetitive, bounded, and common across many different procedures. Suturing is a good example: many operations, from orthopedics to trauma to general surgery, end with closing an incision. Others require stitching tissue together inside the body. Aleph Surgical, for example,
+recently shared a research preview of a robot that autonomously sutures blood vessels together
+. A robot that can reliably handle tasks like these across surgeries frees up specialists to focus on higher-order clinical judgment and the highest risk parts of a procedure.
+Longer term, we see these two paths converging: robots will take on more of each procedure while expanding into new ones, until some well-defined procedures can be done end to end.
+Eventually, some of the largest robotics businesses may become a new kind of healthcare provider themselves, not just selling into hospitals but earning revenue from the care they deliver. These companies could be vertically integrated, owning hardware, data, and clinical staffing without needing to own a hospital.
+Access to care has always depended on two things: what it costs and whether there’s someone available to deliver it.
+Think back to the patient lying awake waiting for a biopsy. In a world of infinite hands, they could get it the same week, close to home, with the skill of a top specialist. Specialists could help deliver care at rural community hospitals far beyond the reach of their own hands.
+From narrow hands to infinite hands: that’s the promise of infinite healthcare in the physical world. It’s time to build it.
+Special thanks to Grant Murphy-Herndon for their contributions to this piece.
+Subscribe now
+This newsletter is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice. Furthermore, this content is not investment advice, nor is it intended for use by any investors or prospective investors in any a16z funds. This newsletter may link to other websites or contain other information obtained from third-party sources - a16z has not independently verified nor makes any representations about the current or enduring accuracy of such information. If this content includes third-party advertisements, a16z has not reviewed such advertisements and does not endorse any advertising content or related companies contained therein. Any investments or portfolio companies mentioned, referred to, or described are not representative of all investments in vehicles managed by a16z; visit
+https://a16z.com/investment-list/
+for a full list of investments. Other important information can be found at
+a16z.com/disclosures
+. You’re receiving this newsletter since you opted in earlier; if you would like to opt out of future newsletters you may unsubscribe immediately.
