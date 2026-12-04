@@ -1,0 +1,97 @@
+Source  : a16z
+Title   : Charts of the Week: Situation Monitoring Is So Back
+Date    : 2026-12-04 15:02 UTC
+Link    : https://www.a16z.news/p/charts-of-the-week-situation-monitoring
+────────────────────────────────────────────────────────────
+
+Situation Monitoring Is So Back
+There have been at least three times (but probably more) that X fka Twitter has been declared a dead app walking (post-acquisition). The first was shortly after it was acquired and ~80% of the workforce (as well as verified blue checks) moved on to other things, as did many advertisers. The second was the launch of Threads, and the retirement of the blue bird. The third was the post-’24 election surge in Bluesky.
+As it happens, X/Twitter is still very much not-dead and, if anything, has experienced quite the resurgence of late:
+According to SensorTower data, some time around July, average time spent per user began to takeoff. By late November, it appears that people are spending close to 40% more time on the everything app than they did at the beginning of the year. Interestingly, user growth stayed pretty flat during most of that run-up, at least until November, whens DAUs also grew ~8%.
+OK, so everyone is glued to their phone, now. This shouldn’t be a surprise.
+Maybe so, except that the growth in time-spent is unique to twitter, among social apps:
+All of Insta, YouTube, and TikTok have stayed pretty much in-line with their usertime, while Reddit declined ~10%. Twitter alone is experiencing the surge.
+Likewise,
+even-more
+timeline scrolling isn’t unique to the US—it’s happening globally:
+Ex-US, X is the time-spent winner, even if growth is slightly more modest than in the US. Insta has seen some moderate growth, as well, while TikTok, YouTube and Reddit have all experienced declines.
+Any way you cut it, it sure seems like there’s been a major increase in the amount of time people are spending on X, in the US and abroad, and the phenomenon is unique to X, among social apps.
+In terms of what’s going on here, there’s always the possibility of a data issue, but otherwise it’s hard to say:
+Elections are a likely culprit, but while that might explain the growth in DAUs that kicked off late October, why would elections precipitate a surge in scrolling time back in July?
+If it’s a geopolitics thing, then that should have begun back in February, which it sort of did, but (a) the increase was moderate; and (b) it faded pretty quickly.
+There’s also the World Cup, which was a June-to-July thing (and ex-US, there is a slight bump around then), but the World Cup left the timeline months ago, while user-time kept on climbing, so that doesn’t seem like it, either.
+Put it all together, and while it seems pretty clear that situation monitoring has, in fact, surged, there’s still no single explanation for the cause.
+It could be an “all of the above” situation, where the situation in Hormuz started things off, followed by the World Cup (and renewed hostilities in Hormuz), followed by the Midterms. Or it could be something else entirely. In all events, the world’s digital time square appears to be very much alive and well. No complaints, here.
+Midterms (and Data Centers) On Management’s Mind
+While on the subject of situation monitoring, it does appear to be the case that these most recent midterms received outsized attention from management teams, relative to midterm elections of yore.
+Using earnings calls as a proxy, “election” mentions were higher than they’ve been for any midterm since at least 2010:
+“Election” appeared in ~13% of earnings calls, and the “mention share” actually increased by ~2x
+post
+-election.
+Whether management teams variously pursued their election interest by scrolling the timeline we can’t really say, but it’s certainly the case that these elections were uniquely salient for corporate America.
+Why that’s the case has a pretty likely reason: because AI and the AI buildout were, to some extent, on the ballot:
+~45% of midterm discussions on earnings calls were focused on Data Centers, Power and related pricing questions.
+In other words, it’s no secret that the AI buildout is a big deal for earnings season, and it’s no secret that political winds have shifted against the buildout, so both management and analysts alike want to know ‘what happens next?’ Will data center development grind to a halt, or not?
+There is, of course, no simple or certain answer to that question. Putting aside the fact that it’s not a binary matter of “data centers, yes or no,” these are multi-year projects, often with capital committed well in advance, and not only can a lot happen between “now and then,” the implications of what happens “now,” may not be realized (for better or for worse) until a good ways into “then.”
+For the time being at least, Goldman Sachs estimates that based on active projects, data center capacity will continue to grow to nearly double by the end of 2028, if not more:
+Those capacity additions account for what’s currently under construction. What’s planned or scheduled is considerably more than that, but if it’s not underway, Goldman is considering that “at higher risk” of delays or cancellations.
+To be clear, Goldman was already forecasting a substantial chunk of “scheduled” new capacity as potentially subject to delays or cancellations, for any number of reasons, including politics, supply chain backlogs, and power availability, but in all events, the expectation is not that fresh data center capacity is suddenly going to grind to zero.
+Again, there’s a longer tail to these political (and practical) winds, and in the near-term, other data suggests that the buildout is very much continuing apace. Data on construction starts from the Dodge Index, usually considered a strong leading indicator of big projects, surged again in October:
+The Dodge Index jumped 13% yoy, led by the ~26% increase in non-residential construction (attributable primarily by data centers). That October surge followed two months of MoM declines that perhaps contributed to some of the broader FUD.
+In all events, while the future is very much unknowable, for now at least, it definitely seems like more data centers are still being built. That seems like a good thing for AI and for everyone, but it’s especially a good thing for the hard hat workers that continue to thrive with all this industrial work to be done:
+While wage growth for the broader economy has gradually cooled, wages for data center related industries have gone the other way, now growing more than 6% yoy or nearly double the rate of everyone else.
+Americans may have soured on data centers, but data centers still love Americans.
+Agents Go Shopping, More Than Before
+It’s holiday gift season, so ecomm, but especially agentic ecomm, continues to be all the rage.
+Charts has variously riffed on this subject over the past few weeks, so consider this just the latest installment, with some fresh data from Stripe on the growth of AI shopping for things on the internet.
+According to Stripe’s Link payment data, Black Friday experienced a surge in agentic shopping activity:
+To quote Stripe Chief Economist, Ernie Tedeschi, on Black Friday, relative to the week prior:
+Agentic spend nearly doubled (+95%)
+Agentic shoppers made 71% more purchases
+The total number of shoppers using agents grew 49% from last week
+One-third of agentic shoppers on Black Friday were making their first ever agentic purchase
+These are relative changes, of course, and not absolute numbers, so it’s hard to estimate the actual magnitude of the agentic shopping spree, but suffice it to say that there was more.
+In terms of what agents were shopping for, again according to Stripe, the answer is Retail, mostly:
+Retail spending accounted for slightly more than half of all agentic commerce through November 30, with Airfare, Travel & Lodging pacing a distant second with 33%.
+Again, these are indexed levels, and without hard numbers (which for perfectly sensible reasons, Stripe is not (yet) disclosing), it’s hard to know what to make of all of this, other than the fact that there is definitely more agentic shopping than there was before.
+In the bigger scheme of things, whether or not Agentic Commerce turns out to be the killer consumer AI use-case, is still very much an open question. As of now,
+we know that people seem to really like using AI to help them comparison shop and find good prices
+, but in terms of actually letting an agent handle checkout, there seems to be more general apprehension (again, for now). Retailers themselves have also taken various approaches to agentic shopping, ranging from Shop’s Open to No Agents Allowed, so that too is an evolving picture.
+Elsewhere on the “killer” consumer AI app scene, however, one thing is for certain: Meta’s Muse is still going strong. More than two months in, Muse continues to add daily active users at a nearly unprecedented pace:
+According to SensorTower, Muse has added more users more quickly at this stage in its lifecycle than either of Temu or ChatGPT, two of the fastest growing consumer apps of all time—to be fair, ChatGPT’s growth really inflected upward around day 450, and Muse has a long way to go before catching up, but for the first 2+ months, Muse is ahead of the curve. (TikTok should probably also be on the list, but SensorTower data did not start from day 0.)
+Good for Muse. That said, Charts was delighted to learn that, however quickly Muse has grown, it’s got nothing on the true GOAT of rapid adoption for consumer apps: Pokemon Go.
+Pokemon Go reached nearly 10M U.S. DAU
+in just two weeks
+following its July 2016 launch. It turns out that Pokemon Go also peaked just two weeks after its initial launch, and DAUs dropped in half, and have mostly stayed there since then, but in terms of an epic launch, nothing comes close. Pokemon’s launch curve is basically a vertical line, compared with everything else.
+Everyone May Be Sleeping On Agentic Games (And Agentic Ads)
+As the search for the killer AI app (outside of coding) continues to consume the zeitgeist, there appears to be one very clear AI ROI winner that, for whatever reason, doesn’t get much attention.
+Charts has previously observed that there’s some pretty decent evidence that AI has been a massive lift to one of the biggest ad tech companies in the world, i.e. Meta, which has posted
+back-to-back quarters of 20%+ average price/ad increases
+. Charts has also observed that AI appears to be accelerating growth for one of the biggest games in the world, i.e. Roblox, which has experienced a
+surge in AI-created games that also appear to be quite popular
+(in contrast to
+a lot of other vibe-coded creations
+).
+This week, Charts brings both observations together, with an apparent AI success story involving both games and ads.
+Among publicly traded vertical saascos, there is one that clearly stands out from the rest, in terms of growth:
+Unity Software, a combined engine for game-making and in-game monetization, is expected to grow NTM revenues by nearly 40%, far and away the fastest expected pace for the vertical saas category.
+To be fair, “vertical saas” is a fuzzy label and not every company in that category is a perfect fit, including (or perhaps especially) Unity.
+In this case, the big revenue driver for Unity isn’t its game-making software, it’s the ad engine that helps game publishers monetize their games, and acquire new users with ads placed in other publishers’ games. The ad segment has been variously categorized by management over the years, but the best proxy is the Grow Solutions business line, and after years of mostly flat performance, Grow Solutions has accelerated substantially over the past year:
+Grow Solutions had consecutive quarters of negative growth until Q3 ‘25 when something flipped—now, 1.5 years later, management has guided Unity’s Grow revenue to hit $522.5M, or ~55% yoy and ~70% more than the quarterly peak from just two years ago.
+All this growth has mostly taken the street by surprise, as well:
+Revenue estimates for Unity have increased ~40% relative to the prior year, and ~17% relative to just two months ago. Outside of Meta, the step up appears to be unique to Unity, as well, as no other mobile/consumer ad business has experienced nearly the same change in expectations, especially recently.
+As for what’s driving the surge in Unity’s ad revenue, Management is quite explicit that AI is the story: according to CEO Matt Bromberg, “[a]s our models continuously retrain on larger, higher-quality datasets, they unlock superior targeting precision.” The company also pointed out repeatedly that growth is an AI-driven targeting and acquisition story, and not a take-rate one, i.e. AI has made Unity much better at targeting ads and acquiring users for its customers, and is not simply charging them more for its efforts.
+Now, growth is expected to slow of its meteoric pace (but still outpace the rest of vertical saas, as per above), and of course, if AI is the cause, we have to take management’s word for it, but in the search for the second killer AI use case, there is mounting evidence that Ads/Gaming is already here.
+Did a New Game Drop? I Hadn’t Heard
+Finally, while on the subject of games and hot new things, Charts would be remiss if we didn’t drop one or two on one of the most anticipated game launches in recent memory: GTA VI.
+First, again from SensorTower, GTA VI experienced unprecedented pre-launch interest:
+As of 9 days prior to launch, GTA VI orders totalled ~11.3M, with over $1.1B in revenue, a pace that far exceeded previous highly anticipated launches from Call of Duty, Hogwarts, Spider-Man, and Diablo.
+Here’s another look from YipitData:
+Observed US/UK sales of GTA VI accelerated into a vertical line in the final 15 days before launch. Now, that’s just what Yipit can see—~9K+ units sold—but, based on Rockstar’s officially reported figures from 11/18, Yipit estimates that that ~9K extrapolates to something closer to 45M units sold, by the end of the first weekend of launch.
+Considering that there are roughly 410M people in total, between the US and the UK, that means that slightly more than 1 in 10 people bought a copy of GTA VI. That’s something like 4x the number of total WSJ and NYT paid subscriptions (globally), and about the same ratio of cats to people in the US.
+Subscribe now
+This newsletter is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice. Furthermore, this content is not investment advice, nor is it intended for use by any investors or prospective investors in any a16z funds. This newsletter may link to other websites or contain other information obtained from third-party sources - a16z has not independently verified nor makes any representations about the current or enduring accuracy of such information. If this content includes third-party advertisements, a16z has not reviewed such advertisements and does not endorse any advertising content or related companies contained therein. Any investments or portfolio companies mentioned, referred to, or described are not representative of all investments in vehicles managed by a16z; visit
+https://a16z.com/investment-list/
+for a full list of investments. Other important information can be found at
+a16z.com/disclosures
+. You’re receiving this newsletter since you opted in earlier; if you would like to opt out of future newsletters you may unsubscribe immediately.

@@ -1,0 +1,307 @@
+{
+  "fetch_date": "2026-12-05",
+  "fetch_time": "2026-12-04T23:38:19.370041+00:00",
+  "stats": {
+    "new_podcast_episodes": 1,
+    "new_articles": 4,
+    "new_tweets": 20,
+    "total_podcasts": 1,
+    "total_articles": 4,
+    "total_tweets": 20
+  },
+  "podcasts": [
+    {
+      "source": "Latent Space",
+      "title": "Deep Dive on Grok Bot 1.0",
+      "date": "2026-12-04 04:16 UTC",
+      "link": "https://www.youtube.com/watch?v=v5IJwVnTxzg",
+      "orig_link": "",
+      "audio_url": "",
+      "duration": "",
+      "summary": "",
+      "lang": "en",
+      "chars": 75628,
+      "text_file": "data/2026-12-05/podcasts/latent_space__deep_dive_on_grok_bot_10.txt"
+    }
+  ],
+  "articles": [
+    {
+      "source": "SemiAnalysis",
+      "title": "No Red Flags: Jensen Is Back, But Things Have Changed",
+      "date": "2026-12-04 22:19 UTC",
+      "link": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
+      "summary": "Mr. Huang, Meet Washington! GPU Smuggling Undeniable, Implications of the BIS IFR, More Legislation On The Way (RASA, MATCH), China’s Response, and Future Predictions",
+      "chars": 30820,
+      "text_file": "data/2026-12-05/articles/semianalysis__no_red_flags_jensen_is_back_but_things_have_c.txt"
+    },
+    {
+      "source": "SemiAnalysis",
+      "title": "The Everything Store Now Sells Annapurna Silicon",
+      "date": "2026-12-04 04:01 UTC",
+      "link": "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna",
+      "summary": "AWS Re:Invent 2026 Wrap, Amazon Enters the Low Latency Arena with Trainium3SR, Trainium4, Graviton5, Ergo",
+      "chars": 35294,
+      "text_file": "data/2026-12-05/articles/semianalysis__the_everything_store_now_sells_annapurna_sili.txt"
+    },
+    {
+      "source": "Citrini",
+      "title": "Cyber Shakedown",
+      "date": "2026-12-04 19:47 UTC",
+      "link": "https://www.citriniresearch.com/p/cyber-shakedown",
+      "summary": "It’s Time to Freak Out (and Buy Our Stuff!)",
+      "chars": 10881,
+      "text_file": "data/2026-12-05/articles/citrini__cyber_shakedown.txt"
+    },
+    {
+      "source": "a16z",
+      "title": "Charts of the Week: Situation Monitoring Is So Back",
+      "date": "2026-12-04 15:02 UTC",
+      "link": "https://www.a16z.news/p/charts-of-the-week-situation-monitoring",
+      "summary": "Midterms (And Data Centers) On My Mind; Agents Go Shopping; Don’t Sleep On Agentic Gaming (and Ads); Did A New Game Drop? I Hadn’t Hea",
+      "chars": 15220,
+      "text_file": "data/2026-12-05/articles/a16z__charts_of_the_week_situation_monitoring_is_so.txt"
+    }
+  ],
+  "tweets": [
+    {
+      "source": "Swyx",
+      "handle": "swyx",
+      "tweet_id": "2128728823843958893",
+      "date": "2026-12-04T05:51:16.000Z",
+      "text": "@poteto @mattyp https://t.co/iV39khWbJy",
+      "url": "https://x.com/swyx/status/2128728823843958893",
+      "likes": 4,
+      "retweets": 0,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Swyx",
+      "handle": "swyx",
+      "tweet_id": "2128724609763877013",
+      "date": "2026-12-04T05:34:31.000Z",
+      "text": "🆕 Deep Dive on Grok Bot 1.0\n\n@poteto tells her bot to go talk to a coworker’s bot in Slack, figure out the change, and come back with a PR.\n\nWe got Lauren and @mattyp at AI Engineer CODE to show us what happens when everyone on the team gets a bot.\n\n02:35 Why agents are showing up as bots\n04:10 Jira from Atlassian\n07:22 What happens when the whole team has bots in Slack\n09:05 Onboarding at Cursor without having to Slack your manager\n09:38 What part of your job would you hire a bot for?\n09:49 Turning feedback on X into work for a bot\n11:36 What shipped in Grok Bot 1.0\n12:37 The bot catches a performance idea Lauren missed in a meeting\n13:45 The bot that brought a katana to a meeting\n15:28 11,000 PRs in a month, and maybe fewer than 20% were new features\n17:24 Lauren’s one-sentence “In Your Own Words” skill\n24:13 Turn past sessions into skills\n26:58 How to grade the same skill across models\n31:44 What the harness still has to do\n34:24 Two coworkers’ bots figure out a PR together\n44:00 Why the bot gets its own VM\n51:38 Why Matt’s walking demos beat more polished videos\n58:05 Why the rewrite gets credit for what the team learned\n1:01:19 How feedback gets straight to the engineers",
+      "url": "https://x.com/swyx/status/2128724609763877013",
+      "likes": 123,
+      "retweets": 15,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Swyx",
+      "handle": "swyx",
+      "tweet_id": "2128659841426325550",
+      "date": "2026-12-04T01:17:09.000Z",
+      "text": "not true! we (mainly @ricmac at @latentspacepod) are hiring fulltime reporters, producers and researchers for covering 1) startups, 2) enterprise, and 3) model/product reviews\n\nhttps://t.co/PmtIXEaQU2\n\nfull plan coming but we need talented writers! SF preferred, US remote ok https://t.co/VSVyZLCNeb https://t.co/YsRZpOIfaQ",
+      "url": "https://x.com/swyx/status/2128659841426325550",
+      "likes": 29,
+      "retweets": 2,
+      "is_quote": true,
+      "quoted_id": "2128221317895995509"
+    },
+    {
+      "source": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "tweet_id": "2128718792188703039",
+      "date": "2026-12-04T05:11:24.000Z",
+      "text": "Actually, make it $1M. See you there. https://t.co/wl6cKHPpD4",
+      "url": "https://x.com/thsottiaux/status/2128718792188703039",
+      "likes": 1087,
+      "retweets": 34,
+      "is_quote": true,
+      "quoted_id": "2128613836022526291"
+    },
+    {
+      "source": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "tweet_id": "2128395632465576043",
+      "date": "2026-12-03T07:47:17.000Z",
+      "text": "My dot just confirmed that the reset is done",
+      "url": "https://x.com/thsottiaux/status/2128395632465576043",
+      "likes": 10642,
+      "retweets": 241,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Peter Yang",
+      "handle": "petergyang",
+      "tweet_id": "2128651430152335718",
+      "date": "2026-12-04T00:43:44.000Z",
+      "text": "This is basically like the AI slop shorts @YouTube shows my kids except for adults.\n\nBoth are very bad. https://t.co/0u3G84EQpQ",
+      "url": "https://x.com/petergyang/status/2128651430152335718",
+      "likes": 57,
+      "retweets": 2,
+      "is_quote": true,
+      "quoted_id": "2128597413933858977"
+    },
+    {
+      "source": "Peter Yang",
+      "handle": "petergyang",
+      "tweet_id": "2128634684859097546",
+      "date": "2026-12-03T23:37:11.000Z",
+      "text": "The most surprising thing about @tryramp's list to me is that OpenAI is 12 spaces behind Anthropic on growth https://t.co/DFNZg2H8O2 https://t.co/k0Yq7C0jpy",
+      "url": "https://x.com/petergyang/status/2128634684859097546",
+      "likes": 29,
+      "retweets": 2,
+      "is_quote": true,
+      "quoted_id": "2128572028538306893"
+    },
+    {
+      "source": "Peter Yang",
+      "handle": "petergyang",
+      "tweet_id": "2128547882261532843",
+      "date": "2026-12-03T17:52:16.000Z",
+      "text": "I don’t think it’s an exaggeration to say that I now consume most content online through an AI chat thread.\n\nI wrote an essay on how AI is disrupting media (just like how it's disrupting software) and what creators can do about it. Some takeaways:\n\n1. Creators now need to make content for two users: The person and the AI agent. These users have fundamentally different needs. People want the TL;DR, while agents will happily read 100+ pages.\n\n2. Paywalling content has a ceiling. From my own experience and conversations with top newsletter writers, paid subscriptions have a churn problem. Subscribers are more likely to pay for perks & community than to read the rest of a post.\n\n3. Agents are coming for ads and sponsorships too. The entire digital media industry depends on people seeing the ads themselves, but people will rely more and more on agents to summarize newsletters, podcasts, and more. I don’t think anyone has figured out how to monetize this agent traffic well.\n\n4. So what can creators do about all this? My friend @ElenaVerna made a great point: Content should move up Maslow’s hierarchy of needs from basic utility to emotions and belonging. People will still want to read personal essays or opinion pieces that resonate with them or hit an emotional nerve.\n\nReal human connection will only become more valuable in a world where you’re not even sure if you’re talking to a human or an agent online.\n\n📌 Read the full essay here: https://t.co/AF0EirL1nm",
+      "url": "https://x.com/petergyang/status/2128547882261532843",
+      "likes": 17,
+      "retweets": 1,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Nan Yu",
+      "handle": "thenanyu",
+      "tweet_id": "2128665631012872646",
+      "date": "2026-12-04T01:40:09.000Z",
+      "text": "Once again Claude learned it from me https://t.co/XTpi9cFHtd",
+      "url": "https://x.com/thenanyu/status/2128665631012872646",
+      "likes": 9,
+      "retweets": 0,
+      "is_quote": true,
+      "quoted_id": "2128207741516951624"
+    },
+    {
+      "source": "Nan Yu",
+      "handle": "thenanyu",
+      "tweet_id": "2128662615358611567",
+      "date": "2026-12-04T01:28:10.000Z",
+      "text": "3-timer here https://t.co/zy959i2ftp",
+      "url": "https://x.com/thenanyu/status/2128662615358611567",
+      "likes": 57,
+      "retweets": 1,
+      "is_quote": true,
+      "quoted_id": "2128604617709625644"
+    },
+    {
+      "source": "Nan Yu",
+      "handle": "thenanyu",
+      "tweet_id": "2128621372033339544",
+      "date": "2026-12-03T22:44:17.000Z",
+      "text": "uh-oh https://t.co/XsmbYQT0Tt",
+      "url": "https://x.com/thenanyu/status/2128621372033339544",
+      "likes": 170,
+      "retweets": 2,
+      "is_quote": true,
+      "quoted_id": "2105704619704029435"
+    },
+    {
+      "source": "Google Labs",
+      "handle": "GoogleLabs",
+      "tweet_id": "2128643929201586491",
+      "date": "2026-12-04T00:13:55.000Z",
+      "text": "Hi! We're so excited that you've been trying Pillowfort. To inspire you to keep tinkering, we've reset your credits so you can continue building and iterating on your games.\n\nDrop your links! We want to play tooooooo! 🥺 https://t.co/rdQR5s50mh",
+      "url": "https://x.com/GoogleLabs/status/2128643929201586491",
+      "likes": 235,
+      "retweets": 17,
+      "is_quote": true,
+      "quoted_id": "2128554301614420249"
+    },
+    {
+      "source": "Google Labs",
+      "handle": "GoogleLabs",
+      "tweet_id": "2128600927053758801",
+      "date": "2026-12-03T21:23:03.000Z",
+      "text": "We want to play your games! \n\nHere's your challenge: build a game around navigating the holiday chaos and drop your Pillowfort link in the replies. We'll playtest as many as we can, and shoutout some of our favorites (that may even get added to our showcase 😊)\n\nhttps://t.co/Xqf9q3DZxM",
+      "url": "https://x.com/GoogleLabs/status/2128600927053758801",
+      "likes": 395,
+      "retweets": 32,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Google Labs",
+      "handle": "GoogleLabs",
+      "tweet_id": "2128554301614420249",
+      "date": "2026-12-03T18:17:46.000Z",
+      "text": "🚨NEW EXPERIMENT 🚨\n\nMeet Pillowfort: a new experimental game creation canvas built with and for game makers. Turn an idea or your own sketches into playable, remixable 2D & 3D games with hands-on control at every step.\n\nTry it today at https://t.co/Xqf9q3DZxM! Available for 18+ in supported countries.",
+      "url": "https://x.com/GoogleLabs/status/2128554301614420249",
+      "likes": 6321,
+      "retweets": 660,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Amjad Masad",
+      "handle": "amasad",
+      "tweet_id": "2128710373033619560",
+      "date": "2026-12-04T04:37:57.000Z",
+      "text": "Replit-hosted apps now come with post-quantum encryption by default. https://t.co/8tBp9gdEof",
+      "url": "https://x.com/amasad/status/2128710373033619560",
+      "likes": 319,
+      "retweets": 24,
+      "is_quote": true,
+      "quoted_id": "2128704589675524363"
+    },
+    {
+      "source": "Amjad Masad",
+      "handle": "amasad",
+      "tweet_id": "2128602747851116555",
+      "date": "2026-12-03T21:30:17.000Z",
+      "text": "Replit users are starting to put Agent to work on week-long projects and are seeing great success. AI now feels like a true teammate. https://t.co/C9huaq1ooe",
+      "url": "https://x.com/amasad/status/2128602747851116555",
+      "likes": 164,
+      "retweets": 2,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Guillermo Rauch",
+      "handle": "rauchg",
+      "tweet_id": "2128619417483592118",
+      "date": "2026-12-03T22:36:31.000Z",
+      "text": "We're testing the rollout of P-384 certificates on Vercel CDN.\n\nhttps://t.co/wUkPIaYw5v now scores 96/100 on https://t.co/n9stFPWFpq, the most post-quantum-ready you can be today 😉\n\nWhat is P-384? A stronger 384-bit elliptic curve (up from P-256 and RSA-2048) that aligns with @NSACyber's interim guidance. Paired with our post-quantum traffic encryption (𝚇𝟸𝟻𝟻𝟷𝟿𝙼𝙻𝙺𝙴𝙼𝟽𝟼𝟾), it's the strongest TLS setup you can ship on the open web today.\n\nThe last 4 points are reserved for native post-quantum certificates (like Merkle Tree Certificates), which browsers and CAs are targeting for 2027.\n\nPS: if you want to enroll in this experiment and help us with feedback, reply on this post and I'll reach out on X dms.",
+      "url": "https://x.com/rauchg/status/2128619417483592118",
+      "likes": 610,
+      "retweets": 34,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Guillermo Rauch",
+      "handle": "rauchg",
+      "tweet_id": "2128588951602811012",
+      "date": "2026-12-03T20:35:27.000Z",
+      "text": "I wrote up a field guide on surviving this cryptographic \"apocalypse\", and the real impact on ① the web, ② data, ③ auth, and ④ cryptocurrencies.\n\nAlso built and open sourced https://t.co/HGcPB1iDyM to check your post-quantum web readiness. https://t.co/Iwj3TsQusf",
+      "url": "https://x.com/rauchg/status/2128588951602811012",
+      "likes": 1602,
+      "retweets": 245,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Aaron Levie",
+      "handle": "levie",
+      "tweet_id": "2128654817367363949",
+      "date": "2026-12-04T00:57:11.000Z",
+      "text": "Lots of work still left to do, but we’re accelerating our move to post-quantum security at Box. https://t.co/xniZZIDBw2",
+      "url": "https://x.com/levie/status/2128654817367363949",
+      "likes": 76,
+      "retweets": 5,
+      "is_quote": true,
+      "quoted_id": "2128641335834067259"
+    },
+    {
+      "source": "Aaron Levie",
+      "handle": "levie",
+      "tweet_id": "2128393047834816869",
+      "date": "2026-12-03T07:37:00.000Z",
+      "text": "Every enterprise should assume this is about to be a very big deal. Time to move to post-quantum. https://t.co/ZL37o1MY9G",
+      "url": "https://x.com/levie/status/2128393047834816869",
+      "likes": 208,
+      "retweets": 22,
+      "is_quote": true,
+      "quoted_id": "2128329678633287903"
+    }
+  ]
+}

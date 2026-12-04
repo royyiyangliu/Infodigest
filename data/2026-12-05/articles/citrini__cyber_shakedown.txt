@@ -1,0 +1,103 @@
+Source  : Citrini
+Title   : Cyber Shakedown
+Date    : 2026-12-04 19:47 UTC
+Link    : https://www.citriniresearch.com/p/cyber-shakedown
+────────────────────────────────────────────────────────────
+
+What’s Going On?
+Encryption has been used for millennia, and nearly every version has been cracked and subsequently replaced. That’s what’s happening today.
+We’ve already been planning for a world in which quantum computers make a massive step change in capability with
+post-quantum cryptography (PQC)
+. Hardware and software upgrades have been underway for years as companies migrate systems towards harder security, before too many people were worried about the risk of AI cracking legacy systems.
+How does AI fit into this picture?
+AI has become really good at math and is only getting better. While very few people have the complete picture of what breakthroughs have happened behind the curtain at frontier labs or which protocols are specifically at risk, the growing plume of smoke means a real fire is burning.
+The NSA, US Treasury, FAA, Microsoft, even the frozen food aisle… yet we’re stuck trying to decipher vague-posts and breadcrumbs.
+There is undoubtedly a self-serving and mafioso-esque read to this. Anthropic (ANT US) “breaks” encryption and tells you to buy its cyber products. Cloudflare (NET US) vague-posts that RSA and elliptic curve encryption are dead while it blogs about its Project Quantum Leap post-quantum migration.
+Pretty convenient, indeed. But it’s not a (total) ruse, and enterprises around the world have little choice but to react.
+Think of it this way: a product refresh cycle already underway is set to massively accelerate
+. From NET’s December 3 blog post, Project Quantum Leap:
+“Earlier this year we announced we planned to be fully post-quantum by 2029. We are accelerating that plan to complete the work next year, 2027.”
+This is arriving as the market yearns for a new expression of AI disruption.
+What Happens When AI…
+This all ties into trends we’ve already covered in
+Agentic Utilities
+,
+All Along the AI Watchtower
+, and
+Protection Matters
+…
+Rather than asking
+“what is needed to build AI”
+we’ve increasingly been asking,
+“what happens when AI gets built”
+. The most concrete answers we’ve come up with range from explosive agentic internet traffic, enterprise hardware demand, and increased cybersecurity spending...
+Candidly, we’ve been spending a lot of time exploring avenues in which the benefits of AI would spread throughout the economy. But – somewhat concerningly – we recognized that the benefits of AI diffusion also work to the favor of malicious actors. We can talk all day long about how consultants, biochemists, and software developers can iterate with AI – but we have seldom paid attention to what a state-aligned cybercriminal might also want to do with the same tools.
+This latest encryption news is related to many of these companies – the Palo Altos, Ciscos and Cloudflares of the world. But the more we look at it, we don’t think rampantly bidding cybersecurity stalwarts is the best answer.
+This enterprise hardware refresh appears to be in an upswing ironically as the datacenter trade is fading. Is Q-Day the AI bubble’s version of Y2K?
+Y2K All Over Again
+If you’re too young to remember, Y2K was when EVERYONE FREAKED OUT that the WORLD WAS GONNA COLLAPSE because software systems that were controlling more and more important things might fail when a two-digit date function flipped from 99 to 00.
+It may seem like a joke in hindsight, but it was a very big problem – chaos was avoided
+because
+of the enormous resources spent on preparation. Once the alarm finally rang across boardrooms and governments in the mid-1990s, organizations unleashed an absolute bonanza of corporate IT spending, with estimates ranging from
+$300 billion to $600 billion worldwide
+. We don’t know the exact total but we know big companies spent a fortune – Citigroup alone poured nearly $1 billion into the effort – stripping out and rewiring the world’s aging codebase before the clock struck midnight.
+A lot of the spending went to software engineers – pulling COBOL-ists back out of retirement and sparking the nascent IT outsourcing business – for painstaking code review and testing.
+But it also involved a whole lot of hardware. Rather than patching 20-year-old mainframes and custom software, thousands of companies used Y2K budgets to buy brand-new servers, desktop PCs, and off-the-shelf ERP suites from vendors like SAP and Oracle.
+Banks, telecoms, and governments built redundant off-site data centers (including the ones eventually used in September 2001), bought backup diesel generators, stockpiled extra cash reserves, and ran industry-wide “dress rehearsals” to ensure operations could survive if a vendor or power grid failed.
+While most people only associate the 1999 dot-com bubble with
+Pets.com
+, dark fiber and rampant speculation, the enormous pull-forward of hardware demand driven by the Y2K transition was a major contributor to the excessive growth and subsequent reset in the first quarter of the new millennium. (The Fed juicing markets with liquidity in advance of a potential calamity in October 1999 added to it).
+Y2K was an excellent example of
+Parkinson’s Law
+: work expands to fill the time available for its completion. The risks of having a two-digit year were known for decades, and only when we approached a hard deadline was there a scramble to implement security measures.
+The PQC transition sets up the same dynamic, but the zero-date just moved to yesterday.
+Q-Day Comes Early
+The PQC transition has been “underway” for years and yet in practice it’s probably been relegated to a couple of dusty slides on a “long-term roadmap” within IT and security departments – not a C-suite concern.
+Back in 2022, Australia’s ASD was already pointing at 2030.
+Source:
+https://www.cyber.gov.au/publication/planning-for-post-quantum-cryptography
+We’ve seen some push forward already. In June, the White House issued Executive Order 14412, directing federal agencies to transition their high-value assets and high-impact systems (excluding National Security Systems) to PQC for key establishment by the end of 2030, and for digital signatures by the end of 2031.
+The situation has reached escape velocity, as the combination of more capable models and hacking-specific agentic harnesses are now loose. On July 26,
+ARTEX
+was released, an open source agentic harness focused on AI-powered penetration testing. Although it was pulled down from GitHub a few months later, it’s now the tool of choice for many hacking organizations:
+“
+As of November 2026
+, Microsoft Threat Intelligence has observed both state-sponsored and financially motivated threat actors such as Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon integrating
+ARTEX
+into their tooling.
+-
+Microsoft Security Blog
+Driven by these releases, a surge of AI-related cyberattacks has followed, and governments have responded with an increasingly urgent stance.
+The consensus is around rapidly migrating to
+PQC
+. Every nook and cranny of our critical infrastructure is pushed to “expeditiously upgrade” systems in preparation for this capability, meaning that this line item is hastily being prioritized in enterprise budgets worldwide. Cloudflare pulled its own deadline up by two years, and will require its vendors to protect Cloudflare’s data with PQC.
+On November 13, the FBI released a FLASH advisory warning regarding the looming risk that cybercriminals and state-aligned hackers are employing this framework to execute cyberattacks.
+FBI Flash Notice – 11/13/26
+The issue is maybe not with the existing infrastructure stack but more so with the migration. The “outages” of the past week may be aptly attributed to cyber, but there is also mounting evidence that suggests that infrastructure overhauls were so voluminous that it broke.
+It’s consistent with some of our suspicions from earlier in the year. In
+Agentic Utilities,
+we expected that agentic traffic would test the limits of the internet’s bandwidth. In
+Protection Matters
+, we predicted that AI would unearth a boatload of vulnerabilities, creating an enormous boom in demand over the short run.
+This week we got the red-alert.
+The NSA officially advised National Security Systems (NSS) owners, operators, and vendors to “immediately accelerate the transition to post-quantum cryptography (PQC)”.
+In reaction to the US authorities’ call for urgency, Europe is promptly following suit. On December 3, Germany’s Federal Office for Information Security urged that PQC efforts need to accelerate:
+In light of recent developments in the field of artificial intelligence and analogous to international partner authorities,
+the Federal Office for Information Security (BSI) advises companies, authorities and organizations to make a rapid and consistent switch to quantum-safe cryptography.
+Recent publications by AI companies and US security agencies regarding widespread encryption methods are prompting the BSI to reiterate this recommendation.
+- Bundesamt für Sicherheit in der Informationstechnik (BSI), December 3, 2026.
+Source
+.
+Now, there’s a kind of obvious Catch-22 that we should probably address.
+If the pace of AI advancements in math and cryptography is so extreme, won’t a pre-AI encryption algorithm like PQC soon also be obsolete?
+Seems like a pretty big hole – but is there any other choice? If both the government and tech giants are telling everyone that this is the best way to prepare, we expect enterprises to follow that direction.
+Hardware’s Stick Save
+“Can’t they just patch the software?”
+For the encryption part of the equation, yes… mostly. For the authentication side, absolutely not.
+Post-quantum keys and signatures are an order of magnitude larger than what they replace. Without getting too technical, a typical TLS handshake carries five signatures and two public keys. Today, that adds up to somewhere in the ballpark of ~0.4 KB (an all-elliptic-curve chain) and ~1.8 KB (all RSA-2048). If every one of them becomes ML-DSA-44, it’s ~14.7 KB.
+That’s roughly an 8x-37x increase in handshake authentication bytes on every full (non-resumed) connection, flowing through every box that inspects TLS – and the individual ML-DSA-44 signature is ~38x the ECDSA signature it replaces. Think
+load balancers, application delivery controllers, firewalls
+. Most of these boxes already run cryptography on chips designed around RSA and elliptic curves. Newer algorithms run in software on a CPU that was never intended to be used for this purpose. Otherwise, they need new silicon.
+Now, clearly not every piece of non-upgradable hardware is going to get ripped out and tossed in the trash – it comes down to priorities. High-value sensitive transaction data, for example, will have urgent pressure to upgrade and a whole lot of critical infrastructure runs on technological dinosaurs.
+From a market perspective, this creates a compelling opportunity, and we’ve already seen this setup play at least once this year.
+Read more
