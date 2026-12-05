@@ -1,0 +1,13 @@
+Source  : GameDev Report
+Title   : GameDev Reports Premium (23.11.26 - 27.11.26) - The trap of historical market data
+Date    : 2026-11-28 08:31 UTC
+Link    : https://gamedevreports.substack.com/p/gamedev-reports-premium-231126-271126
+────────────────────────────────────────────────────────────
+
+Hey guys! That’s the weekly weekend edition, and as you've noticed, I’ve started occasionally drafting mid/long-form posts with data-driven dives into topics that interest me. I’d love to hear your thoughts on this!
+The trap of historical market data
+When companies do market research, I often see that people are looking for segments that grow. Everyone wants to ride the wave, but if something is growing, it means more and more competitors (and money) will show up soon. And often, by this logic, doors are being closed on niches that look stagnant. Cause they’re not fancy-looking at all kinds of management meetings, and they’re not exciting.
+So I dug into Sensor Tower's mobile data (in-app purchase revenue by Game IQ sub-genre, Q1 2019 - Q3 2026) to see how a few "flat" sub-genres looked right before big releases happened, and how they looked after. So, let’s look at a couple of obvious (and not-so-obvious) examples.
+Coin Looters, early 2023: two years at $230-270M a quarter, revenue down 5% in 2022, and Coin Master generates 85% of the money, so the niche is monopolized. By all objective parameters, it’s a bad niche to jump in.
+Then Monopoly Go launched in April 2023, and the sub-genre hit $897M in Q1 2024. In 2025, it made $2.7B vs $1.0B in 2022. The interesting thing is that the new release hasn’t cannibalized the old leaders. Coin Master stayed at ~$215-250M a quarter, and Dice Dreams went from $20M in Q1 2023 to $53M in Q3 2024. Even without Monopoly Go, the rest of the sub-genre grew 37% (2025 vs 2022).
+Read more

@@ -1,0 +1,36 @@
+Source  : GameDev Report
+Title   : GameDiscoverCo: How Steam Fans Play Co-op Games | GameDev Reports is powered by Mellow
+Date    : 2026-12-02 17:02 UTC
+Link    : https://gamedevreports.substack.com/p/gamediscoverco-how-steam-fans-play
+────────────────────────────────────────────────────────────
+
+GameDiscoverCo surveyed more than 5,500 Steam players worldwide in October 2026
+. The sample skews toward more engaged players who actively buy games and follow giveaways.
+How Often They Play Co-op
+68.6% of respondents play online co-op. 29.3% play co-op games several times a week, 21.4% once every one or two weeks, and another 17.9% a few times a year.
+24% of respondents mainly play single-player games. Another 7.4% prefer PvP multiplayer.
+A word from our sponsor
+If a contractor drew it, the answer depends on the contract — and without one, it might not be you. Mellow contracts cover IP rights and NDAs from day one, so every asset belongs to your studio and your project stays confidential. Payments and compliance run in the same flow.
+See how it works →
+GameDiscoverCo writes that online co-op with voice chat is far more widespread than it may seem to older people whose friends don’t play this way. For many, these games have become an important place to socialize outside of home and work.
+Who They Play With
+37% of co-op players always play with the exact same group of friends. That is the most popular answer. Another 25.9% play with a mostly stable group, with some people rotating in and out.
+17.5% of respondents switch between several groups of friends, each with its own set of games.
+19.6% play with people they found through matchmaking. So it’s fair to say that ~80% of co-op players play with people they know.
+How Often They Switch Co-op Games
+GameDiscoverCo also asked an open-ended question: how often do players switch co-op games? The company wanted to check whether cheap friendslop titles speed up switching. It received ~2,000 usable responses.
+A low price does help. If a game costs less than $10 (or even $5), it’s easier for the whole group to buy it. Many friends will only buy expensive games on sale.
+Some players buy a game to go along with their friends, even if they would rather play something else. If most of the group wants to play a new game, everyone buys it.
+That said, the main constraint is time, not price. This is especially true for older players with jobs: their schedules simply can’t fit many gaming sessions.
+People also aren’t eager to switch games constantly. Many groups keep coming back to the same 3-4 games. One respondent described their time split over the past year as ~65% on the main game and 15%/10%/10% on everything else.
+Another player described a different scenario. Their group plays MMOs and competitive live-service games for a long time, proven “old” co-op games for less, and trending new releases for the first week or month.
+GameDiscoverCo notes that well-made smaller co-op games like Peak and R.E.P.O. hold players’ interest and partially keep new projects from breaking through. Respondents mentioned both games several times. Among bigger PvE projects, they mentioned Helldivers 2, as well as battle passes and time-limited rewards in bigger games.
+❗️In April, AppMagic
+estimated
+the average D30 Retention of friendslop games at ~3%. That’s low by Steam standards. R.E.P.O. was above average.
+New games also have to compete with big PvP and PvPvE projects that are constantly updated. One respondent wrote that it’s hard to convince friends to spend money on a new game when Fortnite is right there with updates every two weeks.
+❗️In October, GameDiscoverCo
+calculated
+that co-op games sell 3.53x their first-week copies in their first year. For non-co-op games, the multiplier is 2.5x.
+Source
+To receive new posts and support my work, consider becoming a free or paid subscriber. Paid subscribers have access to the GameDev Reports MCP & a set of additional features.

@@ -1,0 +1,352 @@
+{
+  "fetch_date": "2026-12-06",
+  "fetch_time": "2026-12-05T22:55:12.403505+00:00",
+  "stats": {
+    "new_podcast_episodes": 1,
+    "new_articles": 9,
+    "new_tweets": 20,
+    "total_podcasts": 1,
+    "total_articles": 9,
+    "total_tweets": 20
+  },
+  "podcasts": [
+    {
+      "source": "Latent Space",
+      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel &amp; Hugh Wimberly",
+      "date": "2026-12-04 19:38 UTC",
+      "link": "https://www.youtube.com/watch?v=KpqDOP3YoTo",
+      "orig_link": "",
+      "audio_url": "",
+      "duration": "",
+      "summary": "",
+      "lang": "en",
+      "chars": 101368,
+      "text_file": "data/2026-12-06/podcasts/latent_space__inside_ode_with_anthropics_15b_ai_services_be.txt"
+    }
+  ],
+  "articles": [
+    {
+      "source": "GameDev Report",
+      "title": "Weekly Gaming Reports Recap: November 30 - December 4 (2026)",
+      "date": "2026-12-04 18:50 UTC",
+      "link": "https://gamedevreports.substack.com/p/weekly-gaming-reports-recap-november-6b4",
+      "summary": "Console shipments will fall 19.5% in 2026; Korea's mobile IAP revenue fell ~7% to $4.9 billion while revenue per download hit a record $12.7.",
+      "chars": 28065,
+      "text_file": "data/2026-12-06/articles/gamedev_report__weekly_gaming_reports_recap_november_30_-_dec.txt"
+    },
+    {
+      "source": "GameDev Report",
+      "title": "Niko Partners: MENA-3 Gaming Market in 2026 | GameDev Reports is powered by Mellow",
+      "date": "2026-12-04 18:45 UTC",
+      "link": "https://gamedevreports.substack.com/p/niko-partners-mena-3-gaming-market",
+      "summary": "MENA-3 market to reach $2.94 billion by 2030; ARPU in the UAE to top $100 as early as 2026.",
+      "chars": 3557,
+      "text_file": "data/2026-12-06/articles/gamedev_report__niko_partners_mena-3_gaming_market_in_2026_ga.txt"
+    },
+    {
+      "source": "GameDev Report",
+      "title": "GameDiscoverCo: How Steam Fans Play Co-op Games | GameDev Reports is powered by Mellow",
+      "date": "2026-12-02 17:02 UTC",
+      "link": "https://gamedevreports.substack.com/p/gamediscoverco-how-steam-fans-play",
+      "summary": "68.6% of Steam fans play online co-op; most play with the same group of friends; time, not price, is the main constraint - and more in the new GameDiscoverCo Steam Fan Snapshot data.",
+      "chars": 3654,
+      "text_file": "data/2026-12-06/articles/gamedev_report__gamediscoverco_how_steam_fans_play_co-op_game.txt"
+    },
+    {
+      "source": "GameDev Report",
+      "title": "S&P Global Market Intelligence: Console Shipments Will Fall 19.5% in 2026 | GameDev Reports is powered by Mellow",
+      "date": "2026-12-01 14:41 UTC",
+      "link": "https://gamedevreports.substack.com/p/s-and-p-global-market-intelligence-0d1",
+      "summary": "Console shipments will drop to 33.9 million units this year and bottom out in 2027; Q3'26 shipments fell 36.5% YoY; S&P expects Xbox Series shipments to wind down toward zero.",
+      "chars": 6103,
+      "text_file": "data/2026-12-06/articles/gamedev_report__sp_global_market_intelligence_console_shipmen.txt"
+    },
+    {
+      "source": "GameDev Report",
+      "title": "Games and Numbers (November 19 — December 1, 2026) - GTA VI edition | GameDev Reports is powered by Mellow",
+      "date": "2026-12-01 08:30 UTC",
+      "link": "https://gamedevreports.substack.com/p/games-and-numbers-november-19-december",
+      "summary": "A biweekly report on the milestones PC/Console/Mobile games have reached. And all the data known so far about the GTA VI magnitude.",
+      "chars": 3368,
+      "text_file": "data/2026-12-06/articles/gamedev_report__games_and_numbers_november_19_december_1_2026.txt"
+    },
+    {
+      "source": "GameDev Report",
+      "title": "Sensor Tower: South Korea's Gaming Market in 2026 | GameDev Reports is powered by Mellow",
+      "date": "2026-11-30 08:31 UTC",
+      "link": "https://gamedevreports.substack.com/p/sensor-tower-south-koreas-gaming",
+      "summary": "Korea's mobile market is shrinking while RPD hits a record; plus PC/Console market insights and AION 2 case study.",
+      "chars": 11507,
+      "text_file": "data/2026-12-06/articles/gamedev_report__sensor_tower_south_koreas_gaming_market_in_20.txt"
+    },
+    {
+      "source": "GameDev Report",
+      "title": "GameDev Reports Premium (23.11.26 - 27.11.26) - The trap of historical market data",
+      "date": "2026-11-28 08:31 UTC",
+      "link": "https://gamedevreports.substack.com/p/gamedev-reports-premium-231126-271126",
+      "summary": "Would you have made Monopoly Go, Whiteout Survival or Pokémon TCG Pocket, looking at their genres before launch?",
+      "chars": 1542,
+      "text_file": "data/2026-12-06/articles/gamedev_report__gamedev_reports_premium_231126_-_271126_-_the.txt"
+    },
+    {
+      "source": "GameDev Report",
+      "title": "Weekly Gaming Reports Recap: November 23 - November 27 (2026)",
+      "date": "2026-11-27 20:19 UTC",
+      "link": "https://gamedevreports.substack.com/p/weekly-gaming-reports-recap-november-ca3",
+      "summary": "U.S. game spending fell 12% YoY in October; 50 game studios have already closed in 2026, just two short of the 2024 record.",
+      "chars": 37316,
+      "text_file": "data/2026-12-06/articles/gamedev_report__weekly_gaming_reports_recap_november_23_-_nov.txt"
+    },
+    {
+      "source": "GameDev Report",
+      "title": "ESA: What American Kids Want for the Holidays in 2026 | GameDev Reports is powered by Mellow",
+      "date": "2026-11-27 08:30 UTC",
+      "link": "https://gamedevreports.substack.com/p/esa-what-american-kids-want-for-the",
+      "summary": "58% of US kids will ask for a video game gift; 71% want their parents to play with them more often - and more in the ESA holiday survey.",
+      "chars": 2820,
+      "text_file": "data/2026-12-06/articles/gamedev_report__esa_what_american_kids_want_for_the_holidays_.txt"
+    }
+  ],
+  "tweets": [
+    {
+      "source": "Swyx",
+      "handle": "swyx",
+      "tweet_id": "2128964998018019495",
+      "date": "2026-12-04T21:29:44.000Z",
+      "text": "@lennysan @latentspacepod @OdeDevs https://t.co/LTUrPevlya",
+      "url": "https://x.com/swyx/status/2128964998018019495",
+      "likes": 5,
+      "retweets": 0,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Swyx",
+      "handle": "swyx",
+      "tweet_id": "2128964891298144590",
+      "date": "2026-12-04T21:29:18.000Z",
+      "text": "Forward Deployed Engineering is the fastest growing tech job sector according to @lennysan — and we're excited to launch our new FDE @latentspacepod!\n\nThis is the first podcast that @OdeDevs with Anthropic has EVER done — revealing the entire story from founding to raising $1.5B from Ant, Blackstone, Hellman & Friedman, Goldman Sachs etc as a team of ~100 people for a SERVICES business — and why quality FDE is both so hard and so valuable. \n\nstay a while and listen! and subscribe ofc",
+      "url": "https://x.com/swyx/status/2128964891298144590",
+      "likes": 59,
+      "retweets": 8,
+      "is_quote": true,
+      "quoted_id": "2128916495694430284"
+    },
+    {
+      "source": "Swyx",
+      "handle": "swyx",
+      "tweet_id": "2128936645152170067",
+      "date": "2026-12-04T19:37:04.000Z",
+      "text": "YESS https://t.co/EuEa9jMU8h",
+      "url": "https://x.com/swyx/status/2128936645152170067",
+      "likes": 47,
+      "retweets": 0,
+      "is_quote": true,
+      "quoted_id": "2128932614069444731"
+    },
+    {
+      "source": "Peter Yang",
+      "handle": "petergyang",
+      "tweet_id": "2129099347719782838",
+      "date": "2026-12-05T06:23:35.000Z",
+      "text": "If you enjoyed this, sign up for free to my newsletter to get my best AI and product guides.\n\nJoin 110,000+ subscribers here:\nhttps://t.co/yz9xcsfrhF",
+      "url": "https://x.com/petergyang/status/2129099347719782838",
+      "likes": 0,
+      "retweets": 0,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Peter Yang",
+      "handle": "petergyang",
+      "tweet_id": "2128920435064816074",
+      "date": "2026-12-04T18:32:39.000Z",
+      "text": "My \"work day\" now is getting my agents to start some ambitious tasks with some vague prompts and then playing a GTA 6 mission while checking in with the agents on my phone.",
+      "url": "https://x.com/petergyang/status/2128920435064816074",
+      "likes": 106,
+      "retweets": 0,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Peter Yang",
+      "handle": "petergyang",
+      "tweet_id": "2128900038587998660",
+      "date": "2026-12-04T17:11:36.000Z",
+      "text": "Maybe I'm a dinosaur, but I don't get the hype around cloud threads for everyday knowledge work.\n\n1. They can't use my main browser or computer, so they struggle to work with any site I need to stay signed in to. Yes, I can sign in on a VM, but it logs me out too often.\n\n2. For video editing and content work, I don't want to upload multiple GB to the cloud just to make edits.\n\nI get how cloud threads are great for coding though. \n\nAm I missing something?",
+      "url": "https://x.com/petergyang/status/2128900038587998660",
+      "likes": 206,
+      "retweets": 3,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Nan Yu",
+      "handle": "thenanyu",
+      "tweet_id": "2129013217884270813",
+      "date": "2026-12-05T00:41:20.000Z",
+      "text": "I'm forever long accomplished WoW and Magic players https://t.co/IiHCoed4dn",
+      "url": "https://x.com/thenanyu/status/2129013217884270813",
+      "likes": 36,
+      "retweets": 0,
+      "is_quote": true,
+      "quoted_id": "2128897128978067482"
+    },
+    {
+      "source": "Thariq",
+      "handle": "trq212",
+      "tweet_id": "2128935186499063961",
+      "date": "2026-12-04T19:31:16.000Z",
+      "text": "Really glad for all the transparency from AI companies to the public recently.\n\nCan’t overstate how much some of these were closely held secrets.",
+      "url": "https://x.com/trq212/status/2128935186499063961",
+      "likes": 2547,
+      "retweets": 37,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Thariq",
+      "handle": "trq212",
+      "tweet_id": "2128900569637208571",
+      "date": "2026-12-04T17:13:43.000Z",
+      "text": "swyx and I talk about why so many cracked pretraining and RL leads used to be guild leaders and games as proxies for achievement https://t.co/2QiFMC0JsC",
+      "url": "https://x.com/trq212/status/2128900569637208571",
+      "likes": 376,
+      "retweets": 13,
+      "is_quote": true,
+      "quoted_id": "2128897128978067482"
+    },
+    {
+      "source": "Google Labs",
+      "handle": "GoogleLabs",
+      "tweet_id": "2128938416318677249",
+      "date": "2026-12-04T19:44:06.000Z",
+      "text": "Project Genie is available for Google AI Ultra subscribers and Google AI Pro members can join the waitlist (we're letting more users off as we speak!)\n\nTry it today: https://t.co/2UNMXtCjWl",
+      "url": "https://x.com/GoogleLabs/status/2128938416318677249",
+      "likes": 37,
+      "retweets": 2,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Google Labs",
+      "handle": "GoogleLabs",
+      "tweet_id": "2128937977393095009",
+      "date": "2026-12-04T19:42:22.000Z",
+      "text": "While building Genie 4, we partnered with filmmakers &amp; artists like Anand Gandhi (@Memewala) and Will (@BLVCKLIGHTai) to push Project Genie on real creative ideas and build a tool that works the way storytellers think.\n\nSee behind-the-scenes here: https://t.co/ARf0adjQvI",
+      "url": "https://x.com/GoogleLabs/status/2128937977393095009",
+      "likes": 245,
+      "retweets": 19,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Guillermo Rauch",
+      "handle": "rauchg",
+      "tweet_id": "2129077574764732546",
+      "date": "2026-12-05T04:57:04.000Z",
+      "text": "https://t.co/0XcPpIskiC 2.0 is beautiful https://t.co/1E7u3garwR",
+      "url": "https://x.com/rauchg/status/2129077574764732546",
+      "likes": 224,
+      "retweets": 8,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Guillermo Rauch",
+      "handle": "rauchg",
+      "tweet_id": "2129060506384380266",
+      "date": "2026-12-05T03:49:15.000Z",
+      "text": "Free tokens on ▲ AI Gateway\nNot ZDR, but it's 🇺🇸 US inference and by a major lab https://t.co/nMMl4zSFDM",
+      "url": "https://x.com/rauchg/status/2129060506384380266",
+      "likes": 79,
+      "retweets": 2,
+      "is_quote": true,
+      "quoted_id": "2129056611050070019"
+    },
+    {
+      "source": "Guillermo Rauch",
+      "handle": "rauchg",
+      "tweet_id": "2129048868176507177",
+      "date": "2026-12-05T03:03:00.000Z",
+      "text": "I’ve found the best sushi in San Francisco",
+      "url": "https://x.com/rauchg/status/2129048868176507177",
+      "likes": 203,
+      "retweets": 0,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Aaron Levie",
+      "handle": "levie",
+      "tweet_id": "2129092696388354389",
+      "date": "2026-12-05T05:57:10.000Z",
+      "text": "This is increasingly true. Companies that are primarily focused on knowledge work - software, IT, consulting, design, trading, and so on - that get started today easily have a major leg up on any traditional enterprise in their space.\n\nThe way you drive workflows when agents are executing in most of the work, how you manage information so agents and people can easily work together, and even how you think about outputs and goals changes dramatically when you design a company with agents as the central driver of productivity. \n\nThis today lets 10 person companies increasingly act like 100 person companies. And 1,000 person companies eventually will operate with the output of 10,000 person companies. And so on.\n\nAs a result, this will change the competitive dynamics in many industries. Lots of industries will have new startups that start their companies from scratch this way, and deliver for more customers, higher quality, or at lower prices. But also you’ll see adjacent players enter new categories as a result of AI allowing companies to increase their ambitions and get into spaces next to them.\n\nGoing to be a very dynamic period in the coming years, but companies if they choose can totally get ahead of this. This is the work ahead for most organizations.",
+      "url": "https://x.com/levie/status/2129092696388354389",
+      "likes": 47,
+      "retweets": 5,
+      "is_quote": true,
+      "quoted_id": "2128197700608790626"
+    },
+    {
+      "source": "Garry Tan",
+      "handle": "garrytan",
+      "tweet_id": "2128996104624832709",
+      "date": "2026-12-04T23:33:20.000Z",
+      "text": "Zero to $80M annualized run rate in 7 months, 3 cofounders, fleet of agents\n\nA new era of scale through agentmaxxing is now here https://t.co/r7JuPbuihd",
+      "url": "https://x.com/garrytan/status/2128996104624832709",
+      "likes": 1403,
+      "retweets": 61,
+      "is_quote": true,
+      "quoted_id": "2128980687449702489"
+    },
+    {
+      "source": "Matt Turck",
+      "handle": "mattturck",
+      "tweet_id": "2128970909243330820",
+      "date": "2026-12-04T21:53:13.000Z",
+      "text": "Introducing Temporary Ventures https://t.co/cZThhW5jRK",
+      "url": "https://x.com/mattturck/status/2128970909243330820",
+      "likes": 114,
+      "retweets": 3,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Zara Zhang",
+      "handle": "zarazhangrui",
+      "tweet_id": "2128948875327349053",
+      "date": "2026-12-04T20:25:40.000Z",
+      "text": "Update: I found the perfect cafe, it’s happening! \n\nhttps://t.co/cXxRb8suIX",
+      "url": "https://x.com/zarazhangrui/status/2128948875327349053",
+      "likes": 1,
+      "retweets": 0,
+      "is_quote": true,
+      "quoted_id": "2128939130004570338"
+    },
+    {
+      "source": "Zara Zhang",
+      "handle": "zarazhangrui",
+      "tweet_id": "2128939420158169112",
+      "date": "2026-12-04T19:48:06.000Z",
+      "text": "Come redesign your personal website next Sat in SF!\n\nhttps://t.co/YVblfit7VP",
+      "url": "https://x.com/zarazhangrui/status/2128939420158169112",
+      "likes": 1,
+      "retweets": 0,
+      "is_quote": true,
+      "quoted_id": "2128939130004570338"
+    },
+    {
+      "source": "Zara Zhang",
+      "handle": "zarazhangrui",
+      "tweet_id": "2128939130004570338",
+      "date": "2026-12-04T19:46:57.000Z",
+      "text": "I'm hosting a pop-up cafe in SF next sat! This is for people who want their digital stuff to look good but aren't pro designers. Come give a makeover using a product I've been working on.\n\nNo design skills required! We will provide the pastries, the coffee, and the vibes 🥐 Drop in any time from 10am to 1:30pm\n\nRSVP: https://t.co/Hmlf9yMDEI",
+      "url": "https://x.com/zarazhangrui/status/2128939130004570338",
+      "likes": 97,
+      "retweets": 6,
+      "is_quote": false,
+      "quoted_id": null
+    }
+  ]
+}

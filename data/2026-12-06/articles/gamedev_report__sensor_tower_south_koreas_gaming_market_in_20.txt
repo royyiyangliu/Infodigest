@@ -1,0 +1,85 @@
+Source  : GameDev Report
+Title   : Sensor Tower: South Korea's Gaming Market in 2026 | GameDev Reports is powered by Mellow
+Date    : 2026-11-30 08:31 UTC
+Link    : https://gamedevreports.substack.com/p/sensor-tower-south-koreas-gaming
+────────────────────────────────────────────────────────────
+
+The report is based on Sensor Tower data: the mobile market, ad monetization, digital advertising (Pathmatics), PC and consoles (Video Game Insights), and web traffic.
+In the report, 2026 refers to the 12 months from October 2025 to September 2026.
+South Korea’s Mobile Market
+Revenue is Sensor Tower’s estimate for the App Store and Google Play. The report uses gross revenue and doesn’t include alternative Android stores, ad revenue, or payments outside the stores (D2C).
+Over the past 12 months, mobile games in South Korea were downloaded ~390 million times. In 2021, there were ~540 million downloads, so downloads fell 28% over five years.
+A word from our sponsor
+If a contractor drew it, the answer depends on the contract — and without one, it might not be you. Mellow contracts cover IP rights and NDAs from day one, so every asset belongs to your studio and your project stays confidential. Payments and compliance run in the same flow.
+See how it works →
+Mobile game IAP revenue in the country came to ~$4.9 billion in 2026. Compared with 2025 (~$5.3 billion), that is a drop of around 7%.
+❗️In its
+August report
+, Sensor Tower estimated Korean mobile market revenue in H1’26 at $2.32 billion (-10% YoY). RPG fell the most (-$297 million).
+At the same time, RPD (revenue per download) in Korea reached a record ~$12.7 in 2026. There are fewer players, but they pay more.
+RPG still generates the most money, but its share of IAP revenue fell from 66% in 2021 to 43% in 2026. Strategy’s share, on the other hand, nearly doubled over the same period, from 13% to 25%.
+Puzzle now leads in downloads. Its share grew from 17% to 32%.
+By subgenre, MMORPG remains the largest by revenue. However, the genre’s revenue fell 30% over the year, and downloads fell 47%.
+Idle RPGs were downloaded less often (-30% YoY), but they earn more (+57% YoY). Match Merge 2 is growing in both downloads (+21% YoY) and revenue (+94% YoY).
+Korean Mobile Publishers
+Overseas markets account for 92% of Korean mobile publishers’ downloads (88% in 2021) and 49% of their IAP revenue (44% in 2021).
+Leaders by global IAP revenue in Q1-Q3’26: Nexon (+14% vs. Q1-Q3’25), Netmarble (-33%), and Com2uS (+1%). Among the top 10, NCSOFT’s revenue fell the most over the same period (-52%).
+MapleStory: Idle RPG, which launched in November 2025, helped Nexon break into first place.
+Smaller companies are growing fastest: 5minLab (+760%), ACTIONFIT (+231%), and BillionaireGames (+135%). 111% (+64%) and Supercent (+108%) also grew notably.
+The top-grossing Korean mobile games in Q1-Q3’26: MapleStory: Idle RPG (+136%), Lineage M (-45%), and SOL: enchant (the only new game in the top 10 by revenue).
+Seven new releases made the top 10 by revenue growth.
+By spring 2026, monthly MMORPG revenue in Korea had fallen by more than half from its October 2025 level. But by September, the genre’s revenue had recovered thanks to three new releases: SOL: enchant by Netmarble (launched June 18; $88 million in Q1-Q3’26), Zeus: God of Pride by Com2uS (August 26; $42 million), and ECLIPSE: The Awakening by Smilegate (September 10; $17 million).
+All three games reached first place in downloads and revenue on the App Store and Google Play in Korea on launch day. The chart, by the way, shows SOL: enchant’s daily revenue dropping noticeably after Zeus: God of Pride launched. The games are clearly competing for the same audience.
+Among the ten fastest-growing Korean publishers, overseas revenue grew 92% in Q1-Q3’26 (from $160 million to $309 million, compared with Q2-Q4’25). In Korea, growth was only 8% (from $440 million to $480 million). Overseas markets drove almost 80% of the revenue growth.
+❗️I don’t think, though, it is fair to compare Q1-Q3 with Q2-Q4.
+MapleStory: Idle RPG earned more than $130 million in its first two months and $430 million in 11 months. MapleStory M earned several times less over the same period.
+CookieRun: Crumble brought in more than $23 million in Q3’26 and became the highest-earning game in Devsisters’ portfolio. Sensor Tower groups both games into one trend: well-known IPs are moving to a simpler format with auto-battle, auto-progression, and idle rewards.
+Overseas, Korean publishers earn the most from mid-core games (63% of IAP revenue; -15% YoY). Hybrid casual IAP revenue, on the other hand, doubled over the year, and its share reached 12%.
+Games from 111% and Supercent drove the growth of the hybrid casual segment. XP Hero by Supercent was downloaded more than 10 million times in Q1-Q3’26. The game earned $15 million from IAP and another $3 million from ads (17% of revenue).
+Overseas, Coop TD: Together by 111% now earns more than the company’s main hit, Lucky Defense. Sensor Tower attributes the game’s growth to active, regular updates.
+LiveOps
+Top mobile games ran more than 240 events per month on average in Q1-Q3’26. Coin Master (+26% YoY) and Whiteout Survival (+7% YoY) ran the most events. MONOPOLY GO! is the only one in the top with a decline (-7%).
+Gossip Harbor’s event count grew 122% YoY. In January 2024, the game had 72 events per month; in August 2026, it had 264. Over that period, the game’s monthly revenue grew 15x. Sensor Tower sees a direct link between event frequency and revenue growth.
+Events in MapleStory: Idle RPG are interconnected: resources for progress in one event can only be obtained in another, parallel one. A missed day in the 7-day reward streak can be restored with premium currency. New events are often built on ready-made frameworks, with only the interface and rewards changed.
+Ad Monetization
+Sensor Tower Ad Monetization data for 19 markets (excluding China) on iOS and Google Play, October 2025 - September 2026.
+Mobile games in 19 markets earned $12 billion in ad revenue from October 2025 to September 2026. The US accounts for 44% of that. Japan (7%), Germany (6%), and India (6%) follow.
+Puzzle accounts for 47% of ad revenue. Simulation is second (14%), and Arcade third (13%).
+In South Korea, AdMob accounts for most of games’ ad revenue (44%), with AppLovin at 20%. In the US, it’s the other way around: AppLovin has 42%, and AdMob 22%.
+Supercent earned more than $100 million from ads in Q1-Q3’26 and entered the world’s top 10 mobile publishers by ad revenue. Ads account for 86% of the company’s total revenue. Supercent games were downloaded almost 350 million times over that period.
+Snake Clash! and Pizza Ready! together bring Supercent 33% of its ad revenue; the company’s top 10 games account for 70% of all its money.
+Digital Advertising in South Korea
+Pathmatics by Sensor Tower data. Q1-Q3’26 is compared with Q2-Q4’25.
+Instagram is the main ad channel for games in Korea, with 31% of impressions (36% in Q2-Q4’25). YouTube’s share grew to 21%, and its impressions increased by 19%.
+Desktop display is growing fastest: impressions nearly doubled (+94%), and its share rose from 6% to 10%.
+For MMORPGs, desktop display already accounts for 55% of all impressions (up from 42%).
+In January-September 2026, Nexon increased its desktop display spend by 32%. This channel now accounts for 46% of the company’s digital ad spend in Korea. 71% of that money goes to advertising MapleStory and Mabinogi.
+Nexon has settled on a single approach for PC games. Overwatch (Nexon has published it in Korea since 2026) and Mabinogi Eternity are advertised with identical 160x600 vertical banners on the same Korean communities: DCinside, Ruliweb, and theqoo.
+PC and Console Market
+Video Game Insights (Sensor Tower) data. Only premium game sales on Steam, PlayStation, and Xbox are counted; in-game purchases are excluded. Xbox data is only available from 2025.
+Over 12 months (Q4’25-Q3’26), premium games on PC and consoles earned almost $32 billion. PlayStation accounts for 45% of revenue ($14.25 billion), Steam for 36% ($11.43 billion), and Xbox for 19% (almost $6 billion).
+Since 2021, Steam revenue has grown 57.3%, and PlayStation revenue 29.5%. But over the past year, Steam revenue barely changed (it was the same ~$11.4 billion in 2025), while PlayStation revenue grew about 12%.
+The leaders by revenue and by units sold over 12 months are the same: Battlefield 6, EA SPORTS FC 26, and ARC Raiders. Among Korean games, Crimson Desert made the top 10 by revenue (8th place).
+ARC Raiders by Embark Studios (a Nexon subsidiary) launched on October 30, 2025. According to Sensor Tower estimates, the game sold 10 million copies in six weeks and reached 20 million copies sold in seven months. In less than a year, ARC Raiders earned more than $620 million.
+❗️According to Nexon’s official data, ARC Raiders had sold
+16.3 million copies
+by the end of June 2026. Sensor Tower’s estimate is higher than the official figures.
+43% of ARC Raiders copies were sold on Steam, 34% on PlayStation, and 23% on Xbox.
+The 2.0 Frozen Trail update (October 8) pushed the game’s peak daily CCU on Steam to 131,000 players. Peak CCU nearly tripled.
+Crimson Desert by Pearl Abyss earned more than $420 million across three platforms. In March and April 2026, it was the top premium game by revenue on Steam, PlayStation, and Xbox.
+Crimson Desert accounts for 90% of Pearl Abyss’s premium game revenue and 38% of all copies sold. By copies sold, Black Desert is still the company’s leader (61%).
+Subnautica 2 by KRAFTON gathered more than 5 million Steam wishlists before launch. On launch day (May 2026), more than 2 million people bought the game. Peak CCU on Steam was ~468,000, and positive reviews hold above 90%.
+A word from our sponsor
+If a contractor drew it, the answer depends on the contract — and without one, it might not be you. Mellow contracts cover IP rights and NDAs from day one, so every asset belongs to your studio and your project stays confidential. Payments and compliance run in the same flow.
+See how it works →
+AION 2
+NCSOFT launched AION 2 differently in different regions. In South Korea, Taiwan, Hong Kong, and Macau, the game launched in November 2025 on mobile and PC (through its own PURPLE launcher) with cross-play. The global launch came in October 2026: PC only, on Steam and PURPLE, on servers separate from the Korean version.
+On mobile, AION 2 had earned $38 million by September 2026. South Korea accounted for 92% of that.
+AION 2 launched on Steam on October 5, 2026, as a free-to-play title. More than a million users downloaded it on day one, and more than 2 million in the first week. The game topped Steam’s global top sellers chart for seven days in a row.
+In the two weeks after launch, players spent almost $29 million in the Steam version. That is 78 times what the mobile version earned over the same period.
+AION 2’s peak CCU on Steam at launch was almost 400,000, and it stayed above 300,000 for the first two weeks. 48% of Steam players are from Europe, 20% from South America, and 17% from North America.
+After the Korean launch (November 2025), plaync.com’s unique visitors grew 56% in Korea and 174% overseas. The global launch in October 2026 increased overseas visitors by another 86%.
+More than 70% of the site’s traffic comes from direct visits and organic search: 80% in Korea and 71% overseas.
+AION 2’s ad channels differ by country. In Korea, YouTube accounts for 61% of impressions; in Japan, YouTube accounts for 53% and X for 46%; in Europe, the main channels are Instagram and Facebook.
+Source
+To receive new posts and support my work, consider becoming a free or paid subscriber. Paid subscribers have access to the GameDev Reports MCP & a set of additional features.

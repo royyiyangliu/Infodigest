@@ -1,0 +1,237 @@
+Source  : GameDev Report
+Title   : Weekly Gaming Reports Recap: November 30 - December 4 (2026)
+Date    : 2026-12-04 18:50 UTC
+Link    : https://gamedevreports.substack.com/p/weekly-gaming-reports-recap-november-6b4
+────────────────────────────────────────────────────────────
+
+Reports of the week:
+Sensor Tower: South Korea's Gaming Market in 2026
+Games and Numbers (November 19 — December 1, 2026) - GTA VI edition
+S&P Global Market Intelligence: Console Shipments Will Fall 19.5% in 2026
+GameDiscoverCo: How Steam Fans Play Co-op Games
+Niko Partners: MENA-3 Gaming Market in 2026
+Thanks for reading! Subscribe to receive gaming market updates daily. You can support the newsletter by becoming a paid subscriber too (comes with benefits!)
+Sensor Tower: South Korea's Gaming Market in 2026
+The report is based on Sensor Tower data: the mobile market, ad monetization, digital advertising (Pathmatics), PC and consoles (Video Game Insights), and web traffic.
+In the report, 2026 refers to the 12 months from October 2025 to September 2026.
+South Korea’s Mobile Market
+Revenue is Sensor Tower’s estimate for the App Store and Google Play. The report uses gross revenue and doesn’t include alternative Android stores, ad revenue, or payments outside the stores (D2C).
+Over the past 12 months, mobile games in South Korea were downloaded ~390 million times. In 2021, there were ~540 million downloads, so downloads fell 28% over five years.
+A word from our sponsor
+If a contractor drew it, the answer depends on the contract — and without one, it might not be you. Mellow contracts cover IP rights and NDAs from day one, so every asset belongs to your studio and your project stays confidential. Payments and compliance run in the same flow.
+See how it works →
+Mobile game IAP revenue in the country came to ~$4.9 billion in 2026. Compared with 2025 (~$5.3 billion), that is a drop of around 7%.
+❗️In its
+August report
+, Sensor Tower estimated Korean mobile market revenue in H1’26 at $2.32 billion (-10% YoY). RPG fell the most (-$297 million).
+At the same time, RPD (revenue per download) in Korea reached a record ~$12.7 in 2026. There are fewer players, but they pay more.
+RPG still generates the most money, but its share of IAP revenue fell from 66% in 2021 to 43% in 2026. Strategy’s share, on the other hand, nearly doubled over the same period, from 13% to 25%.
+Puzzle now leads in downloads. Its share grew from 17% to 32%.
+By subgenre, MMORPG remains the largest by revenue. However, the genre’s revenue fell 30% over the year, and downloads fell 47%.
+Idle RPGs were downloaded less often (-30% YoY), but they earn more (+57% YoY). Match Merge 2 is growing in both downloads (+21% YoY) and revenue (+94% YoY).
+Korean Mobile Publishers
+Overseas markets account for 92% of Korean mobile publishers’ downloads (88% in 2021) and 49% of their IAP revenue (44% in 2021).
+Leaders by global IAP revenue in Q1-Q3’26: Nexon (+14% vs. Q1-Q3’25), Netmarble (-33%), and Com2uS (+1%). Among the top 10, NCSOFT’s revenue fell the most over the same period (-52%).
+MapleStory: Idle RPG, which launched in November 2025, helped Nexon break into first place.
+Smaller companies are growing fastest: 5minLab (+760%), ACTIONFIT (+231%), and BillionaireGames (+135%). 111% (+64%) and Supercent (+108%) also grew notably.
+The top-grossing Korean mobile games in Q1-Q3’26: MapleStory: Idle RPG (+136%), Lineage M (-45%), and SOL: enchant (the only new game in the top 10 by revenue).
+Seven new releases made the top 10 by revenue growth.
+By spring 2026, monthly MMORPG revenue in Korea had fallen by more than half from its October 2025 level. But by September, the genre’s revenue had recovered thanks to three new releases: SOL: enchant by Netmarble (launched June 18; $88 million in Q1-Q3’26), Zeus: God of Pride by Com2uS (August 26; $42 million), and ECLIPSE: The Awakening by Smilegate (September 10; $17 million).
+All three games reached first place in downloads and revenue on the App Store and Google Play in Korea on launch day. The chart, by the way, shows SOL: enchant’s daily revenue dropping noticeably after Zeus: God of Pride launched. The games are clearly competing for the same audience.
+Among the ten fastest-growing Korean publishers, overseas revenue grew 92% in Q1-Q3’26 (from $160 million to $309 million, compared with Q2-Q4’25). In Korea, growth was only 8% (from $440 million to $480 million). Overseas markets drove almost 80% of the revenue growth.
+❗️I don’t think, though, it is fair to compare Q1-Q3 with Q2-Q4.
+MapleStory: Idle RPG earned more than $130 million in its first two months and $430 million in 11 months. MapleStory M earned several times less over the same period.
+CookieRun: Crumble brought in more than $23 million in Q3’26 and became the highest-earning game in Devsisters’ portfolio. Sensor Tower groups both games into one trend: well-known IPs are moving to a simpler format with auto-battle, auto-progression, and idle rewards.
+Overseas, Korean publishers earn the most from mid-core games (63% of IAP revenue; -15% YoY). Hybrid casual IAP revenue, on the other hand, doubled over the year, and its share reached 12%.
+Games from 111% and Supercent drove the growth of the hybrid casual segment. XP Hero by Supercent was downloaded more than 10 million times in Q1-Q3’26. The game earned $15 million from IAP and another $3 million from ads (17% of revenue).
+Overseas, Coop TD: Together by 111% now earns more than the company’s main hit, Lucky Defense. Sensor Tower attributes the game’s growth to active, regular updates.
+LiveOps
+Top mobile games ran more than 240 events per month on average in Q1-Q3’26. Coin Master (+26% YoY) and Whiteout Survival (+7% YoY) ran the most events. MONOPOLY GO! is the only one in the top with a decline (-7%).
+Gossip Harbor’s event count grew 122% YoY. In January 2024, the game had 72 events per month; in August 2026, it had 264. Over that period, the game’s monthly revenue grew 15x. Sensor Tower sees a direct link between event frequency and revenue growth.
+Events in MapleStory: Idle RPG are interconnected: resources for progress in one event can only be obtained in another, parallel one. A missed day in the 7-day reward streak can be restored with premium currency. New events are often built on ready-made frameworks, with only the interface and rewards changed.
+Ad Monetization
+Sensor Tower Ad Monetization data for 19 markets (excluding China) on iOS and Google Play, October 2025 - September 2026.
+Mobile games in 19 markets earned $12 billion in ad revenue from October 2025 to September 2026. The US accounts for 44% of that. Japan (7%), Germany (6%), and India (6%) follow.
+Puzzle accounts for 47% of ad revenue. Simulation is second (14%), and Arcade third (13%).
+In South Korea, AdMob accounts for most of games’ ad revenue (44%), with AppLovin at 20%. In the US, it’s the other way around: AppLovin has 42%, and AdMob 22%.
+Supercent earned more than $100 million from ads in Q1-Q3’26 and entered the world’s top 10 mobile publishers by ad revenue. Ads account for 86% of the company’s total revenue. Supercent games were downloaded almost 350 million times over that period.
+Snake Clash! and Pizza Ready! together bring Supercent 33% of its ad revenue; the company’s top 10 games account for 70% of all its money.
+Digital Advertising in South Korea
+Pathmatics by Sensor Tower data. Q1-Q3’26 is compared with Q2-Q4’25.
+Instagram is the main ad channel for games in Korea, with 31% of impressions (36% in Q2-Q4’25). YouTube’s share grew to 21%, and its impressions increased by 19%.
+Desktop display is growing fastest: impressions nearly doubled (+94%), and its share rose from 6% to 10%.
+For MMORPGs, desktop display already accounts for 55% of all impressions (up from 42%).
+In January-September 2026, Nexon increased its desktop display spend by 32%. This channel now accounts for 46% of the company’s digital ad spend in Korea. 71% of that money goes to advertising MapleStory and Mabinogi.
+Nexon has settled on a single approach for PC games. Overwatch (Nexon has published it in Korea since 2026) and Mabinogi Eternity are advertised with identical 160x600 vertical banners on the same Korean communities: DCinside, Ruliweb, and theqoo.
+PC and Console Market
+Video Game Insights (Sensor Tower) data. Only premium game sales on Steam, PlayStation, and Xbox are counted; in-game purchases are excluded. Xbox data is only available from 2025.
+Over 12 months (Q4’25-Q3’26), premium games on PC and consoles earned almost $32 billion. PlayStation accounts for 45% of revenue ($14.25 billion), Steam for 36% ($11.43 billion), and Xbox for 19% (almost $6 billion).
+Since 2021, Steam revenue has grown 57.3%, and PlayStation revenue 29.5%. But over the past year, Steam revenue barely changed (it was the same ~$11.4 billion in 2025), while PlayStation revenue grew about 12%.
+The leaders by revenue and by units sold over 12 months are the same: Battlefield 6, EA SPORTS FC 26, and ARC Raiders. Among Korean games, Crimson Desert made the top 10 by revenue (8th place).
+ARC Raiders by Embark Studios (a Nexon subsidiary) launched on October 30, 2025. According to Sensor Tower estimates, the game sold 10 million copies in six weeks and reached 20 million copies sold in seven months. In less than a year, ARC Raiders earned more than $620 million.
+❗️According to Nexon’s official data, ARC Raiders had sold
+16.3 million copies
+by the end of June 2026. Sensor Tower’s estimate is higher than the official figures.
+43% of ARC Raiders copies were sold on Steam, 34% on PlayStation, and 23% on Xbox.
+The 2.0 Frozen Trail update (October 8) pushed the game’s peak daily CCU on Steam to 131,000 players. Peak CCU nearly tripled.
+Crimson Desert by Pearl Abyss earned more than $420 million across three platforms. In March and April 2026, it was the top premium game by revenue on Steam, PlayStation, and Xbox.
+Crimson Desert accounts for 90% of Pearl Abyss’s premium game revenue and 38% of all copies sold. By copies sold, Black Desert is still the company’s leader (61%).
+Subnautica 2 by KRAFTON gathered more than 5 million Steam wishlists before launch. On launch day (May 2026), more than 2 million people bought the game. Peak CCU on Steam was ~468,000, and positive reviews hold above 90%.
+A word from our sponsor
+If a contractor drew it, the answer depends on the contract — and without one, it might not be you. Mellow contracts cover IP rights and NDAs from day one, so every asset belongs to your studio and your project stays confidential. Payments and compliance run in the same flow.
+See how it works →
+AION 2
+NCSOFT launched AION 2 differently in different regions. In South Korea, Taiwan, Hong Kong, and Macau, the game launched in November 2025 on mobile and PC (through its own PURPLE launcher) with cross-play. The global launch came in October 2026: PC only, on Steam and PURPLE, on servers separate from the Korean version.
+On mobile, AION 2 had earned $38 million by September 2026. South Korea accounted for 92% of that.
+AION 2 launched on Steam on October 5, 2026, as a free-to-play title. More than a million users downloaded it on day one, and more than 2 million in the first week. The game topped Steam’s global top sellers chart for seven days in a row.
+In the two weeks after launch, players spent almost $29 million in the Steam version. That is 78 times what the mobile version earned over the same period.
+AION 2’s peak CCU on Steam at launch was almost 400,000, and it stayed above 300,000 for the first two weeks. 48% of Steam players are from Europe, 20% from South America, and 17% from North America.
+After the Korean launch (November 2025), plaync.com’s unique visitors grew 56% in Korea and 174% overseas. The global launch in October 2026 increased overseas visitors by another 86%.
+More than 70% of the site’s traffic comes from direct visits and organic search: 80% in Korea and 71% overseas.
+AION 2’s ad channels differ by country. In Korea, YouTube accounts for 61% of impressions; in Japan, YouTube accounts for 53% and X for 46%; in Europe, the main channels are Instagram and Facebook.
+Source
+Games and Numbers (November 19 — December 1, 2026) - GTA VI edition
+GTA VI
+GTA VI by Rockstar Games made $3.79 billion on its first day of sales, becoming the biggest launch in entertainment history
+. 32.5 million copies had been sold before release. Rockstar reported the numbers itself. Before launch, Sensor Tower expected sales of 24.5 million copies and $2.36 billion in revenue.
+A word from our sponsor
+You found the right contractor, and they said yes. Now there’s a contract to draft, an NDA to sign, and a cross-border payment to set up. Mellow handles all of it in one flow — contracts with IP and NDA clauses, compliant payments, and every document in one place.
+See how it works →
+According to Alinea Analytics, GTA VI sold 53 million copies and earned $4.7 billion in its first week
+. 75.7% of copies were sold on PlayStation 5. Take-Two hasn't disclosed official first-week figures.
+Over 39 million people played GTA VI on PS5 in its first four days
+. They spent 683 million hours in the game - 17.4 hours per player on average. Sony calls it the biggest launch in PlayStation history.
+According to Circana, 61% of active PS5 users in the US and 56% of Xbox users worldwide played GTA VI on launch day
+.
+In its first week, the game accounted for over 40% of all playtime on these platforms
+- no other title had more than 7%.
+According to Ampere Analysis, over 2 million Xbox owners switched their region to New Zealand to play GTA VI early
+. 1.5 million of them were from the US and 600 thousand from the UK. On PS5, around 100 thousand Americans did the same - there, it requires creating a separate account.
+According to Stream Charts, GTA VI streams were watched for 420 million hours in the first week
+. That's almost three times the previous record, set by the Valorant closed beta in 2020.
+According to AppMagic, US mobile game spending fell to its lowest level of the year on GTA VI's launch day - $28.4 million
+. According to AppsFlyer, spending in mobile action and strategy games in the UK fell 24.5% in the first days after release.
+PC/Console games
+Tiny Bookshop by neoludic and Skystone Games has surpassed 1 million copies sold
+. The game came out in August 2025.
+Worst Class Ever, a school bully simulator by Chinese studio Funcore Games, sold 600 thousand copies in its first week
+.
+Queen's Domain by Freshly Baked Games and Future Friends Games sold over 300,000 copies in its first three weeks
+. The game was made by a two-person studio.
+The rhythm action game Ratatan by Ratata Arts sold 200,000 copies
+. It entered Early Access in September 2025 and fully launched in October 2026.
+Casualties: Unknown by Polish solo developer Orsoniks and Oro Interactive sold over 125 thousand copies in its first week
+. By release, the game had gathered 450 thousand wishlists, and 500 thousand people had played the demo.
+DREADMOOR by Dream Dock and Digital Vortex Entertainment was bought over 100 thousand times in ten days of Early Access
+.
+Mobile games
+Player spending in Monopoly GO by Scopely has surpassed $8 billion
+. The game launched in April 2023.
+According to AppMagic, Monster Hunter Outlanders by TiMi Studio Group earned $20 million from in-app purchases in its first month
+. Almost two-thirds of the revenue came from Japan.
+S&P Global Market Intelligence: Console Shipments Will Fall 19.5% in 2026
+The Kagan team at S&P Global Market Intelligence prepared the forecast in July 2026, and the Q3'26 data in November. Only shipments of home consoles from Microsoft, Sony, and Nintendo are counted.
+Market
+According to S&P Global Market Intelligence, console shipments will fall 19.5% in 2026 to 33.9 million units. A year earlier, driven by the Nintendo Switch 2 launch, they grew 13.5% to 42.1 million.
+In 2027, analysts expect a further decline to ~27.1 million consoles. After that, the market will gradually recover, reaching 37.4 million by 2030. That is still less than in 2025, though.
+A word from our sponsor
+The right artist for your game rarely lives down the street. Mellow takes distance out of the equation: contracts with IP and NDA clauses, cross-border compliance, and payments, all in one flow. Hire for talent, not for location.
+See how it works →
+The main reason for the decline is rising console prices. Manufacturers are raising prices because of the RAM and storage crisis.
+The recovery in the forecast rests on one assumption. S&P Global Market Intelligence analyst Neil Barbour expects the component crisis to ease enough by 2028 for Sony and Microsoft to release next-generation consoles at $600-800.
+For now, Barbour says, the market faces several problems at once. Hardware is either too old or too expensive for the median consumer. There are few system sellers outside a handful of big releases. And the economic situation doesn't let manufacturers cut prices.
+Platforms
+S&P expects 17.1 million Nintendo Switch 2 shipments in 2026. The original Switch had about the same in its second year after launch, and the Wii had a similar result.
+Nintendo itself expects Switch 2 sales to fall 16.9% in its second fiscal year to 16.5 million. In its first fiscal year, the console sold 19.86 million units.
+Besides the $50 price increase, analysts believe the lack of major releases in the near term will hold back Switch 2 sales. Pokémon Wind and Waves won't launch until late 2027.
+In 2025, the console's sixth year, PlayStation 5 shipments (all models) fell 15.2% YoY to 17.1 million. For 2026, S&P expects 13.2 million.
+In April 2026, Sony raised prices on all PS5 models because of the RAM crisis. The base PS5 went from $550 to $650, the Digital Edition from $500 to $600, and the PS5 Pro from $750 to $900. That is the second price increase in less than a year.
+Barbour believes these prices are a serious barrier for buyers of a six-year-old console. PS5 sales are already behind the PS4's, and the gap is widening.
+The analyst also doubts that the GTA VI release will significantly affect console sales. In November, Barbour added that he sees no link between console sales and the hype around GTA VI. PS5 sales are already close to the PS4's lifetime sales, so most of the GTA audience on PlayStation may already own the console.
+Ahead of a release like this, manufacturers usually run aggressive discounts and bundles. But right now, Barbour says, console production costs don't allow it. He does allow, though, that the game may exceed expectations and bring in new buyers.
+PS5 Pro, meanwhile, has been selling better over the past few quarters. Barbour attributes this to players hoping for better performance in GTA VI.
+S&P's model assumes a PlayStation 6 launch in 2028: by its estimates, Sony will sell 4 million consoles in the first year and 17.2 million units by 2030.
+❗️
+Newzoo's September report
+modeled the next console generation even earlier, in late 2027. However, Newzoo believes the console install base won't grow: new consoles will mostly be bought by people who already own one.
+In 2025, Microsoft shipped 3.2 million Xbox Series X|S consoles, its worst annual result ever. In Q1'26, quarterly shipments fell below 500,000 for the first time in S&P's tracking history.
+S&P expects 2.5 million Xbox Series units shipped in 2026; after that, analysts believe shipments will quickly decline to zero.
+Barbour attributes the decline to a weak lineup of Microsoft's own games, a subscription-first strategy that didn't noticeably help console sales, and pricing. At the time of the July forecast, the Xbox Series X cost $100 more than a standard PS5.
+In August, Microsoft raised prices again: the Xbox Series X went from $649.99 to $799.99, and the Series S from $399.99 to $499.99. That is the third increase in 15 months. The Series X now costs $150 more than a standard PS5.
+Barbour says the gap between Xbox Series and Xbox One sales is wider than for PlayStation.
+The Series S share of Xbox sales is growing again. Barbour suggests its price advantage has become more noticeable as other consoles get more expensive.
+❗️According to Circana, Xbox unit sales in the U.S. fell 33% YoY over the first eight months of 2026, the lowest on record (
+August recap
+).
+The next Xbox (Project Helix) will support both Xbox and PC games, and it will also have backward compatibility. It will most likely cost more than current systems. Barbour sees a risk that the console will become a product for a small audience of dedicated enthusiasts.
+S&P expects the new Xbox to sell around 2 million units in its first year and 7.3 million by 2030. Reality may differ significantly from the forecast, though.
+Q3'26 Shipments
+❗️Xbox shipments are S&P estimates based on Microsoft's gaming revenue.
+In Q3'26, console shipments fell 36.5% YoY to 6.383 million. In Q3'25, 10.056 million consoles were shipped.
+Nintendo was hit the hardest, accounting for 59% of the decline. Switch 2 shipments dropped from 5.5 million to 3.3 million.
+Sony accounts for 38.7% of the decline. PlayStation shipments fell 35.3% to 2.6 million. Xbox shipments fell 14.2% to 500,000.
+S&P acknowledges that big releases like GTA VI and The Legend of Zelda: Ocarina of Time remake can boost console sales for a while. But the effect is temporary and fades fairly quickly because of console prices.
+Source
+,
+Source for Q3'26 data
+GameDiscoverCo: How Steam Fans Play Co-op Games
+GameDiscoverCo surveyed more than 5,500 Steam players worldwide in October 2026
+. The sample skews toward more engaged players who actively buy games and follow giveaways.
+How Often They Play Co-op
+68.6% of respondents play online co-op. 29.3% play co-op games several times a week, 21.4% once every one or two weeks, and another 17.9% a few times a year.
+24% of respondents mainly play single-player games. Another 7.4% prefer PvP multiplayer.
+A word from our sponsor
+If a contractor drew it, the answer depends on the contract — and without one, it might not be you. Mellow contracts cover IP rights and NDAs from day one, so every asset belongs to your studio and your project stays confidential. Payments and compliance run in the same flow.
+See how it works →
+GameDiscoverCo writes that online co-op with voice chat is far more widespread than it may seem to older people whose friends don’t play this way. For many, these games have become an important place to socialize outside of home and work.
+Who They Play With
+37% of co-op players always play with the exact same group of friends. That is the most popular answer. Another 25.9% play with a mostly stable group, with some people rotating in and out.
+17.5% of respondents switch between several groups of friends, each with its own set of games.
+19.6% play with people they found through matchmaking. So it’s fair to say that ~80% of co-op players play with people they know.
+How Often They Switch Co-op Games
+GameDiscoverCo also asked an open-ended question: how often do players switch co-op games? The company wanted to check whether cheap friendslop titles speed up switching. It received ~2,000 usable responses.
+A low price does help. If a game costs less than $10 (or even $5), it’s easier for the whole group to buy it. Many friends will only buy expensive games on sale.
+Some players buy a game to go along with their friends, even if they would rather play something else. If most of the group wants to play a new game, everyone buys it.
+That said, the main constraint is time, not price. This is especially true for older players with jobs: their schedules simply can’t fit many gaming sessions.
+People also aren’t eager to switch games constantly. Many groups keep coming back to the same 3-4 games. One respondent described their time split over the past year as ~65% on the main game and 15%/10%/10% on everything else.
+Another player described a different scenario. Their group plays MMOs and competitive live-service games for a long time, proven “old” co-op games for less, and trending new releases for the first week or month.
+GameDiscoverCo notes that well-made smaller co-op games like Peak and R.E.P.O. hold players’ interest and partially keep new projects from breaking through. Respondents mentioned both games several times. Among bigger PvE projects, they mentioned Helldivers 2, as well as battle passes and time-limited rewards in bigger games.
+❗️In April, AppMagic
+estimated
+the average D30 Retention of friendslop games at ~3%. That’s low by Steam standards. R.E.P.O. was above average.
+New games also have to compete with big PvP and PvPvE projects that are constantly updated. One respondent wrote that it’s hard to convince friends to spend money on a new game when Fortnite is right there with updates every two weeks.
+❗️In October, GameDiscoverCo
+calculated
+that co-op games sell 3.53x their first-week copies in their first year. For non-co-op games, the multiplier is 2.5x.
+Source
+Niko Partners: MENA-3 Gaming Market in 2026
+Niko Partners covers three markets in the region (MENA-3): Egypt, Saudi Arabia, and the UAE. Players are people who have played on PC, mobile, or console for at least 60 minutes in the past 30 days. Player behavior data was collected through a survey.
+Market
+In 2025, players in MENA-3 spent $2.15 billion on games (+7.1% YoY). In 2026, Niko Partners expects growth to accelerate to 7.8%, with revenue reaching $2.31 billion.
+By 2030, the market will grow to $2.94 billion at a 6.5% CAGR, according to the company's estimates. Among the regions Niko Partners tracks, only India is growing faster.
+❗️The market figures match
+Niko Partners’ June model
+. Back then, the analysts promised to update the forecast in November 2026 to account for the conflict in the region, but the estimates stayed the same.
+Analysts expect MENA-3 to have the fastest ARPU growth of all regions. By 2030, ARPU should reach $38, almost $10 more than in 2025.
+ARPU in the UAE will surpass $100 as early as 2026. In 2024, it was $84.6 (
+according to Xsolla and Niko Partners
+).
+A word from our sponsor
+You found the right contractor, and they said yes. Now there’s a contract to draft, an NDA to sign, and a cross-border payment to set up. Mellow handles all of it in one flow — contracts with IP and NDA clauses, compliant payments, and every document in one place.
+See how it works →
+Niko Partners notes that over the year, the region gained both more high-spending players and more players who don’t pay at all. So, in the analysts’ view, market growth will depend more on retaining and monetizing the top spenders than on converting everyone else.
+Growth drivers, according to Niko Partners: localized content, simpler regulation, rising ARPPU, and growing disposable incomes. Geopolitical instability in the region may cause problems, but analysts say only in the short term.
+Audience and Preferences
+The average player in MENA-3 is 33 years old. Egypt has the largest youth player population.
+On average, players in the region spend 12 hours per week gaming. Playtime grew in all three countries. Last year,
+according to Niko Partners
+, it was 10.2 hours.
+Players in Egypt play the most: 12.7 hours per week across PC, mobile, and console. A year ago, it was 11.8 hours.
+More than a third of players in MENA-3 are women. That’s over 25 million people across the three countries.
+40.9% of respondents watch game-related videos and livestreams; 25.3% take part in online gaming communities.
+Respecting religious values is the second most important localization factor players consider when choosing a new game (13.5%). Dedicated servers and better connectivity come first (16.4%), and in-game representation is third (11.1%). Arabic text translation is only fourth (10.7%).
+Esports and Regulation
+Saudi Arabia continues to position itself as a global gaming and esports hub under Vision 2030. Government bodies, PIF-backed companies, and private organizations are all investing in the industry. Key events include the Esports World Cup and the upcoming Esports Nations Cup.
+Regulators in the region are focused on children’s online safety. Egypt has fully banned Roblox, while Saudi Arabia and the UAE introduced temporary restrictions to strengthen content moderation.
+Saudi Arabia introduced a 21+ age rating. Games like Grand Theft Auto can now be approved with minimal changes or none at all.
+Source

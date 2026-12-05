@@ -1,0 +1,51 @@
+Source  : GameDev Report
+Title   : S&P Global Market Intelligence: Console Shipments Will Fall 19.5% in 2026 | GameDev Reports is powered by Mellow
+Date    : 2026-12-01 14:41 UTC
+Link    : https://gamedevreports.substack.com/p/s-and-p-global-market-intelligence-0d1
+────────────────────────────────────────────────────────────
+
+The Kagan team at S&P Global Market Intelligence prepared the forecast in July 2026, and the Q3'26 data in November. Only shipments of home consoles from Microsoft, Sony, and Nintendo are counted.
+Market
+According to S&P Global Market Intelligence, console shipments will fall 19.5% in 2026 to 33.9 million units. A year earlier, driven by the Nintendo Switch 2 launch, they grew 13.5% to 42.1 million.
+In 2027, analysts expect a further decline to ~27.1 million consoles. After that, the market will gradually recover, reaching 37.4 million by 2030. That is still less than in 2025, though.
+A word from our sponsor
+The right artist for your game rarely lives down the street. Mellow takes distance out of the equation: contracts with IP and NDA clauses, cross-border compliance, and payments, all in one flow. Hire for talent, not for location.
+See how it works →
+The main reason for the decline is rising console prices. Manufacturers are raising prices because of the RAM and storage crisis.
+The recovery in the forecast rests on one assumption. S&P Global Market Intelligence analyst Neil Barbour expects the component crisis to ease enough by 2028 for Sony and Microsoft to release next-generation consoles at $600-800.
+For now, Barbour says, the market faces several problems at once. Hardware is either too old or too expensive for the median consumer. There are few system sellers outside a handful of big releases. And the economic situation doesn't let manufacturers cut prices.
+Platforms
+S&P expects 17.1 million Nintendo Switch 2 shipments in 2026. The original Switch had about the same in its second year after launch, and the Wii had a similar result.
+Nintendo itself expects Switch 2 sales to fall 16.9% in its second fiscal year to 16.5 million. In its first fiscal year, the console sold 19.86 million units.
+Besides the $50 price increase, analysts believe the lack of major releases in the near term will hold back Switch 2 sales. Pokémon Wind and Waves won't launch until late 2027.
+In 2025, the console's sixth year, PlayStation 5 shipments (all models) fell 15.2% YoY to 17.1 million. For 2026, S&P expects 13.2 million.
+In April 2026, Sony raised prices on all PS5 models because of the RAM crisis. The base PS5 went from $550 to $650, the Digital Edition from $500 to $600, and the PS5 Pro from $750 to $900. That is the second price increase in less than a year.
+Barbour believes these prices are a serious barrier for buyers of a six-year-old console. PS5 sales are already behind the PS4's, and the gap is widening.
+The analyst also doubts that the GTA VI release will significantly affect console sales. In November, Barbour added that he sees no link between console sales and the hype around GTA VI. PS5 sales are already close to the PS4's lifetime sales, so most of the GTA audience on PlayStation may already own the console.
+Ahead of a release like this, manufacturers usually run aggressive discounts and bundles. But right now, Barbour says, console production costs don't allow it. He does allow, though, that the game may exceed expectations and bring in new buyers.
+PS5 Pro, meanwhile, has been selling better over the past few quarters. Barbour attributes this to players hoping for better performance in GTA VI.
+S&P's model assumes a PlayStation 6 launch in 2028: by its estimates, Sony will sell 4 million consoles in the first year and 17.2 million units by 2030.
+❗️
+Newzoo's September report
+modeled the next console generation even earlier, in late 2027. However, Newzoo believes the console install base won't grow: new consoles will mostly be bought by people who already own one.
+In 2025, Microsoft shipped 3.2 million Xbox Series X|S consoles, its worst annual result ever. In Q1'26, quarterly shipments fell below 500,000 for the first time in S&P's tracking history.
+S&P expects 2.5 million Xbox Series units shipped in 2026; after that, analysts believe shipments will quickly decline to zero.
+Barbour attributes the decline to a weak lineup of Microsoft's own games, a subscription-first strategy that didn't noticeably help console sales, and pricing. At the time of the July forecast, the Xbox Series X cost $100 more than a standard PS5.
+In August, Microsoft raised prices again: the Xbox Series X went from $649.99 to $799.99, and the Series S from $399.99 to $499.99. That is the third increase in 15 months. The Series X now costs $150 more than a standard PS5.
+Barbour says the gap between Xbox Series and Xbox One sales is wider than for PlayStation.
+The Series S share of Xbox sales is growing again. Barbour suggests its price advantage has become more noticeable as other consoles get more expensive.
+❗️According to Circana, Xbox unit sales in the U.S. fell 33% YoY over the first eight months of 2026, the lowest on record (
+August recap
+).
+The next Xbox (Project Helix) will support both Xbox and PC games, and it will also have backward compatibility. It will most likely cost more than current systems. Barbour sees a risk that the console will become a product for a small audience of dedicated enthusiasts.
+S&P expects the new Xbox to sell around 2 million units in its first year and 7.3 million by 2030. Reality may differ significantly from the forecast, though.
+Q3'26 Shipments
+❗️Xbox shipments are S&P estimates based on Microsoft's gaming revenue.
+In Q3'26, console shipments fell 36.5% YoY to 6.383 million. In Q3'25, 10.056 million consoles were shipped.
+Nintendo was hit the hardest, accounting for 59% of the decline. Switch 2 shipments dropped from 5.5 million to 3.3 million.
+Sony accounts for 38.7% of the decline. PlayStation shipments fell 35.3% to 2.6 million. Xbox shipments fell 14.2% to 500,000.
+S&P acknowledges that big releases like GTA VI and The Legend of Zelda: Ocarina of Time remake can boost console sales for a while. But the effect is temporary and fades fairly quickly because of console prices.
+Source
+,
+Source for Q3'26 data
+To receive new posts and support my work, consider becoming a free or paid subscriber. Paid subscribers have access to the GameDev Reports MCP & a set of additional features.
