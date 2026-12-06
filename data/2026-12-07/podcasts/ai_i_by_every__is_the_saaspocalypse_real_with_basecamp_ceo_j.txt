@@ -1,0 +1,1933 @@
+Source  : AI & I by Every
+Title   : Is the SaaSpocalypse Real? With Basecamp CEO Jason Fried
+Date    : 2026-12-04 18:53 UTC
+Link    : https://www.youtube.com/watch?v=8EVMh017XPk
+────────────────────────────────────────────────────────────
+
+Now there's new things we have to think about, which is like the product still has to be an idea.
+
+It still has to have a vision.
+
+It still has to have edges.
+
+It still has to be a complete idea.
+
+And now that everyone can throw things in the mix, it's very easy for things to sprawl.
+
+And you almost get suburban sprawl in your product.
+
+And you got to be careful of that too.
+
+So that's a new thing we have to keep an eye out for.
+
+But it's a good problem to have.
+
+Basecamp is one of the most widely used pieces of software in existence.
+
+They have over 84 million accounts on their platform and they've become a focal point for defining how a generation of people do work and think about how to build software.
+
+But they were built for a time when engineering was hard.
+
+And now agents can basically one-shot a simple version of Basecamp overnight.
+
+So that's why I wanted to bring Jason Fried on the show to talk about what it's like to run Basecamp in the AI era.
+
+That's right.
+
+And, you know, it's November 2026.
+
+And about a year ago, you caught up with Jason and Basecamp was not using AI.
+
+Can you tell me what has changed in that year?
+
+Yeah, it's really interesting because we had that conversation.
+
+It was right after I think Opus 4.5 came out and he was like, yeah, we use it to ask questions and like learn about documentation, but we never have it write code for us.
+
+And I think at the time that was...
+
+kind of because DHH, his partner, his technical partner, CTO, was very publicly anti-using AI.
+
+He said something like, every time I use AI, I can feel the competence leaking out of my fingers.
+
+And on the show a year ago, I was like, Jason, you got to come to every... You got to see what's happening because I think there's something crazy happening that you're missing.
+
+And it's a year later now, and he's like, oh yeah, we're using it all the time.
+
+And it's so interesting to watch such a...
+
+great product thinker, rejigger his whole philosophy and worldview in real time in response to AI.
+
+I can't blame DHH for not being on the AI train early on because I really think of Basecamp as a team of artisans, right?
+
+Like the craft that they bring to their design is really next level.
+
+And it's a felt experience.
+
+If you've ever used Basecamp, you know that they have this design philosophy, which actually we use at every, that renders really beautiful software that was, as you said, created in a world when software was really expensive.
+
+So...
+
+How are they using AI to not change that, right?
+
+To like maintain this caliber of work that they want to enable?
+
+That's such a good question.
+
+And yeah, he has this really good analogy of because you can make anything, it's really easy to create this sort of suburban sprawl with AI, which is a product where everything feels kind of the same.
+
+There's a lot of different things, but they don't all go together.
+
+It doesn't feel alive versus...
+
+his feeling of a great product, which is something like a city where, uh, and in particular neighborhood, yeah, there's, there's lots of diversity.
+
+There's lots of different things, but it all kind of feels alive and like it goes together and, and whatever you need is kind of close at hand.
+
+And, uh,
+
+I think he's definitely trying to reshape his, you know, their product design or product building philosophy is called ShapeUp.
+
+And he's trying to reshape ShapeUp in real time.
+
+And we got an early glimpse of some of the things that he's starting to learn.
+
+So, for example, they're moving much more towards a demo culture where if you have an idea, you should just make it and then and then everyone tries it to see how it feels.
+
+But you have to be really careful about making sure that you don't just add every single feature to your product.
+
+You need ruthless editing in a world where anyone can generate anything.
+
+You need ruthless editing to make everything coherent and stick together.
+
+And they're trying to adapt to the ability to explore so many different options and then also to narrow into something cohesive.
+
+And it's also really raising their ambition level.
+
+Like he told me that they rewrote the entirety of Hay, the back end of Hay, which is their email app.
+
+over the course of a couple weeks, which they would have never done previously because it would have been too hard.
+
+And they just did it.
+
+And I think that's such an interesting thing to watch happen for a company like 37signals and a product like Basecamp or Hay.
+
+I love this.
+
+I'm kind of having this visual where Jason and the base camp team are the Jane Jacobs of our time, you know, where they're like trying to prevent Robert Moses, a.k.a.
+
+Obis 5-5, from just like sloppifying the Internet.
+
+But using his tools in order to get it done.
+
+Exactly.
+
+So we'll have an AI version of ShapeUp so that we can live in the West Village of the Internet.
+
+You're hurting your first, folks.
+
+And now let's get into the interview.
+
+Jason, welcome to the show.
+
+Hey, thanks, Dan.
+
+It's good to be here.
+
+So I am psyched to have you back.
+
+You were on the show almost exactly a year ago, and I think things have changed.
+
+You know, when we talked last time, you were using AI, but, you know, at 37 Signals, at Basecamp, you weren't using it to write code.
+
+I think you had some questions about, is this something that,
+
+you can actually build a breakout product with versus something that maybe you can just make personal stuff for yourself.
+
+And it seems like now, I mean, you know, Basecamp, you guys integrated agents and there's a lot of like really interesting things happening there.
+
+And I also see you playing a lot with vibe coding stuff.
+
+You made this really cool writing tool right on, um,
+
+And I just want to understand, like, from last year to this year, like, what's changed?
+
+Where are you now?
+
+What's on your mind?
+
+Sure.
+
+Well, the technology has obviously changed.
+
+Things have gotten considerably better.
+
+And, you know, they'll only get better and better and better from this point on.
+
+So I think that was the first thing that really changed for me.
+
+Was it, what, November or something last year when things really started to shift?
+
+And then, like, Opus 5.5, I think, became...
+
+It's so good at what it does that it just became so obvious at that point that, hey...
+
+There's a new tool in the toolbox here, and it might replace a bunch of other tools.
+
+And wow, this is actually fun.
+
+And what's interesting about it, too, is that, you know, for my career arc, so when I started way back in the 90s, like mid to late 90s, I did everything by hand.
+
+I did all myself.
+
+So I could build products, well, websites at the time on my own.
+
+I did all the HTML, CSS by hand, all that stuff, which was super fun.
+
+Yeah.
+
+And then as we got into base camp, I did a lot of the work by hand and all that stuff.
+
+And then over time, as we grew the company, I delegated more.
+
+So my my muscles atrophied a bit, like my coding muscles atrophied a bit, my CSS muscles atrophied a bit.
+
+And then over the past few years, I hadn't really done a whole lot of work, like specific like hands on work.
+
+I've done a lot of work, but not hands on work anymore.
+
+Other people did that.
+
+And so it's really particularly exciting for me now is that like I can get back into actually building things myself again, like I did 30 years ago, almost, because now I have the skills again.
+
+And the skills now are English and understanding what I want and having a vision for something and be able to massage it and get it right.
+
+Um, and knowing how products should feel and knowing how products should work and understanding where the lines are, all that stuff, all the things I've always been good at, I can now implement again without having to ask anyone else to do it.
+
+And right on as a quick example of that, which is this writing tool I built, which I've wanted to build for like a decade or so.
+
+And I didn't know how to do it.
+
+I knew what I wanted exactly, but I didn't know how to do it.
+
+And I couldn't realistically pull anyone off any projects that we're working on internally at 37 Signals because it's sort of a side project for me.
+
+And it's not really a commercially viable thing anyway.
+
+And there's just no way it ever would have happened.
+
+There's just, it just would never have happened.
+
+It'd be this idea I had that never went anywhere.
+
+And then I eventually like took a weekend and made it myself.
+
+Yeah.
+
+I'm using Claude.
+
+And that was another big breakthrough for me.
+
+But that was my second AI project.
+
+My first one was actually the world clock for Omachi.
+
+That was the first thing I did solo with AI.
+
+And that was a kind of a big eye opener for me and super fun.
+
+So a lot to go on there.
+
+Thanks to Google Gemini for sponsoring this episode.
+
+A month ago, if you'd asked me which AI models I'd use every day, to be honest, Gemini wouldn't have been anywhere near the list.
+
+And now with the Gemini 4 family of models, especially Gemini 4 Neon, Google's back in the running.
+
+And because they're sponsoring this episode, I'm just going to share what actually stood out to our team.
+
+The first thing is that Neon is actually a really great writer.
+
+In our early testing at Every, Katie Parrott, one of our staff writers, stayed up until midnight writing with Neon.
+
+And I found that too.
+
+Its voice is just different from other models.
+
+And I found that it's actually very good at unfurling long arguments in prose that doesn't sound like slop.
+
+Mike Taylor, who runs evals for us, handed it 195 reader surveys.
+
+And without being asked, Neon caught insights that every previous model had missed.
+
+It's also a really great day-to-day coder, and it finds and fixes bugs and performance issues that other models miss.
+
+That said, I don't use Neon for everything.
+
+Neon can be a bit slow, and its top end on coding just doesn't match some of the other models on the frontier.
+
+It also tends to produce designs that are just too cluttered for me to use.
+
+But for the first time in years, I'm genuinely flipping back and forth into Google models for doing real day-to-day work.
+
+Google built Gemini 4 for daily production work with Frontier Intelligence.
+
+You can write emails or refactor code across multiple files without breaking anything.
+
+We test a lot of models at every, and the right one depends on the job you have to do.
+
+But if you haven't tried Gemini lately, Neon is worth adding to the mix.
+
+It's live in Google Antigravity, the Gemini API, and the Gemini app.
+
+And now back to the show.
+
+There's a lot of places that we could go.
+
+But one of the things I'm most interested in is you have a team.
+
+And so you could get this stuff built.
+
+And when are you kind of bringing in the team to do this versus your own stuff?
+
+And how has it changed how you all work together and what you all work on?
+
+Since if you're vibe coding stuff in your spare time, I'm sure the rest of the team is doing that too.
+
+Yeah, spare time, personal projects.
+
+Like I wouldn't, in general, I would never have anyone at the company work on those with me because it's not what we pay people to do.
+
+So which basically meant there's a lot of side projects I never got to do.
+
+They're in my head, but they just sat there and they would never come out.
+
+And now they can.
+
+Whenever I want to, I can go take a Saturday and just get something built if I want to build it.
+
+So that's exciting.
+
+But at work, what's really changed is the pace of improvement and the ambition that we have.
+
+It used to be, I mean, this is no different for any company.
+
+Everyone has more ideas than they can ever do.
+
+And so for the longest time forever, basically, everything's a tradeoff.
+
+It's like, well, we can choose to do this.
+
+If we choose to do this, we can't really do that probably.
+
+Or we have to do this first, and maybe we'll get to that later.
+
+There's a lot of that stuff.
+
+So there's a lot of sequencing that had to happen.
+
+Now a lot more things can work in parallel, run in parallel.
+
+So for example, and David talked about this at Rails World, we're rebuilding Hay, our email tool, instead of a web app, to be six native apps on six platforms simultaneously.
+
+And so we're gonna ship a Linux, a Mac, Windows, iOS, Android, iPad, Duo as well,
+
+simultaneously, that would have been something, and we're rebuilding them all from scratch all at the same time.
+
+Like that just would never, it just never would have happened.
+
+There's just no way.
+
+What we could have done is done one at a time and then done another one and then done another one and then done another one.
+
+And that would have taken a year plus, but now it's going to take, you know, 10 weeks basically from scratch to rebuild these natively on all these other platforms.
+
+So that's the kind of stuff that's possible now in base camp is rapidly improving at a clip we've never seen before as well.
+
+We can just do a lot more at once.
+
+And not only can we do a lot more once, one of the most interesting things that's happened here is like people in the support team are submitting PRs for the first time ever.
+
+Right.
+
+They could never have done this work.
+
+And the customer reports a bug.
+
+Right.
+
+And they just fix it themselves, you know, with Claude or whatever, right?
+
+That kind of stuff was just never possible.
+
+So everyone becomes a bit more of a developer, which is also a bit of an issue too, because now there's new things we have to think about, which is like, well, if anyone can just come up with new stuff to do and fixes, whatever, like...
+
+How does that affect the cohesiveness of a product?
+
+A product still has to be an idea.
+
+It still has to have a vision.
+
+It still has to have edges.
+
+It still has to be a complete idea.
+
+And now that everyone can throw things in the mix, it's very easy for things to sprawl.
+
+And you almost get suburban sprawl in your product.
+
+And you got to be careful of that too.
+
+So that's a new thing we have to keep an eye out for.
+
+But it's a good problem to have.
+
+So I really wanted to get on that because, you know, you all famously, uh, have a product building philosophy shape up that like emerge from 37 signals in the work that you do.
+
+And a lot of shape up is about, okay, how, before we actually go do something, how do we, how do we pick a bet and shape it and understand all the different forces so that if we're going to spend time on it and spend like a month or six weeks or whatever, making this thing, we know it's the right thing.
+
+Um, yeah.
+
+What is Shape Up today?
+
+Is it a totally different thing now?
+
+It's a really good question.
+
+And about a year ago, well, maybe a little bit more than that even, we started working on a new version of the Shape Up book.
+
+And we've stopped because we are in the middle of figuring out how we work, rework, how we work again, the new way for us to work.
+
+Some of the fundamental principles still apply.
+
+Like there are small things we can just do, but there are like bigger things and ideas that we want to explore first.
+
+And we want to kind of write up and think through first before we get started.
+
+We can now do them, let's say, in six days instead of six weeks.
+
+But we still want to think some things through and make sure they fit in the product.
+
+So that the shaping process is is still there, but it's our appetites are a lot less.
+
+We would never spend.
+
+I mean, if we're going to spend six weeks on something, it's going to be like a complete rewrite from the ground up of hay, you know, that kind of thing in six weeks, which before would take a year or a year and a half.
+
+So everything's accelerated, but the discipline needs to remain.
+
+Otherwise, you end up again with suburban sprawl.
+
+which is it works.
+
+You go to a suburb, it works, but it's like, I don't want to live there personally.
+
+Or like, it's just like, it takes a long time to get from one side to the other.
+
+Or like, wow, everything's so spread out.
+
+I got to get in a car whenever I want to go anywhere.
+
+Like there are downsides to that as well.
+
+There's also upsides, but I like our products to be more like tight city packages where like everything's convenient and it's right there and you know where things are and everything's just a minute or two away, that kind of thing.
+
+So it's, you know, this is a weird metaphor.
+
+Maybe I'm stretching it, but yeah,
+
+Sprawl is very easy now, and so we still want to keep an eye on that.
+
+But we're able to just do more in parallel.
+
+Like, there's some stuff we're working on in Basecamp right now, which is incredibly ambitious stuff that we just probably would never have even attempted.
+
+And whether or not it's going to work, I don't know.
+
+But the cost of exploration is so low now that all the what ifs become, I don't know, let's see, versus like, I don't know.
+
+Like, what if it's like, oh, I don't know.
+
+I don't know if it's worth, you know, justifying the R&amp;D for that versus now it's like, let's just find out.
+
+I don't know.
+
+Let's like look at it in three days.
+
+Are we on to something?
+
+Is there something here?
+
+Eh, maybe, maybe not.
+
+Let's put another two days into it versus like, I don't know.
+
+Let's do it.
+
+We're on month four now.
+
+This is a hard choice to continue.
+
+So I like that.
+
+What ifs are like, let's find out.
+
+Everything's just let's find out.
+
+Let's try it.
+
+That's really interesting.
+
+So.
+
+Like, for example, one real quick, small thing, like we just had a meetup and a company gets together.
+
+We're in Chicago for a week.
+
+We do this twice a year and we do like an all hands Q&amp;A thing.
+
+And someone asked me like, well, what if I have an idea for something?
+
+It used to be like, well, I'll write it up and and pitch it.
+
+Right.
+
+And now it's like, just go make it.
+
+And then we can look at it together.
+
+Spend two days, like make something.
+
+Let's look at something versus let's look at a pitch, which is so an abstract idea.
+
+Like go make the thing.
+
+And then let's look at that instead.
+
+So it's there's still a pitch process because there still has to be a filter here of what makes it in.
+
+But now we can look at something far more real, which is actually interesting because it goes all the way back to
+
+to our first book, Getting Real, which is all about get rid of these illusions of agreement, which are abstractions, like a pitch is an abstraction, a sketch is an abstraction.
+
+How do we get as real as possible?
+
+And now we've never been able to get as real as we can now as quickly as we can, which is a really big deal.
+
+And I think everyone's, of course, going through the same incredible wow moment.
+
+So it sounds like you pause Shape Up because you're like, we need to figure out what the future of building products is like, the new Shape Up book.
+
+And it sounds like there are a couple of things that are starting to happen.
+
+One is exploration is so cheap that you go from what if to let's find out.
+
+Another one is in the pitch process, instead of a pitch, you're kind of moving into a demo culture.
+
+It's like, show me.
+
+Just like, show me the thing.
+
+And another thing is because exploration is so cheap...
+
+there's maybe a bigger focus on preventing suburban sprawl and trying to keep things feeling cohesive.
+
+What are the other product principles, even if you haven't fully formulated them yet, enough to go in a book, that you're starting to follow internally that you think might be, if you're projecting what will be in the shape of a book in a year or two, what are the things that are starting to emerge that we haven't talked about yet?
+
+Okay, I'll give you a couple examples.
+
+And also, some things don't change.
+
+Which is like, I've always felt like products need to feel good.
+
+Like, you know, you pick up a physical object and it feels good.
+
+It feels good in your hand.
+
+And it's like, how do I describe how this feels good?
+
+I don't know, but you know when you know it.
+
+So that's still very important.
+
+And the concern with rapid change of anything is that things can get sloppy very quickly too.
+
+Like, you can do a lot more.
+
+But it's harder to have eyes on more to judge all these additions, especially when they happen all in a fast sequence or out of sequence.
+
+They just kind of happen all at once.
+
+So you still have to do all that.
+
+That stays the same.
+
+I think one of the things that's new is like thinking about, of course, how to integrate agents into things, how agents will consume a product.
+
+So just, I mean, this is obviously a lot of companies are doing this now, but like Basecamp and Hay both have CLIs.
+
+CLIs are a better way for an agent to work with a product than using the interface.
+
+They can use the interface actually, but that's more of a human thing to do.
+
+I still am very bullish on humans.
+
+I don't think everyone is going to want to make everything a question query in English to figure out like, I think people want to look at stuff still.
+
+I think people want to know where things are.
+
+They don't have to keep querying and
+
+asking all the time.
+
+So I'm a big fan of humans, but also agents shouldn't have to do that either.
+
+So thinking about, you know, CLIs, of course, we've always had APIs in our products.
+
+So that's always something we've had, but that's still like a human would use that to integrate with something else.
+
+So thinking about the CLIs, thinking about how agents would use something, part of the problem we're running into is now that we have agents in Basecamp, they generate a lot of noise because agents, it's not just that they're typically verbose and yeah, you can reel them in at some level, but they just move so fast
+
+They produce so much.
+
+Normally, you know, you'd ask someone something and they get back to you tomorrow.
+
+And now like you ask an agent something, get back to you in 30 seconds with like a long answer.
+
+And you ask again along.
+
+And this can actually make the part very noisy because it might spawn more notifications than you want.
+
+It might spawn more activity than you want.
+
+Um, you know, there, there's a lot of implications here that, that we have to think about when it comes to product development, that the pace and the, uh, these are the agents are prolific and they're fast.
+
+So how does that impact what a human then experiences at a human scale?
+
+Um,
+
+When we're working together, it's almost like we're just two species working together now in the same space.
+
+And one just runs faster than the other.
+
+And you've got to, like, account for that.
+
+So this is a really interesting challenge.
+
+We've not figured this out yet.
+
+And for what it's worth, I don't think anyone has.
+
+I've seen other products that are struggling in similar ways because –
+
+This is not just a matter of like, we'll give agents access to things or whatever.
+
+It's like, well, what are the implications for the humans that still exist?
+
+So we're working that out right now.
+
+So that's like a product principle that's new for us to think about two speeds, how to make sure the product doesn't feel like it's now out of control.
+
+Because one user base is running way faster than the other.
+
+So that's been interesting and really hard to figure out.
+
+Actually, we're still trying to figure that out.
+
+I would say the other thing is we're trying to now make sure that like product documentation, like a feature, when a feature launches in Basecamp, historically what we would do, and even still today, we launch a feature.
+
+A human would then write up an internal announcement.
+
+They'd write up an external announcement.
+
+They would update at some point our help docs.
+
+Probably not the same day, but soon enough.
+
+So we're trying to kind of, you know, create more of a workflow where like the feature is shipped and all these things are automatically taken care of.
+
+The help docs are updated instantly.
+
+The support team knows instantly what happened and what's new.
+
+Customers are told about what's new.
+
+Just kind of less like this happens, then someone else has to pick up the pieces and like pass the baton.
+
+Like it's been more of a pass the baton culture.
+
+And now we're trying to like have one baton that's this past and like all these things happen at the same time.
+
+So looking into that kind of stuff, I don't know.
+
+I can ramble on for a while on this, but...
+
+It's interesting.
+
+It's been really interesting and really challenging, actually, but super exciting and enthralling and all the good things, but also really challenging.
+
+One thing I want to dig into is that different speeds thing.
+
+I've seen that too.
+
+We see that internally, like,
+
+If you just look at MCP requests versus readers of every easy for MCP requests to far outpace human readers just really quickly.
+
+You see this with GitHub, you know, just their servers are melting because the pace of PRs is just unbelievable.
+
+And I am kind of curious about...
+
+How you guys are thinking about, like, how does that change your view on the UI of your product and how much care and time you put into UI?
+
+Because one thing that I've noticed internally for us and a lot of times at the labs, too, is the models are improving so fast that the correct affordance in the UI and in the CLI changes every three to six months.
+
+Yeah.
+
+And so you still want to make a product that feels great, but you're also living in this world where you're like, the thing might not be the right thing in three months and we may have to totally change it.
+
+So how does that, how do you guys think about that and deal with it?
+
+And how does it change your relationship to making, for example, great interfaces that you hope will last?
+
+Yeah, that's a very good question.
+
+And I don't have an answer, but I'll talk you through how we're thinking about it.
+
+I'll try to be concrete.
+
+So in Basecamp, what's really nice about Basecamp is that Basecamp has messaging and to-dos and Kanban and chat and calendaring and all these things and file sharing and stuff.
+
+So what's nice is we have an activity view and the activity view is an aggregate of all activity across the entire account, right?
+
+Which is great because I can look at, I used to look at that page
+
+all the time and know exactly like across dozens of projects.
+
+I know who's working on what, what's happening, where the updates are, what's, what's hot, what's not all the things I can see new files are being shared, new conversations that are going back and forth, all the things.
+
+Now, when I look at the activity screen, it's dominated by agents because, you know,
+
+Their pace is their pace.
+
+They're fast and they're prolific.
+
+And so I almost never see humans, even though humans are working just as much.
+
+It's just like they're they're drowned out because activity is pulling stuff in from all these places.
+
+And there's so much activity happening.
+
+That the activity UI doesn't really work anymore.
+
+Like the old UI, it works great if you are at a human pace.
+
+It does not work at an agent's pace.
+
+And so the first default for us is like, well, we should have a checkbox.
+
+It's like hide, you know, like agent activity.
+
+And maybe that's a good first step or like just show me Asian activity because I'm curious about what the agents are doing.
+
+Just show me human activity.
+
+But something about that still doesn't feel right to me because it's like we're just trying to like sweep the problem under the rug.
+
+But it might be like sometimes you do sweep a problem under a rug.
+
+You've got guests coming over and you throw shit in the closet.
+
+Yeah.
+
+temporarily because like you're like this house is a fucking disaster let's just like clean it up right and at that moment it's actually the right decision but you know it's not the right long-term decision the long-term decision is like the house shouldn't have been a mess in the first place we need to keep whatever it is right maybe i'm reflecting too much on my life
+
+Anyway, my personal, anyway, my home life, but there can be moments where like the, okay, this is changing so quickly.
+
+Like, let's just like initially add a toggle just to kind of quiet this down so we can even give ourself a moment to solve the problem.
+
+Yeah.
+
+So we don't have to live with the problem and then feel like chaos constantly.
+
+You feel like what's out of control.
+
+And then the other problem with feeling out of control is that you can do rash or you can make rash decisions that are also the wrong decisions, but you're trying to save yourself.
+
+And it's just kind of a mess.
+
+Right.
+
+The reason I'm sharing this is because I don't actually know what the right solution is, but it's something we're literally taught.
+
+Like after this call, I'm going to jump on a call with a couple of people and like look at some prototypes we've been exploring.
+
+Like here's some different ways to deal with this.
+
+But I want to avoid the sense of like we're solving the problem by sweeping it under the rug.
+
+Um, but I don't quite yet know what to do.
+
+So we, we just, there's a lot of products floating around internally, which is actually really fun getting back to a couple of questions ago is like, there's no more like sketches.
+
+There's some sketches, but mostly it's like, here, I made this.
+
+Here's a branch.
+
+Check this out.
+
+Here's on the branch.
+
+Check this out.
+
+Let's go on this beta server and actually use this for real.
+
+And this is really the best way to do anything, which is to look at real stuff and to use real stuff.
+
+So we're using production data, our own account only to look at real things and see how this stuff feels.
+
+Like always, this is always remaining the same.
+
+Like I just want to get to real.
+
+I want to use the real thing.
+
+I want to use it to know how it feels.
+
+And but I also want to keep in the back of my mind that like let's make sure we're not making temporary solutions and calling them permanent.
+
+It's OK to make temporary solutions like to your point.
+
+Things might change in three months.
+
+I don't want to actually try to make something right now that'll never change.
+
+Like this idea of timeless interfaces, I don't buy it.
+
+Like if things change in three months, there's new affordances, new things, new methods, whatever, we'll just change them again.
+
+And the cost of change is so low these days.
+
+So we can do that.
+
+So I don't want to convince myself that the solution I make up, I come up with right now is that permanent solution.
+
+It's a solution for now until we have new information and there's new ideas and we can explore those then.
+
+So I think you got to stay fluid, more fluid than ever before.
+
+One of the things that I hear in what you're saying, and I think we feel internally, and you can see this everywhere, is we've increased our ability to generate more things than ever.
+
+And also using these tools to then go edit and make the things that we've generated cohesive and delete stuff and all that kind of stuff are actually, I think the capabilities to generate are way outpacing the capabilities to help to edit or make it cohesive.
+
+Um, and we've started to develop ways of doing this.
+
+And one, I think you'll find really entertaining is, uh, we have a Jason Fried skill that, uh, uh, and I'm, I'd be curious as any of the results, but you have this framework that you wrote about called sometimes always never.
+
+Um, and you think about easy, uh, easy, obvious, impossible.
+
+Perhaps it was, is that the same thing?
+
+I think it's both.
+
+In terms of how you think about what's there in an interface and what's right in front of your face is like the stuff that you always do should be right there.
+
+And then sometimes should be a little bit further out and never like you probably don't need.
+
+And we've had, basically, we've had a few times where we've basically just given Fable, hey, read this blog, read this JSON-free blog post, make a little skill, and then look at the interface through that lens that, like, sometimes always never lens as a user, and then redesign it and just redesign the entire app through that.
+
+And then it, like, churns for, like, three days, and then it comes back with, like, here's my 30-minute video of every change that I made and why I think it's a good idea, and
+
+It's actually like pretty good.
+
+It's not amazing.
+
+It doesn't have this.
+
+It doesn't like, I don't think it's not going to have the same feeling as if you really did it or you did it with your agent step by step.
+
+But there's something interesting there.
+
+And I'm curious if you've started to develop any, you know, if we're now all vibe coding and doing all this stuff, if you've started to develop anything on the other side to help you do that better.
+
+Yeah, I think it's a very, very cool point, but I'm curious to see that.
+
+My style that I've begun to develop working with agents is not to have long-running processes.
+
+I don't like a three-day sprint and then show me the results.
+
+I want to iterate rapidly rapidly.
+
+Um, when I built right on, I feel like nothing took more than two or three minutes, like at a time it's small incremental changes.
+
+Cause I want to use the thing really quickly.
+
+See how it feels.
+
+Adjust go.
+
+What I've, what I experimented with initially was longer runs like that.
+
+Like build this, here's, here's this whole thing, build the whole thing out or whatever.
+
+I don't like working that way.
+
+I don't like working that way with myself.
+
+When I used to do website design, I would literally change a word, hit reload, change a word, hit reload, put a border here, make the two pixel border, reload.
+
+I always want to see the change.
+
+I don't want to pile up nine things to evaluate.
+
+I want to evaluate one thing at a time.
+
+And so what I've found is that the best way to do this to sort of is actually, it sounds like it's slowing it down, but it's still so fast.
+
+Yeah.
+
+But it is slowing it down a little bit to individual decisions where I can bring my own sense of discernment to it.
+
+Otherwise, what I found is that there's 80 things that change and now you have 600 things to tweak.
+
+And in that process, you're going to miss a lot of details that matter.
+
+But if you're looking at one thing at a time or roughly one ish thing at a time or two or three things at a time, it's a lot easier to make adjustments, tweak and get them right and then move on from there versus having a long list of a bunch of things you want to tweak.
+
+And then at some point, like, oh, this is there's so much here that like the scale of that amount of editing doesn't feel right to me.
+
+So anyway, that's how I've done it is just I do one little thing at a time.
+
+It's so incredibly quick.
+
+I mean, built that whole thing in four hours.
+
+Like, could I have done it in an hour?
+
+Maybe.
+
+But who cares?
+
+That's like four hours is great.
+
+And I got to really make it exactly the way I wanted it.
+
+That's my method.
+
+But I do think what's important is this idea of discernment.
+
+And this is actually something we talked a lot about at our meetup recently.
+
+These all these new abilities are going to require us to be more and more and more discerning about what makes it in what doesn't make it in.
+
+Why does it make it in?
+
+What shape is it in?
+
+All the details that matter still matter and probably matter more than ever.
+
+So discernment is a new maybe I don't know if it's a new skill.
+
+It's not a new skill, but it's like you need to sharpen that skill.
+
+I think more than any other skill because anything now is possible.
+
+Yeah.
+
+Everything can be made.
+
+You can do whatever you want.
+
+Humans aren't usually good with those powers.
+
+Like, like the, you know, the omniscient, all knowing, all powerful, whatever, like you end up through human history, like you kind of sink something, something goes wrong.
+
+You know, you need some sort of constraints, restraints, edges, etc.
+
+Uh, so, so I think we, we have these, we have these like, you know, superhuman powers now in a sense.
+
+And, um, I think we need to develop discernment to know like where to really use them.
+
+And then when we, when we decide where to really use them, we can have a massive advantage.
+
+But if we overuse them, um, I think we end up with, with a lot of sloppiness and mess and, uh, and something that is not cohesive, but something that's sort of delaminating.
+
+And you can see all these separate layers that should be one, but aren't, and it's kind of a mess.
+
+I love that word discernment.
+
+I've been using that too, but more about agents.
+
+So when I think about... With agents?
+
+Like, yeah, agents.
+
+An agent having discernment or not.
+
+When I think about a dimension of performance that I think they're sorely behind on, the word I've been using is discernment is...
+
+Okay.
+
+It, I ask it, hey, I'm writing this piece.
+
+Can you go find in my notes a couple things I might have written about that might be relevant for this piece?
+
+It'll go find stuff, but it'll find stuff where I'm like, eh, like, kinda, but like, not really.
+
+You're kind of like stretching it or, you know, when it sends you a proactive notification and it's like, here's a thing that you should know about, like, whatever.
+
+I know it's thinking about me and it knows stuff about my calendar and it, so it's giving me something, but it's also like, eh, not really.
+
+If you really, if you really had discernment, you wouldn't have sent that.
+
+And I think that's something that they really need to get better at.
+
+It's such a great point.
+
+And, and yes, these agents are kind of like eager beavers.
+
+Like they just want to please, they just want to please you.
+
+They're kind of like ass kissers, you know, they're like, they're, they're, and you're like, it's actually very interesting.
+
+There's a certain car I'm looking to buy.
+
+And I want a very, very, very specific example of this car.
+
+Okay.
+
+It's a 2009 to 2012 Porsche 997.2 turbo and manual.
+
+and I have both GrokBot and Muse, like looking around for these.
+
+Right.
+
+And like, I could go to like, you know, cars.com or car guru or whatever.
+
+And I could do the searches, but I want to go beyond these aggregate aggregate sites.
+
+I just want like, just scour the United States.
+
+It has to be in the U S like at every dealer, every just look right.
+
+And it brings me back results every day.
+
+And it's like a needle in the haystack where I'm like, yeah, I get it.
+
+But that one has like an aftermarket exhaust.
+
+So I'm like, don't have anything with aftermarket parts.
+
+Like, okay, got it.
+
+This one has like red interiors.
+
+Like, I don't want red interior.
+
+Keep it under 50,000 miles.
+
+Like I give it all these, all these parameters and it still brings back ones that like have an accident on the Carfax.
+
+It's like, it's like, I can tell you all the parameters, right?
+
+But then I might as well just like, it just doesn't feel like an agent at that point.
+
+It feels like I'm just like, I'm doing the work kind of, in a sense.
+
+I want you to know, because you can tell that I'm looking for something very specific, that you would also assume that I probably don't want a car that has an accident history or has flood damage or has nine owners.
+
+Like there's other things that you should be able to derive from my other qualities that I'm telling you are important.
+
+Yeah.
+
+And they don't have that yet.
+
+And by the way, like, oh, well, like, look at all the amazing things they can do.
+
+They will have that at some point.
+
+But yeah, I think that humans still need to be extremely very much in the loop here because they will just please you.
+
+They're like little puppies.
+
+They just want to make you happy.
+
+And, um, and it's awesome because 90% of the time, like what they're doing is incredible, but it is that last 10% that can be really frustrating.
+
+And also really, probably really, really matters when it comes to software, especially and interface design and the feel and the flow and all those things like discernment and what really, what are the critical bits?
+
+It's just sometimes kind of hard to get them to do that properly.
+
+But if they can handle all the other stuff and then you can do that, that's actually pretty fun then to really kind of, you know, be the one left to really to be a tailor, you know, to really like take a millimeter of fabric in here just to make sure that drape is just right.
+
+Like that's really rewarding.
+
+And that's kind of I think how we how we are what we are now is tailors in a sense.
+
+I think it's a good trade.
+
+I think it's a good trade.
+
+Oh, yeah, I do, too.
+
+But it's it's still funny to me how like it's the one thing left in my mind.
+
+It's like this actually isn't intelligence yet.
+
+There's just a sense that like it's still parameters based somehow.
+
+It's not really thinking about what I am getting at.
+
+Like if I was to tell you to go look for a car for me, if I was to hire you as like an agent, like a human agent to go like find a car for me.
+
+I'm pretty sure if I describe some of these things, we might even have a conversation.
+
+And you go, I know exactly what you're looking for.
+
+And you wouldn't bring me things with nine owners or an accident history.
+
+I didn't tell you I don't want those kinds of things.
+
+You would just know that that's not the kind of car Jason would want or something like that or whatever, right?
+
+So, hey, again, oh, well, like, you know, they're not perfect, but they're pretty damn good.
+
+Way better than almost any human in most things, so.
+
+I agree with you.
+
+It brings to mind they're good at what you can specify, but there's a really interesting it brings to mind this really interesting question of like, there's actually a lot of stuff that you can't specify.
+
+And actually part of the challenge of working with these things well is how do I specify what's currently unspecified in a way that they can understand and validate?
+
+And that itself is this big problem that everyone that's what work is in a lot of ways now.
+
+It is, I mean, one way I've used them is like not to try to get them to pay attention to every little detail, but to help me expand my perspective.
+
+So what I'm using write-on, and I built write-on, and I feel like it's done everything I really wanted to do.
+
+I'll say like to Claude or whatever, I'll be like, hey, give me five wacky ideas that like I just probably hadn't thought of that would be maybe interesting to think about.
+
+And so it'll spin up five ideas.
+
+And these are big picture ideas.
+
+These are not detail oriented things because I don't really think they're great at that yet.
+
+But they are great at the big picture stuff, like blind spots, things I hadn't thought about, things I could do that I know were possible.
+
+Give me those things.
+
+So I think this is a matter of like knowing this is no different than like working with a human.
+
+Like some humans are really good at certain things and not so good at other things.
+
+Like if someone's not a detail-oriented person, they're kind of scatterbrained, but they're really creative.
+
+I'm not going to ask them to do like detail-oriented stuff.
+
+I'm going to be like, you're the scatterbrained, like brilliant creative person.
+
+Like give me some ideas.
+
+Like spin them up on that.
+
+So I think until agents are extremely detail-oriented, I don't really feel like I want to try to squeeze that out of them.
+
+I will ultimately just tell them what I want very specifically when it's time.
+
+So it's just like, I don't expect my 12 year old to be able to do calculus yet.
+
+I, I'm why, why would I, you know, like we don't do that.
+
+We just don't do calculus.
+
+I don't do it either.
+
+But if we had to do it, I would do it.
+
+If I knew how to do it, whatever, I would be the person who should be doing it.
+
+So I don't know if that's a really good example, but you know, that's kind of my point.
+
+It's like, we don't need, these things are so incredible in so many different ways that
+
+Let's not be disappointed that they can't like go the last mile on some things that are really human things at the moment.
+
+Let them do everything else.
+
+And they can still get you there.
+
+Like, like I still like will ask some, ask an agent, like this seems to be two pixels closer.
+
+Like this seems to be tucked into the corner a bit more, or there's not enough padding around here.
+
+And I don't say like, sometimes I'll say like, it needs to be like eight instead of four, you know, whatever it might be.
+
+But oftentimes I'm like, eh, just, just a little bit more.
+
+And then it.
+
+It gets there, but I do have to tell it to do those things.
+
+And so I'm happy just to be the one to tell it to do those things at the end.
+
+Yeah.
+
+To me, it's a lot like, if I could say, it's a lot like,
+
+I've never worked in a kitchen, but I imagine that like the executive chef, like he's got a great staff of chefs, but things don't go out to the customer until maybe someone in some place is like, put that last little bit of salt, like a taste test, a last little sprinkle of salt, or they take a rag or something and clean off the edge of the plate.
+
+Like there's still someone with some oversight before this goes out of the kitchen, even though the dish is outstanding.
+
+It's like that last little thing.
+
+I still feel like is the realm of the human.
+
+And it's a lovely thing that we're good at.
+
+Like, why not just be really good at that still?
+
+It's important.
+
+Agreed.
+
+Yeah.
+
+One of the things that I think is on people's minds right now is...
+
+Over the last year, the cost of making software has gone down by a lot.
+
+Yeah.
+
+Yeah.
+
+And you guys are the beneficiary of that, but so is everybody.
+
+Yeah.
+
+And there's a question, you know, there's, there's been the SaaS apocalypse, like that was a couple of months ago.
+
+And people are like, why would anyone ever buy SaaS anymore?
+
+And I imagine you are thinking about that because-
+
+You know, we live in a world now where you can use Fable 5.2 and get something that looks reasonably close but is not the same as Basecamp in, you know, like a few days of whatever in $10,000 tokens or whatever or $10,000 in tokens.
+
+What do you think of that?
+
+How has that changed how you think about your business and about the role of software made by professionals versus, you know, one-shot vibe code from Fable?
+
+Yeah.
+
+And yeah, where do you think it's going?
+
+I have a few thoughts.
+
+I think it's going to be incredibly hard to launch new paid products.
+
+So I think that there's been an era shift.
+
+Like we are not in the era now where like, now there might be some cases where this works, but where like you can have an idea.
+
+And you can like build this product and spend eight months on it and put it out there and expect to have a business behind that.
+
+I think it's there are probably some products where that might exist.
+
+And I think there are probably a lot of them in very niche industries.
+
+But as a general like B2B like CRM tool or like that kind of thing, which before you could have 50 competitors and someone could spin one up tomorrow and everyone would jump on and check it out.
+
+Like, I think that's me incredibly hard.
+
+OK, so I think that's true.
+
+I think that there's a few things going on.
+
+First of all, price point matters.
+
+So if you are paying Salesforce $80,000 a month or $12,000 a month, you have far more incentive to go, why are we paying $12,000 a month
+
+Can we build what we need here, which is not maybe that much?
+
+Actually, if you're paying $79 a month for Basecamp, there's a lot less incentive.
+
+Not that there's no incentive.
+
+Basecamp may not be a great fit for you and you might want to build your own kind of thing.
+
+But there's a lot less incentives.
+
+I think products that are priced very, very reasonably are far more protected in a sense because the effort required to get what you want is actually quite expensive and not just in the tokens, but really getting what you want and really getting new things and having someone internally dedicated to monitoring this and hosting it and dealing with it and dealing with all the things and who wants to be responsible for that and whatever.
+
+We could be building other things.
+
+Like we're supposed to be building our own business.
+
+Why would I want to replace this thing that it's like less than a hundred bucks a month on, right?
+
+Let's have to say that some won't.
+
+But I think that price point matters.
+
+Incentives matter.
+
+So there's that, I think.
+
+And I think we're well positioned for that.
+
+Have been historically because Basecamp is very, very affordable.
+
+Always has been.
+
+We don't charge by the seat now.
+
+You can have unlimited users in Basecamp.
+
+Um, and so I think we're, we're in a really good position there.
+
+That said, of course, everyone is vulnerable, but I think in general, the hardest thing I think moving forward really is going to be launching new things.
+
+Like just yesterday, we were looking at building a new feature into base camp.
+
+And for a moment, I'm like, this should be a separate product.
+
+Like this would be an amazing separate product.
+
+And then like one moment later, I'm like, there's just no way.
+
+Like there's, there's no way this could actually have traction as a separate product these days.
+
+As a, as a separate product with a business model behind it, it could be an open source thing, you know, but like as a business model behind it, if people don't pay for this anymore, they would have paid for it three years ago.
+
+Now they won't.
+
+So how do we take this and build this into something that has a business model that has a customer base?
+
+that continues to grow, that continues to be popular?
+
+How do we make this work there?
+
+So I think there's this sense of, to some degrees, like you've got this vehicle that's already going down the highway.
+
+It's a lot harder to merge onto the highway these days.
+
+But if you have something that's already moving and you have a customer base, you have reputation, you take incredibly good care of your customers.
+
+Customer service, something we talked a lot about recently is like, man, humans should be answering fewer tickets.
+
+But we should be delighting people more than we ever have before.
+
+We should be surprising people more than we ever have before.
+
+Our customer service team should turn into less about service and more about just absolute delight, surprise, more human stuff that we should be doing.
+
+We already write thank you notes to customers.
+
+We already surprise customers with gifts.
+
+We do these things already.
+
+We should be doing that 10x.
+
+That kind of stuff.
+
+So I think that at the end of the day, people still, if they're going to pay for something, they want to like who they're doing business with.
+
+They want to feel like someone's there for them.
+
+They want to feel like they can rely on something, that reliability matters, that trust matters, that uptime matters, that if they have a question, someone's there for them, that stuff matters.
+
+And so we're investing heavily into that side of the business as well, more than we ever have before.
+
+Yeah.
+
+Because I think that's another thing that really, really matters.
+
+Because the moment you make your own thing and something goes wrong internally and it's on you and you convince everyone else at the company to drop this thing that was only 80 bucks a month to do this other thing that we have now and now it's not working as well.
+
+Like that experiment is over very, very quickly.
+
+And companies are going to find that that's going to be the case a lot because software is still hard to get right.
+
+But again, if you're spending hundreds of thousands of dollars a year, there's more incentive to spend the time to figure that out than there is if the product's a very low price product.
+
+So that's broadly my take.
+
+I would say that, I was talking to a friend of mine yesterday about this.
+
+There's a little bit of sadness in that I feel like,
+
+my career couldn't happen today.
+
+That I couldn't have been this guy who built this thing and like sort of slow grew it, you know, into what it is today had I launched today.
+
+Because I just don't think that that business model exists anymore really for brand new things unless they're like, again, very, very specific.
+
+Like I have a friend who's building a,
+
+like back office software for dentists and for medical professionals.
+
+And those businesses are, first of all, you've got a lot of requirements around HIPAA and a whole bunch of other things and reliability.
+
+And they probably don't have someone in their office.
+
+Who's just like game to build this kind of stuff for themselves.
+
+And a lot of the software that exists in those industries is very old and antiquated.
+
+So I think there's like tons of opportunity in these very specific niches,
+
+But I'm not sure that like general purpose business software, which is what I built my career on, is a viable business anymore if you're starting it from scratch.
+
+What do you think?
+
+I think that's really interesting.
+
+I mean, I agree in the sense that because the floor has been raised, because the floor has been raised, if you are a sales force and you've been collecting rents, let's say,
+
+uh because it is so expensive to build this stuff you're gonna have a hard time yeah i agree with all the stuff you said about um having an organization that has a system to make this thing alive and work well and improve and respond to you and all that kind of stuff is a very different proposition than yeah i can one shot it over the weekend but like
+
+the next day when I have something I need to fix or I really need to think through how this flow works I'm just like okay I'll just pay I'll just pay the monthly fee to have this done for me but even with write-on which I've not open source yet which I told myself I was gonna I'm gonna open source this thing it's not ready like it's not ready for other people to it's ready for me to use and I use it all the time but it's still not ready for other people to use because once you have other people
+
+Using something like you have to explain how it works.
+
+There can't be little secret shortcuts that you use because you are the only one who knows them and only one who has to know them.
+
+To prepare a product for a group.
+
+This is the other thing I actually want to get to, which I didn't mention.
+
+I think group software is very different than individual software.
+
+And I think the vibe coding era or whatever we want to call it, if we don't want to use that term anymore, fine, whatever it is, to make something for yourself is a thousand times easier than to make something for you and someone and someone and someone and someone.
+
+Group software is incredibly hard to get right because a lot of people have to use it in the same way.
+
+They have to understand how it works together.
+
+They have to like there has to be a lot of consistency and it's a very different challenge.
+
+And to like to make that work is a whole nother level of complication.
+
+And to your point, like you can one shot something or two or five or ten shot something.
+
+Yeah.
+
+But for your organization, for many people, for 60 people to rely on it as critical software for you to run your business and do your things and to have to be fixing it all the time and dealing with it all the time and point at the guy who made it, if he's out on sabbatical, what happens?
+
+I mean, yeah.
+
+It's just like for what?
+
+Well, to save $200,000 a year may be worth it.
+
+To save $800 a year, it's actually going to cost you way more than that to do that.
+
+And it's probably not going to be quite as good.
+
+So there are different levels here.
+
+But again, let's also admit that the models are just going to get better and better and better and better and better.
+
+Everything's going to get easier and easier and easier.
+
+I do still think, though, that there are plenty of companies out there who do not want the
+
+of maintaining something that is not core and critical to the thing that they, it is core and critical in the way they work, but it's not core and critical to their business.
+
+A dentist is not in the software business.
+
+They're not in the back office CRM business.
+
+This is not what they want to be doing any more than I want to clean teeth.
+
+Like, and I wrote a piece about this, I don't know, earlier in the year about like this bespoke software stuff, like on X and in our world, like,
+
+You can't imagine someone not wanting to build software, but most people just don't want to build soft.
+
+They don't want to build tools.
+
+They don't want to build.
+
+That's not what their that's not what their interest is.
+
+And to take on an additional responsibility that is about a piece of software that has nothing to do with selling homes or something like that.
+
+Like, I don't you know, like we sell homes.
+
+Why am I making this thing that's trying to replace our accounting software?
+
+Like, why?
+
+Why?
+
+All that to say is I don't really know.
+
+Like we're in a weird place.
+
+Time is – things are churning and who knows where it's all going to land.
+
+But there are – the SaaS apocalypse or SaaSpocalypse or whatever is too broad a term.
+
+We're not seeing that here.
+
+And I also don't believe that it's going to apply equally to everybody at the same time.
+
+It might – over time it might equalize.
+
+But I just, again, don't think a lot of companies really want to build things that are not –
+
+core to what it is that they do.
+
+They'd rather spend their time and their people on the stuff that they sell versus the stuff that they use to do everyday business.
+
+That's my take.
+
+I totally agree.
+
+I think the thing that I agree with specifically is the idea of group software, because I've been thinking about, yeah, everyone has got access to an LLM.
+
+They can do whatever you want.
+
+Group software is, it's like a constitution.
+
+It's like an agreement in code that this is how we do things.
+
+And someone is the arbiter of that agreement.
+
+And that is actually extremely valuable, even in a world where everyone can do whatever they want.
+
+Yeah.
+
+It's the same reason why, for example, we used to spell every word.
+
+We used to spell it.
+
+Everyone had their own personal spellings.
+
+And then we standardized spellings because it just makes it much easier to communicate.
+
+Yeah.
+
+And the value or the compounding value of a base camp, for example, where everybody knows how it works and everyone agrees, we've decided you guys figure out how it works and we're going to do the work on top of it is a super valuable thing, even in a world where anyone could make a thing that works how they want to work.
+
+Just like I could spell any word I want in the way I want, but there wouldn't be a lot of value in that unless I could convince a lot of other people to do the same.
+
+And that's the whole job now of starting a new company is my is my view.
+
+Yeah, I think it's true.
+
+I think it's true.
+
+I like this idea that a software is like a society or a group software.
+
+These are the rules.
+
+This is how we work.
+
+If every group works in a totally different way and I need to go drop in on that group and I don't understand the language they're speaking and where things are and everything's totally different, that doesn't benefit a company at all.
+
+You want to have some codified standards and some consistency in...
+
+where things are and how they go.
+
+Like, for example, I can drop in any base camp project and I know where I'm going to find the work that needs to be done.
+
+And I know when I look at it, I know, not only do I know where to find it, I know what it's going to look like.
+
+I know how it's going to be described.
+
+Like, even though, like, let's say the columns on the card table are different, like, I understand what, versus like, if everything looked totally different,
+
+And it works totally different.
+
+It'd be frustrating.
+
+Like it doesn't, just because we can make our own thing, it didn't put us ahead.
+
+It actually put us behind.
+
+This idea that you can make your own thing is not always an advantage.
+
+But then again, like it could be too.
+
+I don't know.
+
+We'll have to see.
+
+It depends on what you're doing.
+
+But yeah, I generally don't subscribe to like, it's just like for years, it's always been like, this is a killer.
+
+Like this is a, you know, this thing is a killer of this product and this thing is a killer of that product.
+
+And very rarely does one other product really kill another product.
+
+It happens, I suppose, somewhere, but for the most part, it's just not really true.
+
+They carve out their own category, their own customer base, and they all seem to like coexist for the most part.
+
+Jira still exists.
+
+I mean, there's probably been a million things like this is a Jira killer.
+
+Same thing with this is a Basecamp killer.
+
+This is a Slack killer.
+
+This is a linear killer, whatever.
+
+Like it's an alternative.
+
+These aren't killers, you know?
+
+And so I think this is like SaaS is dead.
+
+I mean, I'm not seeing the evidence of that, but I do think it's harder to start a SaaS company today.
+
+But momentum is a real thing.
+
+Customer base is a real thing.
+
+Reputation is a real thing.
+
+And I think it helps keep certain things in flight for longer until everyone can adjust.
+
+We'll see.
+
+We'll see how it plays out.
+
+I think the answer will be found in five years.
+
+It's not like right now.
+
+We don't know.
+
+Yeah.
+
+So we did this interview a year ago.
+
+Hopefully we'll do another one.
+
+Do we do this every year?
+
+Is this the... Yeah.
+
+Hopefully we'll do another one in November of next year.
+
+Yeah.
+
+Where do you think we'll be?
+
+What do you think will be different about 37 Signals, what you're building, what's valuable?
+
+And what do you think will be the same?
+
+I think we've entered basically a post-prediction era.
+
+So I actually refused to answer because...
+
+I don't know, man.
+
+I really don't know.
+
+And I also don't care to know.
+
+I just am paying attention to now and next and like later doesn't matter.
+
+And it's actually the way I've always been.
+
+But now it's like, to me, it's, it's ground truth now.
+
+Like things are changing so fast.
+
+Who in the hell knows?
+
+I hope fundamentally we'll still be enjoying what we're doing.
+
+Yeah.
+
+I'm a little afraid of that more so than like what's possible.
+
+The thing I keep my eye on is like, do we like the way we're working?
+
+Is this sustainable?
+
+There's days when I think this pace is not sustainable or healthy because it's so exciting.
+
+You can do so many things.
+
+It's so easy to just stay an extra hour or two or three or put in some time on the weekends because like it's fun and you check on your agent in the morning and it's like,
+
+I don't know how that's going to play out.
+
+So for me, what's important is, do we still like what we're doing?
+
+Are we still delivering outstanding products?
+
+Are we still taking care of our customers?
+
+Do we like showing up at work?
+
+Those are the things versus like, which model will we be using and what will they be capable of?
+
+And the answer is, we'll be using the best one and they'll be capable of whatever they're capable of.
+
+And they'll be capable of more a year from now than they are today.
+
+You and I are still fleshy, bloody water meat sacks.
+
+Like, weird, sorry.
+
+But we still need to enjoy what it is that we do every day.
+
+And just because something is more powerful doesn't mean that it's enjoyable.
+
+I don't know.
+
+So I want to keep my eye on that.
+
+That's, that's the most important thing for me.
+
+And maybe we'll have more products.
+
+Maybe we'll, maybe, maybe not.
+
+Products will definitely get better.
+
+I can promise you that.
+
+But like, do we want to keep working the way we're working is, is the big thing for me.
+
+So I think that's, that's the adjustment that I'm keeping an eye on.
+
+And I don't, what about you?
+
+Oh, that's a good one.
+
+My predictions for a year from now.
+
+And it can't be obvious, like, things will be better.
+
+Like, things will move faster.
+
+Like, that's the thing.
+
+It's like, it's almost impossible to imagine how much better everything will be.
+
+I mean, you can also imagine, like, you could say, well, I shouldn't answer the question for you.
+
+Sorry, I answered the question.
+
+You answer the question now.
+
+My sense is we will be doing most of our work inside of a chat GPT or cloud and have the apps that we're using in the in-app browser of that interface so that we and our agents can collaborate together in that space.
+
+And there are some times where we're just going to be using the application, sometimes the agent is going to be using it, but there's a lot of benefit to having everyone around the same table seeing the same thing.
+
+I think that the SaaSpocalypse is totally overblown.
+
+Not a thing.
+
+So I agree with you there.
+
+I think that we will start to see all of the token maxing stuff.
+
+For first, it was super token maxed.
+
+Then it was like not token maxed, like token budget.
+
+I think we're in the token budget era.
+
+And my sense is actually the most interesting thing, the more interesting thing is there are certain companies and certain people in those companies that are going to figure out how to allocate a lot of tokens in a productive, high quality way.
+
+And that kind of token maxing is actually going to be really, really interesting and a really big deal.
+
+And the people that can do that are going to be very in demand.
+
+And I think we're also going to start to see we keep having this thing happen where we're like, it's getting better.
+
+It's getting better.
+
+It's going to do everything.
+
+It's going to do everything.
+
+And it's not.
+
+And why is that?
+
+I think I gave a talk about this last week and I think the thing that I'm starting to really feel is because these models are widely distributed, all of the things that they do get cheap immediately as soon as they're released because everyone has access to them.
+
+And so the default thing that you get when you type into Cloud like make this interface better or...
+
+Help me review my essay.
+
+That default stuff, cheap.
+
+Everyone's got it.
+
+And what people do is they push these things into places where most people, most other people don't, where the default prompt doesn't go.
+
+And that is going to be the most valuable thing and will continue to be the most valuable thing.
+
+And that is why we're still going to have like individuals and teams and large teams do like crazy, incredible new things.
+
+And it's it's not going to be like, yeah, everyone's no one has a job anymore.
+
+And there's just like a there's a central agent that does everything.
+
+I actually think that we will probably be talking less about the A.I.
+
+did it and more like who is the human or what's the team of human that humans that did it using the A.I.
+
+in the same way that we don't say like, oh, my laptop did it like.
+
+I did it.
+
+And I think that shift is quite important, is a better way of thinking about how these tools work and will probably happen over time as the technology gets more familiar.
+
+I like those predictions and I think those sound spot on to me.
+
+I really also like this idea that we're not going to be talking about agents in the same way you don't really talk about Photoshop or Figma.
+
+I mean, you're like, I might use that, but you don't, whenever you present the work, you're not like, well, I used Figma to do this or something.
+
+Like, it's just not, it's just not there in the description.
+
+So I agree, like, this is this new thing.
+
+And so we're talking about this new thing a lot, but there's, in every new thing, I think it's actually interesting.
+
+You think about, like, the way Apple, over the years, Apple has stopped talking about megahertz.
+
+Yeah.
+
+Uh, in their computers, like they don't talk about the speed.
+
+They talk about cores maybe, but all this stuff is kind of like nobody really cares because it's all sort of fast enough.
+
+But for a long time, it was like a big deal to talk about the megahertz, how fast the chips are in those terms.
+
+And then it's like, it doesn't matter.
+
+It doesn't matter anymore.
+
+It just becomes like, there's an expectation.
+
+This is just how things are.
+
+Things are fast and getting faster and whatever.
+
+So this idea of everything's agent, this agent, that agent, this AI, this, it's just going to become such a normal thing that you won't refer to it anymore.
+
+It'll be like, look what we made to your point.
+
+It'll actually be back to look what we made.
+
+Who's we?
+
+The people around the table, however many there are from one to 50 or wherever the heck it is.
+
+Like, this is what we made.
+
+And we don't talk about the tools we used.
+
+You just, you don't really talk about the tools you used.
+
+You give someone a haircut.
+
+You're not like, I use this brand of scissors or whatever.
+
+I don't know.
+
+Maybe that's a stupid analogy again, but like, you just don't.
+
+It's just not the important part, not the interesting thing.
+
+So, yeah, and I like that point about that you made, like, you don't say my laptop made it when actually, like, it is 100% your laptop that made it.
+
+Really, like, technically, like, the CPU and the GPU and the RAM and the memory and all the stuff it's doing and the keyboard and the input devices, like, without those, you can't make the thing that you made.
+
+Yeah.
+
+So that's like almost all of it, actually.
+
+But you don't talk about it that way because it's not really how you define the output.
+
+So I think you're right about that.
+
+And of course, I think people will probably be using more local models and some of that stuff.
+
+But this is like, it almost seems kind of obvious.
+
+That's why it doesn't feel like a prediction to me.
+
+Hopefully, we see more stuff like, was it Jev?
+
+Is that how you pronounce it?
+
+Mm-hmm.
+
+Like, that was kind of an interesting moment, I think, when that happened.
+
+It's like, oh, shit, LLMs aren't the only way that we can use this kind of intelligence to get output that's interesting.
+
+Like, that was, to me, like, the most interesting thing, actually, that happened in the last six months.
+
+Are you guys using it at all internally?
+
+We've played with it a little bit, but we're not actually using it, but we explored it.
+
+One guy here specifically has been messing with it, Rob, for a while.
+
+And just like just the simple idea that all it returns is a number between zero and one basically is fascinating.
+
+And it's a totally different approach.
+
+And you're like, oh, the idea of AI at a broader level should not just be about returning 26 characters in different orders and spewing out sentences and stuff.
+
+You know, it's like, oh, there's just a, maybe a totally different way to spit out intelligence and maybe just probabilities or maybe something else.
+
+I'm curious to see like what else bubbles up like that.
+
+It's actually a much better application for many things than an LLM is.
+
+LLMs are not great for everything, but up until that point, it's like, that's the only thing we had.
+
+So I'd love to see more things like that come out of left field, or maybe they're right down the middle.
+
+I'm not sure, but whatever it is, it's like, oh, this is another way to use this intelligence.
+
+It's incredible intelligence.
+
+Yeah.
+
+So that'll be kind of fun to see.
+
+But again, still at the end of the day, like I, us, we have to enjoy this work in working with these new tools.
+
+And I suspect we will, but it is an open question.
+
+Yeah.
+
+I love it.
+
+I agree.
+
+And I think that is the best place to end it.
+
+Jason, it's always a pleasure to talk to you.
+
+Super fun, Dan.
+
+Thanks again for having me on.
+
+It's great to talk to you and hopefully we do it again in a year, but hopefully we keep in touch prior to that and share some notes along the way.
+
+Let's do it.
+
+Yeah.
+
+All the best to you guys.
