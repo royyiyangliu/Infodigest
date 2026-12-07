@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-07T23:32:44.570819+00:00",
+  "stats": {
+    "tweets": 4,
+    "podcasts": 1,
+    "articles": 0
+  },
+  "tweets": [
+    {
+      "author": "Josh Woodward",
+      "handle": "joshwoodward",
+      "summary_zh": "Google 副总裁、Gemini 应用负责人 Josh Woodward 用一组数字展示 AI 重写代码的效率：Gemini iOS 应用的聊天视图控制器此前已膨胀到 **6.4 万行**技术债，一名工程师借助 Gemini 4 模型将其重写为 **6000 行**，代码量减少 **90%**，各项指标全面提升（消息加载更快、动画更流畅、布局更精准）。他表示目前应用内正同时进行多个类似重写，后续还会有更多成果。"
+    },
+    {
+      "author": "Guillermo Rauch",
+      "handle": "rauchg",
+      "summary_zh": "Vercel 首席执行官 Guillermo Rauch 指出，其项目已通过 **2 万项**核心测试（每次发布约 **3 万项**验证），并强调这是一项复利式投资：验证闭环越强，AI agent 合入 PR 的速度越快，产品质量也越高。他还称赞 X 的 MCP 非常实用，可让任何 agent 基于实时动态获取信息。"
+    },
+    {
+      "author": "Peter Steinberger",
+      "handle": "steipete",
+      "summary_zh": "OpenClaw 创建者 Peter Steinberger 认为\"苦涩的教训\"再次应验：最新一代模型已不再需要他编写的 CLI 工具，可以直接无障碍地操作 sqlite 数据库，说明专用工具层正被模型能力本身吞噬。他还分享用法：通过 iMessage 向其 AI 助手 dot 共享位置，配合音乐工具，每次去健身房时 dot 都会自动当 DJ 放歌。"
+    },
+    {
+      "author": "Amjad Masad",
+      "handle": "amasad",
+      "summary_zh": "Replit 首席执行官 Amjad Masad 评论 Nuance Labs 新推出的 AI 虚拟形象，认为其似乎刚刚跨过\"恐怖谷\"，并警告这将把\"AI 精神依赖/AI psychosis\"推向新的程度。"
+    }
+  ],
+  "podcasts": [
+    {
+      "source": "AI & I by Every",
+      "title": "Is the SaaSpocalypse Real? With Basecamp CEO Jason Fried",
+      "date": "2026-12-04 18:53 UTC",
+      "duration": "",
+      "link": "https://www.youtube.com/watch?v=8EVMh017XPk",
+      "summary_zh": "Every 的 Dan Shipper 对话 37signals（Basecamp/HEY）CEO Jason Fried，核心议题：AI 时代的 SaaS 是否会被颠覆（SaaSpocalypse）。\n\n**一年内从不用 AI 写代码到全面拥抱**：一年前 37signals 只用 AI 查文档，CTO DHH 公开反对 AI 写代码；Opus 5.5 发布后态度彻底转变。Basecamp 拥有超 **8400 万**账户，现已在产品中集成 agent，并提供 CLI 供 agent 调用。\n\n**研发效率与野心大幅提升**：邮件产品 HEY 正从 Web 应用重建为 **6 个平台**（Linux、Mac、Windows、iOS、Android、iPad）的原生应用并行开发，从零重建约需 **10 周**，以往逐个做需 **1 年以上**；HEY 后端在几周内完成重写。原本需 **6 周**的项目现在约 **6 天**，过去需 1-1.5 年的完整重写现可在 6 周内完成。客服团队首次自己提交 PR 修 bug。Fried 本人花约 **4 小时**做出写作工具 Write-on。\n\n**新挑战**：①\"郊区式蔓延\"——人人都能加功能，产品易失去整体性，需要\"无情编辑\"和更强的判断力（discernment）；ShapeUp 方法论新版已暂停改写，从\"写方案 pitch\"转向\"直接做 demo\"的文化。②\"双速物种\"——agent 产出快且多，Basecamp 的活动流已被 agent 淹没，原有 UI 只适配人类节奏，尚无解。③他不信\"永恒界面\"，改动成本极低，解决方案保持流动。他认为 agent 擅长发散创意，但在细节和\"未被明说的偏好\"上仍缺判断力，人类当\"裁缝\"把关最后 10%。\n\n**对 SaaS 的判断（投资者重点）**：\n- **新推出付费通用 SaaS 将极难**：通用 B2B（如 CRM）从零起步的商业模式基本不成立，他自称\"我的职业路径今天无法复制\"；机会在牙科、医疗后台等合规要求高、软件陈旧的细分垂直领域。\n- **价格点决定被自建替代的风险**：每月付 Salesforce **8 万或 1.2 万美元**的客户有很强动力自建；Basecamp 约 **79 美元/月**、不按席位收费，自建动机弱。省 **20 万美元/年**可能值得自建，省 **800 美元/年**反而更贵。\n- **团队/协作软件护城河更深**：给自己做工具比给多人做容易\"一千倍\"，协作软件像\"代码化的契约/宪法\"，需要一致性与维护方。多数企业不愿维护非核心软件。\n- 存量公司的动能、客户基础和口碑是实打实的缓冲；37signals 正加码客服\"惊喜体验\"（目标 **10 倍**投入）。Fried 认为 SaaS 已死\"未见证据\"，结论需 **5 年**才能见分晓；Shipper 认为 SaaSpocalypse \"完全被夸大\"。\n\n**展望**：Shipper 预测工作将主要在 ChatGPT/Claude 等界面内完成，应用嵌入其中、人与 agent 同桌协作；行业已从 token maxing 转入\"token 预算时代\"，能高质量大规模调配 token 的人才将炙手可热；模型默认能力一发布即被商品化，价值在于把模型推向默认提示到不了的地方。Fried 拒绝预测（\"后预测时代\"），更关注团队节奏是否可持续，并对非 LLM 路线的 AI（输出 0-1 概率的新方法）表示兴趣。"
+    }
+  ],
+  "articles": []
+}
