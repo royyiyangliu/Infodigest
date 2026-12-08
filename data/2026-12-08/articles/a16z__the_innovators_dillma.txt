@@ -1,0 +1,161 @@
+Source  : a16z
+Title   : The Innovator’s DiLLMa
+Date    : 2026-12-07 15:02 UTC
+Link    : https://www.a16z.news/p/the-innovators-dillma
+────────────────────────────────────────────────────────────
+
+I anticipate that
+The Innovator’s Dilemma
+, which will be 30 years old next May, is going to make a big comeback in tech strategy discourse. If you initially reacted, “What do you mean? It never left!” then I would like to clarify: The Innovator’s Dilemma and its hallmark concept, ‘Disruption Theory,
+in its original meaning about costs
+, rather than as it has been stretched and contorted into new interpretations over the past two decades.
+I think we’ll enter a third distinct period of what this book means to people.
+The Innovator’s Dilemma
+is one of the canonical texts of Silicon Valley, in both the written text itself and more importantly in the reaction to it. It has always been celebrated yet misunderstood. In its first decade, it was hailed as prophetic during the internet bubble, yet overapplied to every business situation. Then over the subsequent 20 years, during the cloud & mobile era, I heard it increasingly dismissed as “revered, but flawed”, as its core theory (and Christensen’s own predictions) misunderstood cases like Tesla and the iPhone, and pure examples became hard to find.
+It’s time to read the book again, and read it carefully.
+The Innovator’s Dilemma
+is fundamentally a theory about cost structures, and that is going to be a big question over the next couple of years:
+are LLMs better characterized as “low-end disruptive” or “costly and disrupt
+able
+” technology?
+There is a case for both. On the one hand, LLM-powered ‘tailor-made software’ for solving specific problems inside businesses
+skips the expensive part of building software
+, which is all of the hard-won judgement and taste that was previously required to reconcile the varying needs of different users. Now you can just slop it up, for your specific situation, and it’s probably going to be pretty good!
+On the other hand, LLMs are prone to
+overserving the customer
+, kind of by their nature. If your approach to building software is to embed “overthinking everything” into how your code runs, you are vulnerable to being disrupted yourself, whether it’s assisted by System One models (a
+very
+disruptive technology!) or even just thoughtful software that doesn’t overdo it.
+Here’s why you should read Christensen, on its 30th anniversary:
+What did The Innovator’s Dilemma actually say?
+If you’re in tech, you’re expected to ‘just know’ what Disruption Theory is. Amusingly, I meet few people who can explain it well, if at all. They can intuit that it has something to do with “entering the market from the low end”, but not why that is so, nor why there is a dilemma.
+The starting premise of Disruption Theory is that, in stable markets, firms tend to
+overserve their customers
+over time. This is something you can observe everywhere. Long-running product lines have a natural tendency to bloat up with features and performance that the market willingly pays for, but most customers do not actually use to their full potential. Think of any incumbent enterprise software product, professional service, or something as mundane as your household appliances: there’s almost certainly a lot of product performance in there you’re paying for but not using.
+This natural draft towards overserving customers is one of those persistent, inevitable forces. In most markets, high-end features are what your customers ask for when surveyed, and they’re more profitable to sell. And “Talk to your customers” and “High returns on capital = good, low returns on capital = bad” are pretty uncontroversial business principles.
+With that established, let’s turn to the idea itself. Disruption Theory describes a kind of market entry, from a new player with novel technology, that lets them address the low end of the market (read: the
+least profitable
+segment of the market) with a lower cost structure than the incumbents have. Because the natural state of the market is “overserved”, there will be some customers who are happy with something “good enough” if it is cheaper. Meanwhile, it is unattractive for incumbents to compete with these new entrants head-to-head, for so many reasons:
+The new market is less profitable than their existing one; so their overall margin profile would get worse
+The new product / technology paradigm doesn’t leverage their existing strengths
+The new lower-end market may not be something you want to associate with your premium brand
+Here’s Christensen, offering a familiar example
+:
+“When Canon disrupted Xerox, [Xerox’s] most important customers operated high-speed photocopy centers, and they needed even faster, ever more fully featured machines. These little tabletop copiers [from Canon] could do three or four copies a minute. They couldn’t collate; they couldn’t enlarge or reduce or do grayscale replication.
+But they made it so much simpler to make photocopies that many people actually had two copiers for a while. For the simple things, we had a little Canon around the corner from our office, and for the high-volume jobs, we still took the work to the corporate photocopy center.
+When Xerox listened to its [photocopy center] customers, it got no signal from them that this little tabletop thing was important. But then Canon, little by little, made it better and faster and more capable and more convenient to use until, ultimately, an entirely new market was created. Now it seems that to be within 15 seconds of a high-speed photocopy machine is almost a constitutional right, you know? And Xerox missed most of that growth.
+The correct thing to do, according to accepted business principles, is to prioritize your more profitable, core business line at the high end of the market. But that low end innovation may well be the entire future of your industry: the Personal Computer, say, or Streaming Media. To compete for that new business and save your firm over the long run, you may need to betray all of your current advantages: your high margins, your premium go-to-market strategy, everything - and for what? A
+chance
+at safeguarding against a possible (but still faraway) future? It’s hard to justify that kind of gamble to your board. Hence, it’s a
+dilemma.
+The first 30 years of Disruption Theory
+Some great books take time to earn their reputations. Not
+The Innovator’s Dilemma
+. It was immediately recognized as an eye-opening work that every CEO needed to read, and reviewed in glowing terms like ‘the most profound and useful business book ever written about innovation’. Andy Grove championed it both inside and outside of Intel as a work of genius. Some notable company decisions from the recent past (e.g. IBM funding an isolated team in Florida to build the Personal Computer) were retroactively enshrined in Disruption Canon.
+And then 1999 happened, and the wheels completely came off. Disruption Theory found itself with way, way too much product-market fit, as Internet Mania found in it a ‘serious business theory’ that could explain why all of these new internet businesses were going to ‘disrupt’ every incumbent imaginable. Everything was disruption this, disruption that; and what Christensen had intended as a precise definition of a certain kind of market entry became culturally slopped into ‘all change, anywhere’. Christensen
+came to regret how he’d named and marketed his idea
+:
+If I had it to do over again, I would not call the phenomenon “disruptive,” because there are so many prior connotations in the English language. In fact, at Intel, Andy called it the “Christensen effect” because he could see the ambiguity in that word. All of us have a propensity, whenever we’re introduced to a new concept, to twist the concept to reinforce the way we already think about the world. It takes a bit to unwind things.
+After the bubble burst, an important legacy remained in place, which is that most CEOs and aspiring founders had now read
+The Innovator’s Dilemma
+and absorbed its lessons. This mattered a lot, because Disruption Theory is somewhat susceptible to the Observer Effect: if everyone
+knows about
+the theory, and runs their businesses with that awareness, then something will change about the theory in practice.
+Meanwhile, tech found its footing again and entered a long period of prosperous peace where open source, cloud and mobile created stable and attractive surfaces to build upon. Many great businesses got created that…
+sort of
+looked and smelled like disruption, and kind-of-were but kind-of-weren’t. Uber was certainly ‘disruptive’ to the taxi business (if you ignore its origin story as an upscale Black Car service); Google was ‘disruptive’ to newspapers (if you ignore the reality that newspapers simply
+couldn’t
+compete with Google, so there was never much of a dilemma to speak of). Christensen himself publicly predicted that Tesla and the iPhone would fail to live up to their potential, because they weren’t entering the market at the low end like they were supposed to.
+After a fruitful decade of institutions chartering “Innovation Teams” and “Chief Disruption Officers”, the aesthetics were getting tired. By 2014 Jill Lepore
+wrote a brutal hit piece
+in
+The New Yorker
+, questioning the entire operation: the annoying conviction of its acolytes, the general absence of impact from corporate innovation teams tasked with applying Christensen’s lessons, and even the anecdotes of the original book.
+In contrast, defenders of ‘classical’ disruption theory (many of whom were Christensen’s former students at Harvard Business School) were busy acquiring a reputation for being rigid to the point of caricature about how applicable the theory might be in the first place. “It’s only Disruption™ if it’s about Disk Drives or Construction Equipment, otherwise it’s just Sparkling Innovation” became a recurring joke. To many in tech, Disruption Theory became a respected but admittedly diminished idea: a possibility to consider, but not rigorously applicable. To others, Disruption Theory was ‘important, but invisible’, because every CEO had now read the book, and neutralized the dilemma.
+Then four years ago this week, ChatGPT launched. And with it returned
+The Innovator’s Dilemma
+, although we didn’t quite understand
+how
+just yet.
+The Innovator’s DiLLMa
+LLMs have quickly become such a broad frontier of technical progress that there are many, many possible ‘disruption storylines’ we could focus on. We could talk about agents and commerce, about workforce substitution, about Chinese open weight models versus frontier, or any number of other themes. I want to focus on one particular story here, which you can shorthand call “vibe coding inside of businesses” but really is a shift in
+the balance of power inside of institutions away from
+general solutions to problems
+(crafted and procured from the top down)
+and towards
+specific solutions to problems
+(sourced from the front lines of service, and immediately rendered as new code.)
+Now let’s contemplate a general question about costs. Which of these approaches (general vs specific) has a fundamentally
+more attractive
+terminal cost structure, and therefore can be the ‘disruptive’ one? The inverse question is, which approach overserves its customers more? Specific solutions or general ones?
+I think it comes down to the question of,
+which effect is stronger:
+Effect 1: LLM-powered specific solutions
+skip the expensive part of building software
+(and are therefore long-term disruptive)
+Theory 2: LLM-powered anything will be prone to
+overserving the customer
+(and will be therefore long-term disruptable!
+Is slop disruptive to taste? Or is taste disruptive to slop?
+This may sound counterintuitive, but all else being equal, it’s much easier to build a specific solution than a general solution. That’s because general solutions, in order to gracefully accommodate a million different customers’ individual peculiarities, require a great deal of
+taste
+around design and constraint selection that must be learned the hard way. And
+taste is the expensive part of software.
+It always has been; now even more obviously so. Whereas if you’re building a solution
+just for your needs
+, frankly, taste is optional. You can ship purely functional slop and at this point, by late 2026, it’s probably gonna be just fine.
+As a general observation, any crafted software product procured from the top down is, almost by definition, going to be
+overserving its users
+in terms of design, taste, and performance compared to a specific solution that is made just for that one user.
+So, what’s the dilemma here?
+LLM-generated “purely functional software” is
+disruptive
+, in the classical sense, because it is
+entering at the low end,
+on the dimensions of software that actually cost money. You are not paying for taste. You are not paying for nuanced industry-specific architecture, foresight into the problem, or design constraints that let it gratefully accommodate a million different customers. What it does give you is
+a solution, right now, that’s probably pretty good,
+at dramatically lower cost than either hand-coding it yourself
+or
+procuring it the traditional way. Just because you aren’t vibe-coding a CRM per se doesn’t mean “cheap, quick, good enough” loses any of its perennial allure. Taste is optional now.
+So the Innovator’s Dilemma setup is in place.
+Taste is the expensive part of software. We now have a new way to create software to solve business problems that requires way less taste.
+What should the incumbent do about this?
+The revenge of taste
+Meanwhile, due to a number of factors outside of scope for this essay, the disruptive startups trying to enter the market in this new way are enjoying
+pretty high valuations
+. And I’m not here to argue about why these prices are where they are, or what they’re discounting; they just are a fact of the current market. And a consequence of these high valuations is that these startups need a path to capturing huge amounts of value, especially once you factor in the cost of training and inference that’s now part of the standard bill of materials. LLMs are already a technology that’s prone to overserving the customer; the valuations aren’t helping either. So if someone were to suddenly start competing with them
+from the low end
+, providing a competitive alternative that’s “good
+and
+cheap”... they might not like that.
+We were primed for a counterculture to emerge against “LLMs overthink everything”, and we got one with System One models (e.g. Jev, the original from TypeSafe AI; Cloudflare and Vercel introduced their own versions shortly following, as did Google with Gemini Decision 1). As the first one out the gate, Jev launched to an outpouring of joy and almost relief; it was a really fun day on the timeline. Unlike LLMs, these models don’t reason in text or return output text; they dispense with all of that, and just return machine-readable decisions and classifications for quick “what is this?” / “X or Y?” type choices that make up the bulk of what you’d generously qualify as “Business Logic”.
+The way that TypeSafe brilliantly describes it, drawing from the analogy in “Thinking Fast and Slow”, good decision-making comes from a mix of your fast “System One” (split decisions) and your slow “System Two” (structure and constraints learned from experience), where “System Two” may be calling LLMs but also might be… wait for it … just
+software itself
+. Like, well-crafted, thoughtfully designed,
+tasteful software.
+Armed with System One models and validated by our collective fatigue in how much LLMs tend to
+overserve solutions
+, there are now (at least some) incumbents or even customers themselves who are in a position to compete with the startups from the low end! Because they can counterposition against Specific-Solution-Slopware with an
+even-lower-cost
+approach, where all of the embedded wisdom and design constraints of battle-worn software combined with the instant, cheap and decisive output of System One models that can do most of the work LLMs can, at lower cost. If you’re a startup whose value proposition is providing
+tons of intelligence at a premium price
+, this may be a tricky proposition to compete with! Especially if you have a valuation to live up to that requires a high-penetration
+and
+high-margin outcome. So that’s a dilemma too.
+Disruption Theory at 30, doing better than ever
+We have a business landscape in tech that begs two really important questions:
+AI has created the
+potential
+for almost every aspect of work to get re-created from the ground up. How much of that potential will it actually realize?
+AI is a more
+expensive
+way to run software, compared to what came before. Where will the return come from for these trillions of dollars we’re investing?
+Disruption Theory is a useful tool for anticipating how this will all go. Over the long term, whether any given LLM-powered application turns out to be “low-end disruptive” or “low-end disrupt
+able
+” technology is a perennially useful question, and The Innovator’s Dilemma gives us the language to reason about both “overserving the customer” and “disrupting from the low end”, as applies to the current LLM-powered application layer, and whatever comes next.
+Subscribe now
+This newsletter is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice. Furthermore, this content is not investment advice, nor is it intended for use by any investors or prospective investors in any a16z funds. This newsletter may link to other websites or contain other information obtained from third-party sources - a16z has not independently verified nor makes any representations about the current or enduring accuracy of such information. If this content includes third-party advertisements, a16z has not reviewed such advertisements and does not endorse any advertising content or related companies contained therein. Any investments or portfolio companies mentioned, referred to, or described are not representative of all investments in vehicles managed by a16z; visit
+https://a16z.com/investment-list/
+for a full list of investments. Other important information can be found at
+a16z.com/disclosures
+. You’re receiving this newsletter since you opted in earlier; if you would like to opt out of future newsletters you may unsubscribe immediately.

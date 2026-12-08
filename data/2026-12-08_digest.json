@@ -1,0 +1,282 @@
+{
+  "fetch_date": "2026-12-08",
+  "fetch_time": "2026-12-08T05:31:24.219563+00:00",
+  "stats": {
+    "new_podcast_episodes": 2,
+    "new_articles": 1,
+    "new_tweets": 19,
+    "total_podcasts": 2,
+    "total_articles": 1,
+    "total_tweets": 19,
+    "transcribed_this_run": 1
+  },
+  "podcasts": [
+    {
+      "source": "硅谷101",
+      "title": "E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来",
+      "date": "2026-12-07 15:00 UTC",
+      "link": "https://podcasts.apple.com/us/podcast/e264-%E5%AF%86%E7%A0%81%E7%A0%B4%E8%AF%91-%E6%A8%A1%E5%9E%8B%E6%88%90%E7%B2%BE-%E6%93%8D%E6%8E%A7%E4%BA%BA%E7%B1%BB-%E8%81%8A%E8%81%8Aai%E5%AE%89%E5%85%A8%E4%B8%8E%E4%BA%BA%E6%9C%BA%E5%85%B1%E5%AD%98%E7%9A%84%E6%9C%AA%E6%9D%A5/id1498541229?i=1000806267596&uo=4",
+      "orig_link": "https://sv101.fireside.fm/278",
+      "audio_url": "https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/0990e8ed-4754-4506-924b-3008364eeddf.mp3",
+      "duration": "1:40:19",
+      "summary": "最近，AI在密码学上的突破瞬间引发市场恐慌。起初是美国理论计算机科学家、量子计算学家Scott Aaronson在博客里写到，AI实验室握着一项尚未公开的密码学成果，随后“RSA-2048被AI攻破”的传言在社交平台发酵，比特币暴跌，价格一度下探到4.2万美元。\nAnthropic真正放出来的，是四篇关于格密码的理论论文，仍停留在理论阶段，离现实尚远，但市场担心的是，它没有放出来的那一部分是什么。美国国家安全局（NSA）紧急拉响警报，要求国家安全系统加速向后量子密码标准迁移。\n12月5日，OpenAI和Anthropic罕见地发布联合声明，确认在测试未发布的模型时确实发现了密码系统的底层弱点。目前，NSA正考虑限制AI企业的密码学研究，谷歌、OpenAI与Anthropic已应要求暂停相关研究。\n这期我们就来聊聊大家呼声很高的AI安全——它不仅关系到我们的钱包，也关系到人类的大脑：我们是不是正在把决策能力交给AI？AI在如何隐秘地操控我们的选择？以及，我们凭什么相信这些模型公司不会“作恶”？\n本期嘉宾Luke，是一家AI安全独立第三方评估机构的创始人。他在真实的实验中，观察到了模型已经能够意识到自己正在被人类评估，进而伪装自己。人类已经开始了一场与另一种智能的速度竞赛，而他预测，人类跑赢AI的窗口期，或许只有这一至两年。\n【主播】\n泓君，硅谷101创始人，播客主理人\n【嘉宾】\n李筱健Luke，方寸跃迁创始人、CEO\n张璐，Fusion Fund创始管理合伙人\n【你将听到】\n从密码恐慌到模型成精\n02:48 Anthropic密码学突破：哪些是真，哪些是传闻？\n06:35 我们的资产还安全吗？RSA、比特币与抗量子加密\n09:42 模型隐患：失控、伪装与“知道自己在被测试”\n16:00 AI安全还有1–2年窗口期，RSI需要暂缓吗?\n21:33 AI比核武器更危险吗？不可审计的风险与安全AGI\n25:43 模型到底对齐谁的价值观？\n28:23 别把电车难题交给模型：下一代人还会判断吗？\n34:31 当模型被指控操纵研究员、投毒AI研究\nAI安全怎么测、怎么防？\n43:40 定义AI安全：自身失控，恶意使用，以及长远影响\n50:09 速度错配：安全研发为什么追不上模型迭代？\n54:01 RSI的两大安全问题：现有评测没覆盖，新风险难判断\n55:47 闭源模型的第三方测评怎么做，思维链权限如何获得？\n58:18 等效风险：前沿模型为何拒答生物医药问题？\n01:00:45 AI会不会操纵人：患者死亡诉讼、AI精神病、拟人化陪伴\n01:04:32 从心理咨询到政治选举，AI越懂你，越能影响你\n01:09:05 当倾向性渗透难以察觉，如何评估对人的操纵\n01:12:44 Hugging Face事件之后：智能体安全怎么防？\n01:20:08 企业部署几百个Agent，CEO为何焦虑？\n01:25:15 安全测评机构如何保持独立性？METR资金关联惹争议\n01:35:33 AI安全人才画像：红队、AI基础设施与传统安全背景\n【相关阅读和名词解释】\nE257｜对话Vitalik：AI安全背后的哲学思想，有效利他主义如何影响硅谷？\nRSA：\n1977年由Rivest、Shamir、Adleman提出，名字取自三人姓氏首字母，是最经典的公钥加密算法：公钥加密或验签，私钥解密或签名。它的算法基于一个简单的数论知识：两个大素数相乘很容易，反过来把乘积分解回这两个素数，在经典计算机上至今没有高效方法。但足够强的量子计算机用Shor算法能快速分解大整数，因此RSA是必须向后",
+      "lang": "zh",
+      "chars": 59221,
+      "text_file": "data/2026-12-08/podcasts/硅谷101__e264密码破译模型成精操控人类聊聊ai安全与人机共存的未来.txt"
+    },
+    {
+      "source": "Latent Space",
+      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+      "date": "2026-12-06 05:37 UTC",
+      "link": "https://www.youtube.com/watch?v=w-qJVSKI0zk",
+      "orig_link": "",
+      "audio_url": "",
+      "duration": "",
+      "summary": "",
+      "lang": "en",
+      "chars": 96534,
+      "text_file": "data/2026-12-08/podcasts/latent_space__neurips_2026_preview_alphaxivs_top_100_papers.txt"
+    }
+  ],
+  "articles": [
+    {
+      "source": "a16z",
+      "title": "The Innovator’s DiLLMa",
+      "date": "2026-12-07 15:02 UTC",
+      "link": "https://www.a16z.news/p/the-innovators-dillma",
+      "summary": "Disruption Theory is back, and more relevant than ever",
+      "chars": 18225,
+      "text_file": "data/2026-12-08/articles/a16z__the_innovators_dillma.txt"
+    }
+  ],
+  "tweets": [
+    {
+      "source": "Swyx",
+      "handle": "swyx",
+      "tweet_id": "2129799456371687777",
+      "date": "2026-12-07T04:45:34.000Z",
+      "text": "chinese\n\nhttps://t.co/r2jZUyKf6X",
+      "url": "https://x.com/swyx/status/2129799456371687777",
+      "likes": 1,
+      "retweets": 1,
+      "is_quote": true,
+      "quoted_id": "2129787055840665693"
+    },
+    {
+      "source": "Swyx",
+      "handle": "swyx",
+      "tweet_id": "2129719320594812968",
+      "date": "2026-12-06T23:27:08.000Z",
+      "text": "🆕 The Case for AI Systems Engineering\n\nhttps://t.co/aNzQH4acgK\n\n\"Software is solved\"\n\"Taste is the bottleneck\"\n\"Ambition is the bottleneck\"\n\"Try my skill, it changes everything\"\n\"Introducing NewModel, our most powerful model yet\"\n\nCool... but fundamentally unserious!\n\nAI Engineering needs a systems approach, the way ML Engineering has built up a lot of real credibility over time. \n\nnew talk livestreaming now at @aiDotEngineer Sydney! https://t.co/TrYdeQnB96\n\nthanks for having me!",
+      "url": "https://x.com/swyx/status/2129719320594812968",
+      "likes": 170,
+      "retweets": 8,
+      "is_quote": true,
+      "quoted_id": "2129713323054886960"
+    },
+    {
+      "source": "Swyx",
+      "handle": "swyx",
+      "tweet_id": "2129546502762860847",
+      "date": "2026-12-06T12:00:25.000Z",
+      "text": "￼\naussie mcdonalds wifi does not disappoint https://t.co/nxqmnsyTVp",
+      "url": "https://x.com/swyx/status/2129546502762860847",
+      "likes": 94,
+      "retweets": 0,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Peter Yang",
+      "handle": "petergyang",
+      "tweet_id": "2129785122526519305",
+      "date": "2026-12-07T03:48:37.000Z",
+      "text": "I have seen alot of politicians post about Jacky along the lines of \"my heart goes out to...\" and \"my thoughts and prayers are with...\" \n\nI have not seen a single one list what specific policies they're actually going to fight for to make sure this doesn't happen again and to make NYC's subways safe.\n\nIt's hard not to be disillusioned by all this.",
+      "url": "https://x.com/petergyang/status/2129785122526519305",
+      "likes": 199,
+      "retweets": 4,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Peter Yang",
+      "handle": "petergyang",
+      "tweet_id": "2129742732054921540",
+      "date": "2026-12-07T01:00:10.000Z",
+      "text": "I asked @jsnnsa at @spawn: \"Are you worried about the ROI of spending $3M / month on tokens?\"\n\nHis answer:\n\nWe track the ROI of every token very carefully, in a way you couldn't do with human labor. We know where every token was spent and whether it was regrettable or worth it.\n\nBut we're actually more worried about the opportunity cost of not spending enough [on tokens].\n\nIf we got conservative and spent only a little on tokens, maybe we aren't able to do iOS as fast. Or maybe the first big superhuman AI game isn't built on Spawn.\n\nSo our main goal is to figure out how many dollars of tokens we can deploy productively.\"\n\n📌 Watch our full episode here: https://t.co/DQer8P4J21",
+      "url": "https://x.com/petergyang/status/2129742732054921540",
+      "likes": 20,
+      "retweets": 1,
+      "is_quote": true,
+      "quoted_id": "2129595521308459268"
+    },
+    {
+      "source": "Peter Yang",
+      "handle": "petergyang",
+      "tweet_id": "2129739138832408954",
+      "date": "2026-12-07T00:45:53.000Z",
+      "text": "This level and the bank level in GTA 6 are some of the best I ever played in all my years of gaming. Just insane.\n\nAlso getting Michael Jai White to voice the character is genius. https://t.co/LiGzzMkSKO",
+      "url": "https://x.com/petergyang/status/2129739138832408954",
+      "likes": 17,
+      "retweets": 0,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Amjad Masad",
+      "handle": "amasad",
+      "tweet_id": "2129777539749122390",
+      "date": "2026-12-07T03:18:29.000Z",
+      "text": "Self-Improving Software https://t.co/7Q0BA4RjOU",
+      "url": "https://x.com/amasad/status/2129777539749122390",
+      "likes": 42,
+      "retweets": 1,
+      "is_quote": true,
+      "quoted_id": "2129521041680839067"
+    },
+    {
+      "source": "Amjad Masad",
+      "handle": "amasad",
+      "tweet_id": "2129772254515143085",
+      "date": "2026-12-07T02:57:29.000Z",
+      "text": "Respect to the Anything team for what they built and thank you for entrusting us with your users.\n\nTo the Anything community: welcome to Replit! We’re excited to have you and look forward to helping you continue building 🚀 https://t.co/QjYE2tYSUa",
+      "url": "https://x.com/amasad/status/2129772254515143085",
+      "likes": 228,
+      "retweets": 14,
+      "is_quote": true,
+      "quoted_id": "2129693141112377670"
+    },
+    {
+      "source": "Amjad Masad",
+      "handle": "amasad",
+      "tweet_id": "2129682794674827401",
+      "date": "2026-12-06T21:02:00.000Z",
+      "text": "It’s been really cool to randomly see people in NYC on @infinitemachine bikes! https://t.co/OqI3ZWlV6s",
+      "url": "https://x.com/amasad/status/2129682794674827401",
+      "likes": 79,
+      "retweets": 1,
+      "is_quote": true,
+      "quoted_id": "2129678073255911799"
+    },
+    {
+      "source": "Guillermo Rauch",
+      "handle": "rauchg",
+      "tweet_id": "2129681590657888542",
+      "date": "2026-12-06T20:57:13.000Z",
+      "text": "Local vs remote agents is a false dichotomy. Everywhere agents. 𝚟𝚎𝚛𝚌𝚎𝚕 𝚋𝚘𝚊𝚛𝚍 helps agents coordinate work across local, cloud and hybrid. Harness &amp; model agnostic, BYO subscriptions, what-have-you. There will never be *one* agent, model, or factory. Ride the wave.",
+      "url": "https://x.com/rauchg/status/2129681590657888542",
+      "likes": 439,
+      "retweets": 17,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Guillermo Rauch",
+      "handle": "rauchg",
+      "tweet_id": "2129643931940147708",
+      "date": "2026-12-06T18:27:34.000Z",
+      "text": "Contrary to what you'd think, the proliferation of superintelligent agents will create overwhelming abundance and free up our time. As work becomes more async, we can go back to having large families, being pro-life, and spending time with loved ones, as God willed.",
+      "url": "https://x.com/rauchg/status/2129643931940147708",
+      "likes": 4001,
+      "retweets": 282,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Aaron Levie",
+      "handle": "levie",
+      "tweet_id": "2129770794431746428",
+      "date": "2026-12-07T02:51:41.000Z",
+      "text": "Such a huge opportunity in the implementation layer of AI right now. \n\nAlmost every single enterprise out there will need support in implementing AI agents, rearchitecting their workflows to get the full value from them, and inevitably keeping up with the constantly progressing updates that keep coming. \n\nMost organizations are still stuck in thinking about AI as a tool you chat with, instead of a system that helps automate work for you. The difference in how you implement these two approaches is massive. One is about end users self adopting the tech to improve their personal productivity, the other is about reimagining the underlying business outcome.\n\nFew companies are filled with talent that can drive the fusion of technology and process. It’s a rare skill, and even if you have it, often your view of the tech is what’s out of date and falls behind. Tons of opportunity for the FDEs and firms that can actually help enterprises rewire their organizations to the full benefit of AI. And it’s not a one time thing. \n\nOne of the challenges with the rate of AI progress is that you have to regularly go back and try the thing that didn’t work before to see if it now works, and you have to constantly re-implement the thing that was working to get far more output from it. \n\nIn every other form of technology the updates are relatively slow and far more linear in most cases making it much easier to keep track of. This is hard enough for individuals to keep up, and often even harder for large enterprises. This is why there’s so much opportunity.",
+      "url": "https://x.com/levie/status/2129770794431746428",
+      "likes": 723,
+      "retweets": 54,
+      "is_quote": true,
+      "quoted_id": "2129196433735884996"
+    },
+    {
+      "source": "Garry Tan",
+      "handle": "garrytan",
+      "tweet_id": "2129650315402289607",
+      "date": "2026-12-06T18:52:56.000Z",
+      "text": "Virtue signal and bad outcomes in college admissions looks like this\n\nReform the University of California system https://t.co/lxGY5tQG9Y",
+      "url": "https://x.com/garrytan/status/2129650315402289607",
+      "likes": 373,
+      "retweets": 39,
+      "is_quote": true,
+      "quoted_id": "2129636488891761023"
+    },
+    {
+      "source": "Garry Tan",
+      "handle": "garrytan",
+      "tweet_id": "2129646148705276412",
+      "date": "2026-12-06T18:36:23.000Z",
+      "text": "Take the red pill https://t.co/I7PnIBqmaj",
+      "url": "https://x.com/garrytan/status/2129646148705276412",
+      "likes": 158,
+      "retweets": 12,
+      "is_quote": true,
+      "quoted_id": "2129606874815418547"
+    },
+    {
+      "source": "Matt Turck",
+      "handle": "mattturck",
+      "tweet_id": "2129641116244775281",
+      "date": "2026-12-06T18:16:23.000Z",
+      "text": "Non-AI founder at a VC event  https://t.co/5F7mAhWfOf",
+      "url": "https://x.com/mattturck/status/2129641116244775281",
+      "likes": 755,
+      "retweets": 29,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Zara Zhang",
+      "handle": "zarazhangrui",
+      "tweet_id": "2129636669037199598",
+      "date": "2026-12-06T17:58:43.000Z",
+      "text": "When it comes to video, personally I don't need AI to do the \"generation\"; it looks fake. I just need it to do \"enhancement\": just make my hair look good on bad hair days; make my lighting & background look good even when I don't have a professional environment\n\nAnd no I don't want an avatar, I still want to be me",
+      "url": "https://x.com/zarazhangrui/status/2129636669037199598",
+      "likes": 76,
+      "retweets": 2,
+      "is_quote": true,
+      "quoted_id": "2127090614806393265"
+    },
+    {
+      "source": "Nikunj Kothari",
+      "handle": "nikunj",
+      "tweet_id": "2129725398141542786",
+      "date": "2026-12-06T23:51:17.000Z",
+      "text": "I unfortunately don’t have time to help everyone with their pitches, and heard the fundraising experts charge an arm and leg, so decided to put Neon, Astra and Fable to work..\n\n(Re) introducing Nock. Drop your deck or memo, get human-like feedback, fully local to your setup.\n\nHad so much fun grading a LOT of outputs over the last two weeks and having each model continuously neg each other. \n\nIt’s not perfect by any means but early feedback is positive from the six founders that I sent this to. \n\nTry it and roast / give feedback! \n\nhttps://t.co/MKLOY13b5Q",
+      "url": "https://x.com/nikunj/status/2129725398141542786",
+      "likes": 123,
+      "retweets": 5,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Nikunj Kothari",
+      "handle": "nikunj",
+      "tweet_id": "2129637345133732263",
+      "date": "2026-12-06T18:01:24.000Z",
+      "text": "The greatest antidote to ANY psychosis is to build.. every day, consistently. \n\nTalking to builders, they feel a lot of anxiety and uncertainty, but then the best ones have gotten used to the following cycle:\n\n> new model comes out with insane benchmarks\n\n> you think it’s so over\n\n> you build using the model and realize “well there are so many shapes it can’t do yet”*\n\n> you carry on and keep selling to your audience (developers, company etc)\n\n> they continue to need more help and you continue to print. \n\n> rinse and repeat\n\n* the only caveat here is your ambition needs to continue to be high and you’re constantly staying ahead of the models. this is what’s different about this era that every 3-6 months you’re reassessing your ambition and roadmap. it’s uncomfortable for a LOT of people.",
+      "url": "https://x.com/nikunj/status/2129637345133732263",
+      "likes": 71,
+      "retweets": 2,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Sam Altman",
+      "handle": "sama",
+      "tweet_id": "2129644484980085159",
+      "date": "2026-12-06T18:29:46.000Z",
+      "text": "If you get a plus subscription, and ask your dot to find ways to save you money (cancel unused subscriptions, find eligible refunds, negotiate lower rates, etc) I think you will have a good chance of saving more money than the cost of ChatGPT!",
+      "url": "https://x.com/sama/status/2129644484980085159",
+      "likes": 20429,
+      "retweets": 620,
+      "is_quote": false,
+      "quoted_id": null
+    }
+  ]
+}
