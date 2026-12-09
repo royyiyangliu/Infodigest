@@ -1,0 +1,29 @@
+Source  : a16z
+Title   : Investing in Formal
+Date    : 2026-12-08 16:55 UTC
+Link    : https://www.a16z.news/p/investing-in-formal
+────────────────────────────────────────────────────────────
+
+Every security program eventually arrives at the same conclusion: the thing actually worth protecting is the data. A few years ago
+we wrote
+that data had become the new endpoint, and that security dollars would follow it. That shift happened. What never showed up was a clean way to control it. Access to production data is still managed one system at a time, with every database, warehouse, cluster, and API carrying its own permissions, its own logs, and its own blind spots. The result is access that is either on or off, held together with scripts, approval tickets, and a lot of hope.
+AI agents break that model entirely. An agent doing perfectly legitimate work can query a database, call an internal API, and run a shell command in the course of a single task, at machine speed, using the same credentials as the engineer who launched it. It does not log in or log out. It does not read the security policy. A query can be fully authorized and still return far more sensitive data than the task requires. Identity tells you who is connecting. It does not tell you what should flow through that connection.
+Anyone who has worked an incident knows the question that matters is not who had access. It is what they actually touched. That question can only be answered at the wire.
+Enter
+Formal
+. Formal places a programmable proxy in the path between people, services, and agents and the systems they rely on. Rather than passing traffic through blindly, it natively understands the protocols those systems speak, from Postgres and Snowflake to SSH, Kubernetes, HTTP, MCP, LLM traffic and more. That lets a security team make a decision on the actual request: allow the query but mask the Social Security numbers, return a hundred rows instead of a million, let an agent open a pull request but not merge it, and keep a complete record of every action along the way. Formal ships a proxy as a single binary that customers can deploy in two ways. As Formal Endpoint, it runs on laptops, desktops, VMs, and agent sandboxes as an egress proxy that inspects and controls outbound traffic. As Formal Connector, it runs in the customer’s cloud infrastructure as a reverse proxy in front of private resources such as databases and internal APIs, controlling who can access them and what each person or agent can do. In either deployment, the binary inspects traffic locally without requiring changes to application code.
+This is not a gap the incumbents can patch. Privileged access tools were built to vault credentials and record sessions. They answer who can connect. Data posture tools find where sensitive data lives, but they do not stop it from moving. Formal enforces policy at the moment of access, for humans and agents alike, across every protocol a modern company runs.
+The customers are the proof.
+As an example, Notion
+uses Formal to provide a paved path for employee access to MCP servers, skills, and database access from laptops and in the cloud. Engineers get the access they need, while the security team enforces granular policies and gets a central view of activity. Notion evaluated Formal against other vendors and Formal came out on top.
+At Cursor, Cloud Agents previously had no access to internal systems because the risk was too high. Formal enabled scoped access tied to the employee who started the task. Agents could then work with internal data and infrastructure that had been off limits. The same approach serves engineers and agents.
+We have known founder Mokhtar Bacha for several years. He was
+building Ethereum infrastructure at ConsenSys as a teenager
+, came through Y Combinator, and has spent the years since obsessing over wire protocols that most engineers hope never to think about. He is one of the most relentless builders we have met, and it shows in the product. Customers repeatedly told us that the features they asked for showed up in days, not quarters. Formal’s stated mission is to secure AGI. That sounds like an ambitious framing for a proxy until you follow the logic: if autonomous systems are going to touch production, the security boundary has to live where the data actually moves.
+For years, least privilege has been the principle everyone agreed with and almost no one could enforce. Agents make it mandatory. We believe Formal is how it finally gets enforced, one network packet at a time. We are thrilled to lead Formal’s Series A and to partner with Mokhtar and the team.
+Subscribe now
+This newsletter is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice. Furthermore, this content is not investment advice, nor is it intended for use by any investors or prospective investors in any a16z funds. This newsletter may link to other websites or contain other information obtained from third-party sources - a16z has not independently verified nor makes any representations about the current or enduring accuracy of such information. If this content includes third-party advertisements, a16z has not reviewed such advertisements and does not endorse any advertising content or related companies contained therein. Any investments or portfolio companies mentioned, referred to, or described are not representative of all investments in vehicles managed by a16z; visit
+https://a16z.com/investment-list/
+for a full list of investments. Other important information can be found at
+a16z.com/disclosures
+. You’re receiving this newsletter since you opted in earlier; if you would like to opt out of future newsletters you may unsubscribe immediately.

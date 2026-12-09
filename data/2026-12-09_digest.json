@@ -1,0 +1,310 @@
+{
+  "fetch_date": "2026-12-09",
+  "fetch_time": "2026-12-09T02:16:27.084605+00:00",
+  "stats": {
+    "new_podcast_episodes": 1,
+    "new_articles": 3,
+    "new_tweets": 21,
+    "total_podcasts": 1,
+    "total_articles": 3,
+    "total_tweets": 21
+  },
+  "podcasts": [
+    {
+      "source": "Latent Space",
+      "title": "🔬 How to Build a Factory for One Patient — Fred Parietti, Multiply Labs",
+      "date": "2026-12-07 22:44 UTC",
+      "link": "https://www.youtube.com/watch?v=Ra9R_egIXLQ",
+      "orig_link": "",
+      "audio_url": "",
+      "duration": "",
+      "summary": "",
+      "lang": "en",
+      "chars": 92853,
+      "text_file": "data/2026-12-09/podcasts/latent_space__how_to_build_a_factory_for_one_patient_fred_p.txt"
+    }
+  ],
+  "articles": [
+    {
+      "source": "a16z",
+      "title": "The a16z Growth Engineer Fellowship is back",
+      "date": "2026-12-08 17:30 UTC",
+      "link": "https://www.a16z.news/p/the-a16z-growth-engineer-fellowship",
+      "summary": "An 8-week cohort for growth engineering leaders from Ramp, Cursor, Notion and Profound",
+      "chars": 3106,
+      "text_file": "data/2026-12-09/articles/a16z__the_a16z_growth_engineer_fellowship_is_back.txt"
+    },
+    {
+      "source": "a16z",
+      "title": "The Venture Barbell is a Founder Preference",
+      "date": "2026-12-08 17:20 UTC",
+      "link": "https://www.a16z.news/p/the-venture-barbell-is-a-founder",
+      "summary": "Venture responds to market forces",
+      "chars": 8915,
+      "text_file": "data/2026-12-09/articles/a16z__the_venture_barbell_is_a_founder_preference.txt"
+    },
+    {
+      "source": "a16z",
+      "title": "Investing in Formal",
+      "date": "2026-12-08 16:55 UTC",
+      "link": "https://www.a16z.news/p/investing-in-formal",
+      "summary": "a16z leads Formal’s Series A",
+      "chars": 5570,
+      "text_file": "data/2026-12-09/articles/a16z__investing_in_formal.txt"
+    }
+  ],
+  "tweets": [
+    {
+      "source": "Swyx",
+      "handle": "swyx",
+      "tweet_id": "2130162035245937082",
+      "date": "2026-12-08T04:46:20.000Z",
+      "text": "basically how @ScottWu46 recruits avengers https://t.co/oK5HoxmRsz https://t.co/ftuhrxJnct",
+      "url": "https://x.com/swyx/status/2130162035245937082",
+      "likes": 28,
+      "retweets": 1,
+      "is_quote": true,
+      "quoted_id": "2129693994489966965"
+    },
+    {
+      "source": "Swyx",
+      "handle": "swyx",
+      "tweet_id": "2130149628951793938",
+      "date": "2026-12-08T03:57:02.000Z",
+      "text": "i think it is interesting how codex suddenly stopped reporting daily growth numbers one day and nobody complained or missed it\n\nlast updated chart from @petergostev \n\nmeanwhile @_mohansolo now reports 5m antigravity users, where Codex was in May. https://t.co/LtwFo5tysl https://t.co/F9RFec8og9",
+      "url": "https://x.com/swyx/status/2130149628951793938",
+      "likes": 47,
+      "retweets": 14,
+      "is_quote": true,
+      "quoted_id": "2076840521574842401"
+    },
+    {
+      "source": "Swyx",
+      "handle": "swyx",
+      "tweet_id": "2130027441737568402",
+      "date": "2026-12-07T19:51:30.000Z",
+      "text": "@pangram my keynote is about 20 mins in to the livestream https://t.co/Y0rIGYoml7",
+      "url": "https://x.com/swyx/status/2130027441737568402",
+      "likes": 8,
+      "retweets": 1,
+      "is_quote": true,
+      "quoted_id": "2129719320594812968"
+    },
+    {
+      "source": "Josh Woodward",
+      "handle": "joshwoodward",
+      "tweet_id": "2130138895178506438",
+      "date": "2026-12-08T03:14:23.000Z",
+      "text": "Most creative tools force you to start from zero. With Pillowfort by @GoogleLabs, you create from zero or can grab a fun example, hit Remix, and spin it into something new. Remix is popular for memes, videos, and games today, but we think it'll spread to a whole lot more over time!",
+      "url": "https://x.com/joshwoodward/status/2130138895178506438",
+      "likes": 73,
+      "retweets": 9,
+      "is_quote": true,
+      "quoted_id": "2129522032757047450"
+    },
+    {
+      "source": "Josh Woodward",
+      "handle": "joshwoodward",
+      "tweet_id": "2130022205451026576",
+      "date": "2026-12-07T19:30:42.000Z",
+      "text": "Most small businesses already have the photos and phone clips. Editing is the bottleneck. Pomelli in @GoogleLabs now turns them into vertical promo videos, highlight reels, and looping clips in your brand's colors and fonts. Enjoy! https://t.co/1C91QUuvBJ",
+      "url": "https://x.com/joshwoodward/status/2130022205451026576",
+      "likes": 200,
+      "retweets": 10,
+      "is_quote": true,
+      "quoted_id": "2129999575306187070"
+    },
+    {
+      "source": "Josh Woodward",
+      "handle": "joshwoodward",
+      "tweet_id": "2129985085416042684",
+      "date": "2026-12-07T17:03:12.000Z",
+      "text": "Neon has unlocked a new era of coding, and Easter eggs. Fun awaits! :)",
+      "url": "https://x.com/joshwoodward/status/2129985085416042684",
+      "likes": 1982,
+      "retweets": 48,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Peter Yang",
+      "handle": "petergyang",
+      "tweet_id": "2130132842059534504",
+      "date": "2026-12-08T02:50:20.000Z",
+      "text": "Still can't believe a f'ing 12-year-old jumped in the air and stomped on the head and neck of Jacky while he was already down. Honestly am still angry about this.",
+      "url": "https://x.com/petergyang/status/2130132842059534504",
+      "likes": 1072,
+      "retweets": 26,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Peter Yang",
+      "handle": "petergyang",
+      "tweet_id": "2130105107627102466",
+      "date": "2026-12-08T01:00:07.000Z",
+      "text": "\"We will never hire a thousand people.\"\n\nFrom @jsnnsa at @spawn:\n\n\"This is mostly because agents can now do about a thousand people's worth of work.\n\nIn 2024, when I started Spawn, I tweeted something like, I think it's possible to build a company that IPOs with less than 20 people.\n\nThis view hasn't changed. If anything, I think it's fewer people.\"\n\n📌 Watch our full episode here: https://t.co/DQer8P4J21",
+      "url": "https://x.com/petergyang/status/2130105107627102466",
+      "likes": 16,
+      "retweets": 1,
+      "is_quote": true,
+      "quoted_id": "2129595521308459268"
+    },
+    {
+      "source": "Peter Yang",
+      "handle": "petergyang",
+      "tweet_id": "2130101382900510794",
+      "date": "2026-12-08T00:45:19.000Z",
+      "text": "@ahuja_karan @grok what are the top 5 questions people want to know",
+      "url": "https://x.com/petergyang/status/2130101382900510794",
+      "likes": 2,
+      "retweets": 0,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Nan Yu",
+      "handle": "thenanyu",
+      "tweet_id": "2129986998673068457",
+      "date": "2026-12-07T17:10:48.000Z",
+      "text": "there's a lot of alpha in muting things that pyo https://t.co/Sw3FDxkvwE",
+      "url": "https://x.com/thenanyu/status/2129986998673068457",
+      "likes": 26,
+      "retweets": 0,
+      "is_quote": true,
+      "quoted_id": "2129986447142990142"
+    },
+    {
+      "source": "Google Labs",
+      "handle": "GoogleLabs",
+      "tweet_id": "2129999575306187070",
+      "date": "2026-12-07T18:00:46.000Z",
+      "text": "Turn your camera roll into promotional videos for your business 🤯\n\nStarting today, Pomelli is adding THREE new video formats:\n\n—Multi-scene promo videos\n—Highlight reels\n—Hands-on product demos\n\nTry it today: https://t.co/ocuo0qRaKy https://t.co/0HcFZ1YgjL",
+      "url": "https://x.com/GoogleLabs/status/2129999575306187070",
+      "likes": 811,
+      "retweets": 61,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Amjad Masad",
+      "handle": "amasad",
+      "tweet_id": "2130156093502579165",
+      "date": "2026-12-08T04:22:43.000Z",
+      "text": "It’s great they’re paying engineers with Repetitive Stress Injury (RSI) well https://t.co/pN8msfOX1K",
+      "url": "https://x.com/amasad/status/2130156093502579165",
+      "likes": 75,
+      "retweets": 3,
+      "is_quote": true,
+      "quoted_id": "2129986140732379172"
+    },
+    {
+      "source": "Amjad Masad",
+      "handle": "amasad",
+      "tweet_id": "2130021644710396273",
+      "date": "2026-12-07T19:28:28.000Z",
+      "text": "Enterprise Vibe Coding with Replit is #1 business best seller in one of Japan’s largest bookstores. https://t.co/oadL8NUJku",
+      "url": "https://x.com/amasad/status/2130021644710396273",
+      "likes": 109,
+      "retweets": 11,
+      "is_quote": true,
+      "quoted_id": "2129398474395582750"
+    },
+    {
+      "source": "Amjad Masad",
+      "handle": "amasad",
+      "tweet_id": "2129955003079250084",
+      "date": "2026-12-07T15:03:40.000Z",
+      "text": "In 1956, the year AI was established as a field, the first major application was an automated theorem prover.\n\nBertrand Russell, who had spent a decade working on Principia Mathematica, loved it and predicted that “everything in deductive logic can be done by a machine.”\n\nIt only took 70 years.",
+      "url": "https://x.com/amasad/status/2129955003079250084",
+      "likes": 334,
+      "retweets": 39,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Guillermo Rauch",
+      "handle": "rauchg",
+      "tweet_id": "2130009338416951585",
+      "date": "2026-12-07T18:39:34.000Z",
+      "text": "I was going to post a “request for startups” for agents that build autonomous companies. \n\nBut they’re already here. The future is happening so fast 😊 https://t.co/qyhxCJI7zt",
+      "url": "https://x.com/rauchg/status/2130009338416951585",
+      "likes": 878,
+      "retweets": 39,
+      "is_quote": true,
+      "quoted_id": "2129976763845333222"
+    },
+    {
+      "source": "Guillermo Rauch",
+      "handle": "rauchg",
+      "tweet_id": "2130002505111400901",
+      "date": "2026-12-07T18:12:25.000Z",
+      "text": "Vercel Sandbox can now stream VTA6 at 120fps https://t.co/ynR5fqnFaC",
+      "url": "https://x.com/rauchg/status/2130002505111400901",
+      "likes": 172,
+      "retweets": 8,
+      "is_quote": true,
+      "quoted_id": "2129989495521243378"
+    },
+    {
+      "source": "Guillermo Rauch",
+      "handle": "rauchg",
+      "tweet_id": "2129983256737259716",
+      "date": "2026-12-07T16:55:56.000Z",
+      "text": "Every 3 months, Vercel is adding more deployments than the first 10 years of its existence combined https://t.co/qFbMHIFqph",
+      "url": "https://x.com/rauchg/status/2129983256737259716",
+      "likes": 1078,
+      "retweets": 34,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Aaron Levie",
+      "handle": "levie",
+      "tweet_id": "2130181274728046692",
+      "date": "2026-12-08T06:02:47.000Z",
+      "text": "Context is everything for agents, and will entirely determine whether companies can actually get real leverage from AI or not. If people need access to right data to be productive, agents need it 100X more.\n\nKnowledge management has been one of the most thankless categories of enterprise work for basically the entire history of IT. Now, suddenly it may become one of the most important. \n\nIn most enterprises these projects and programs fail because information becomes stale and out of date. The upside was quite limited because at best you may save employees an hour a day when they’re searching for information they need. Lots of maintenance work, limited upside.\n\nNow, enter Agents. Agents are the first time we have information that can be read and processed at machine speed. And at essentially infinite scale. This means the leverage on accessing the right information goes up dramatically, and the disasters with working with the wrong information are proportionally bad.\n\nThat context lives inside our enterprise information, and the way companies organize, govern, and connect it between people and agents will all but determine how fast they can go with AI. \n\nThis is a huge problem to solve in businesses of all sizes. Tons of opportunity for anyone that can build this out for enterprises today. None of it comes organically - it requires real discipline and effort, but the output gains become enormous.",
+      "url": "https://x.com/levie/status/2130181274728046692",
+      "likes": 61,
+      "retweets": 8,
+      "is_quote": true,
+      "quoted_id": "2130072868566528382"
+    },
+    {
+      "source": "Ryo Lu",
+      "handle": "ryolu_",
+      "tweet_id": "2129983303457579247",
+      "date": "2026-12-07T16:56:07.000Z",
+      "text": "works on iPhone, iPad, iPhone Duo\nget it here:\n\nhttps://t.co/ylBy8Ms5gX",
+      "url": "https://x.com/ryolu_/status/2129983303457579247",
+      "likes": 5,
+      "retweets": 0,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Ryo Lu",
+      "handle": "ryolu_",
+      "tweet_id": "2129983077518922230",
+      "date": "2026-12-07T16:55:13.000Z",
+      "text": "how about high density UI… \non a phone?\n\nryOS now available on the App Store https://t.co/I619V7jNOe https://t.co/87v5Ekzyjo",
+      "url": "https://x.com/ryolu_/status/2129983077518922230",
+      "likes": 290,
+      "retweets": 13,
+      "is_quote": true,
+      "quoted_id": "2118135484463673521"
+    },
+    {
+      "source": "Ryo Lu",
+      "handle": "ryolu_",
+      "tweet_id": "2129929845006303729",
+      "date": "2026-12-07T13:23:41.000Z",
+      "text": "went on a Taiwanese podcast where i shared my life story, how hot pot with @ivanhzhao and Grok @bot led me to Taipei, and a choice we face now: use software to replace humans, or unlock a new renaissance\n\nwatch on YouTube: https://t.co/zjROql0yTn",
+      "url": "https://x.com/ryolu_/status/2129929845006303729",
+      "likes": 364,
+      "retweets": 19,
+      "is_quote": true,
+      "quoted_id": "2129898976619135356"
+    }
+  ]
+}

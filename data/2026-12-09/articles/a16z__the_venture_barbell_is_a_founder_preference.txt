@@ -1,0 +1,87 @@
+Source  : a16z
+Title   : The Venture Barbell is a Founder Preference
+Date    : 2026-12-08 17:20 UTC
+Link    : https://www.a16z.news/p/the-venture-barbell-is-a-founder
+────────────────────────────────────────────────────────────
+
+Be sure to read
+OpenRouter’s State of AI 2026
+- What 3.1 quadrillion tokens say about how the world used AI this year. -AD
+The barbell-ification of venture, and the rise of VC megafunds, isn’t some passive downstream effect of more capital entering venture. It’s the market responding to customer preferences, as any market would
+.
+Obviously more money is going into venture
+Over the past 10 years, more money has gone into venture for many reasons:
+The applicable fields got broader. Software ate the world and software went from being a tool to entire industries, so the VC target market is bigger.
+AI means you can deploy more money behind promising companies, faster; and even
+put capital to work in entirely new ways
+.
+Companies are
+staying private longer for a whole host of reasons
+, so they need more private capital.
+Venture-backed companies now dominate the S&P 500 and
+represent the 6 largest and 8 of the top 10 companies globally by market cap
+, so of course more money wants to go into funding the next generation of them.
+More money going into venture is
+overdetermined
+. You could take out half of those reasons and there are still enough reasons.
+Obviously VC needs to adapt to this new world
+So, if more money going into venture is overdetermined, and this is obviously happening regardless of how you feel about it, what to do about it as a VC?
+You can either adapt, or not. “Adapt” means your product offering (is it competitive? Do founders want it?), at your team structure (are you organized to deliver?), in your fund composition (will the numbers work?) and so on. You could tweak any of these in isolation, but they’re all related. And the main direction that VCs are adapting is
+playing a more active role in helping founders win.
+Call it what you want.
+Why wouldn’t you do this?
+It’s weird to think that
+Venture
+would be the one part of this ecosystem that doesn’t adapt. Capital is a commodity. It is the most natural thing in the world for us to have to adapt. Capital is the commodity; all of the
+complements
+are what adapts. Which means media, it means portfolio services, hiring, networks, everything you could do to help a company make progress. It also means venture partners are adapting to how they win deals, serve on boards, and help founders.
+This didn’t “passively” happen. People talk about the barbell-ification of venture as if capital inflows forced this outcome into existence. No! This happened as a result of
+active customer preferences
+. Founders are our customers, and they
+prefer
+what venture has become. LPs (who appreciate this product-market fit but most importantly measure us by returns) keep funding it. The venture market is responding to customer preference, like any other market would.
+This is the opposite of what happens with PE or hedge funds as they scale their AUM, by the way. For these asset classes, growing AUM doesn’t change the customer offering; it simply changes the dynamics of a zero-sum playing field. A lower middle market PE fund raising more capital meant they had to play the large cap PE game, which is more efficient. A microcap hedge fund raising more capital meant they went from finding diamonds in the rough and exploiting inefficiencies to deciding how much Microsoft and Meta to own.
+Venture is different. As large venture firms have scaled AUM, they still play the same game, but with bigger investments and for longer in the private markets. We stay with our same portfolio companies for longer. Same portfolio concentrations, same strategy, bigger dollars because the outcomes are deeper and wider. As venture firms get bigger, the primary thing that changes is that founders are able to get
+more product
+from their VCs - not just more money, but more power.
+Of course founders want a VC who gives them power
+As
+Marc put it last year
+:
+We always believe that the thing that you want from your venture firm is power. The thing as a startup that you want is you want to fill in all the missing pieces that you don’t have, that you need to succeed. So you need power. You need the ability to actually go meet customers and have them take you seriously. The ability to go get publicity on major channels. It used to be media, now it’s podcasts; and be taken seriously. You need to be taken seriously by recruits; because there’s thousands of startups recruiting for engineers: what makes yours stand out?
+This is what founders want. And founders understand that power is something that
+naturally
+compounds and accumulates in the places where it is successful, and drains from the places where it’s not successful. There is no reason why “the ability to be taken seriously, as a service” should be a commodity product offered by 30 different mid-tier firms that are all the same size and heft, at the same level of effectiveness. It’s the opposite of that. It’s one of the most power-law forces in our industry, and founders get that.
+We believe founders
+want
+there to be a concentration of resources and the best service offerings with the most scale. Founders
+want
+to be able to go to one place that’s really opinionated about what service it delivers, and who delivers it in a massive way. Founders also
+want
+a partner that can double, triple, quadruple, etc, down as they scale, as we’ve done with companies like Databricks, SpaceX, Anduril, OpenAI, Stripe and others.
+Obviously a16z thinks this; it’s how we were built
+A16z is deliberately built in order to
+compete in a market environment
+.
+We are a firm, not a fund.
+And one difference between the two is, firms can adapt. They have products that can grow or change to meet market demand. They have org structures that can respond quickly to what the market wants, not just in rhetoric but
+in the product
+that they ship. Marc & Ben understood this since day one. The fact that they are both technical founders helps a lot, too.
+There are two important aspects of how a16z is built to work at scale, that gives us market power to help founders, and compete in the market environment to serve them. It is the
+loose
+assembly of different autonomous teams (the Growth fund, which I run; Martin and the infra fund, and so on) combined with the
+tight
+coordination layer around those teams that delivers. If you’ve ever played a racquet sport, you learn that “tight is control, loose is power”: great teams work together in a single motion, like swinging a racket and hitting the ball. It’s made up of many distinct steps, but all together, you can respond to anything, and hit the ball anywhere.
+Again; the purpose of a venture firm is to give its founders power. “Power” means something pretty similar here as it does in tennis: “can you hit the ball, hard and accurately?” where hitting the ball means helping founders win in really tangible ways. Founders can tell which firms have power and which ones don’t. And founders
+appreciate
+when power is concentrated in a firm because they can just go shop there.
+Concluding
+Venture is the opposite of a fixed pie. More and more great founders take venture money and build companies that can create a huge percentage of the world’s economic growth; “more capital chasing constant returns” is not how venture works. Venture is not PE, or a hedge fund, that has to change its strategy to accommodate more AUM. More money is showing up (and more founders are putting it to work successfully) because Venture Capital is a
+product that the world wants, and it grows its own market.
+In a competitive market, the market responds to consumer preferences. Founders like what we offer, and actively choose it. And if you build the best product for founders, LPs will come, presuming we deliver high returns. We will continue to adapt to what the market needs, and what our customers tell us they prefer.
+Subscribe now
+This newsletter is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice. Furthermore, this content is not investment advice, nor is it intended for use by any investors or prospective investors in any a16z funds. This newsletter may link to other websites or contain other information obtained from third-party sources - a16z has not independently verified nor makes any representations about the current or enduring accuracy of such information. If this content includes third-party advertisements, a16z has not reviewed such advertisements and does not endorse any advertising content or related companies contained therein. Any investments or portfolio companies mentioned, referred to, or described are not representative of all investments in vehicles managed by a16z; visit
+https://a16z.com/investment-list/
+for a full list of investments. Other important information can be found at
+a16z.com/disclosures
+. You’re receiving this newsletter since you opted in earlier; if you would like to opt out of future newsletters you may unsubscribe immediately.

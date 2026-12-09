@@ -1,0 +1,67 @@
+Source  : a16z
+Title   : The a16z Growth Engineer Fellowship is back
+Date    : 2026-12-08 17:30 UTC
+Link    : https://www.a16z.news/p/the-a16z-growth-engineer-fellowship
+────────────────────────────────────────────────────────────
+
+Today we’re announcing the second cohort of the a16z
+Growth Engineer Fellowship
+, an 8-week program for growth engineers, AI-native GTM leaders, and agent builders.
+Our
+first cohort
+brought together leaders from companies like OpenAI, Replit, Notion, Coinbase, ElevenLabs, Perplexity, and Clay who shaped the original growth playbooks at top tech companies.
+With AI anyone close to the problem, technical and non technical folks alike, can build the solution. The frontier of growth is an autonomous experimentation engine that learns from each test and uses those results to improve the next. As models continue to get more capable, the growth engineers who have cracked the code on building and steering that engine will only become more valuable.
+Applications for cohort 2 are
+open now
+!
+Meet the founding fellows
+Matt Swulinski
+- Head of Growth at viktor.com
+Juncao Li
+- Head of Growth Engineering at DoorDash
+Arman Vaziri
+- Director of Growth Engineering at Ramp
+Eric Nowoslawski
+- Growth Lead at Clay
+Nick Lafferty
+- Founding Marketing Engineer at Profound
+Brian Ta
+- Growth Product Lead at Kalshi
+Damien Coullon
+- Prev VP of Product, Growth and Premium at LinkedIn
+Deno DeMartino
+- Head of Growth Marketing at Notion
+Josh Kim
+- Growth at SpaceXSI, prev Cursor
+JP Reilly
+- Engineering at Base Power
+Dimitrios Konstantinidis
+- Growth Lead at fal
+Chris Cichon
+- Prev Head of Revenue Marketing at Shopify
+Leslie To Smith
+- Prev Growth Lead at Coinbase
+Coltrane Nadler
+- Head of R&D at Universal Music Group
+and many more…
+Meet the Founding Fellows
+Apply to Join
+How it works
+Who:
+Growth engineers, AI-native GTM leaders, and agent builders
+When:
+Eight weeks, starts in late January 2027
+Format:
+Dinners and events every other week
+Where:
+Most events will be in SF and NYC, fellows can be based anywhere
+Applications are open now and close on January 15, 2027. We’ll review them on a rolling basis to fill a limited number of spots.
+Questions? Contact
+vsun@a16z.com
+.
+Subscribe now
+This newsletter is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice. Furthermore, this content is not investment advice, nor is it intended for use by any investors or prospective investors in any a16z funds. This newsletter may link to other websites or contain other information obtained from third-party sources - a16z has not independently verified nor makes any representations about the current or enduring accuracy of such information. If this content includes third-party advertisements, a16z has not reviewed such advertisements and does not endorse any advertising content or related companies contained therein. Any investments or portfolio companies mentioned, referred to, or described are not representative of all investments in vehicles managed by a16z; visit
+https://a16z.com/investment-list/
+for a full list of investments. Other important information can be found at
+a16z.com/disclosures
+. You’re receiving this newsletter since you opted in earlier; if you would like to opt out of future newsletters you may unsubscribe immediately.
