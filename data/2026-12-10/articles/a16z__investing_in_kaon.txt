@@ -1,0 +1,71 @@
+Source  : a16z
+Title   : Investing in Kaon
+Date    : 2026-12-09 15:02 UTC
+Link    : https://www.a16z.news/p/investing-in-kaon
+────────────────────────────────────────────────────────────
+
+“The Brain—is wider than the Sky—” - Emily Dickinson
+To understand the human brain is to understand ourselves.
+But the brain remains shrouded in mystery. It is notoriously difficult to study, in part because it is encased inside a bony fortress, and guarded by the ever-vigilant blood-brain barrier. As a result, some of the biggest leaps in our understanding of the brain have come from patients whose injuries or illnesses revealed something about its organization.
+In 1861, Paul Broca linked a patient’s inability to speak to damage found in the left frontal lobe after death, providing landmark evidence that speech production depends on particular
+regions of the brain
+. Nearly a century later, surgery to treat severe epilepsy left
+patient H.M.
+unable to form new episodic memories, and
+studies of his condition
+helped establish the critical role of the hippocampus in memory formation. To help surgeons remove damaged tissue without sacrificing essential abilities, Wilder Penfield pioneered techniques to map brain function during
+awake
+surgery
+. By electrically stimulating different sites on the exposed brain while patients described what they experienced, he could identify critical functional areas to preserve. This approach produced the foundational maps of movement and sensation famously illustrated in
+Penfield’s cortical homunculus
+.
+Dr. Eddie Chang
+, the Chair of the Department of Neurological Surgery at UCSF, has dedicated his life to understanding and treating the brain. As a neurosurgeon, he wields a scalpel to remove tumors and seizure-producing tissue in some of the brain’s most delicate territory, like the areas that control critical functions like speech and movement. As a neuroscientist, building on Penfield’s tradition, he uses intraoperative high-density recordings from awake patients to investigate how coordinated activity across brain regions encodes information and supports behavior. His lab has done foundational work to uncover the neural blueprint for speech, revealing
+how the speech motor cortex coordinates the lips, tongue, jaw, and larynx
+, and
+how other cortical regions represent speech sounds
+.
+Understanding how the brain represents speech opened up a new possibility: could those signals be used to recover what someone was trying to say? AI enabled Eddie to go beyond
+mapping
+where speech happens to
+decoding
+what speech is produced, only from recorded brain waves. Before LLMs and voice models rose to public prominence, the Chang lab was already
+using AI to translate neural activity into words and sentences
+. In 2021, the team demonstrated
+the first direct decoding of full words
+from the brain activity of a person with paralysis who could no longer speak. Just last month,
+Eddie’s team showed
+that a region traditionally associated with understanding speech also helps plan the words we intend to say, revising our understanding of Wernicke’s area. Textbooks will need to be reprinted.
+Just as our understanding of our
+genetic code
+laid the foundation for a new era of therapeutics and precision medicine, deciphering the
+neural code
+could be just as consequential. It has already helped restore lost human ability through a brain-computer interface (BCI) — a technology that connects the brain directly with a device to interpret neural signals (“read”) and, in some cases, deliver targeted stimulation (“write”). The field is now entering an exciting new chapter, with
+growing numbers of people receiving neural implants
+and using them in daily life.
+Already a surgeon and scientist, Eddie decided to add startup founder to his plate in order to explore this frontier. He partnered with hardware engineer and medical device expert
+Peng Cong
+to create
+Kaon
+with the mission to develop neural interfaces and AI models to decipher the brain’s neural code, and turn that understanding into new ways to restore human function and treat disease. Kaon’s first focus is giving a voice to those who have lost the ability to speak.
+We believe this is the beginning of a much larger opportunity.
+ChatGPT
+demonstrated what transformer models could achieve through large-scale pretraining, and made the implications of scaling data, compute, and model capacity (consistent with the central argument of the
+Bitter Lesson
+) impossible to ignore.
+AI was essential to Eddie’s early speech-decoding breakthroughs, yet the field still operates with remarkably little human brain data. Language models draw on vast amounts of text already on the internet. A world model for the brain will require training data that does not yet exist. At UCSF, the close connection between Eddie’s clinical practice and research lab enabled his team to pair high-resolution neural recordings with behavioral and clinical context, and inspired a first set of AI-enabled restorative treatment approaches across several neurological conditions. Kaon is building on that foundation with far greater ambitions for scale, co-designing its interfaces and AI models to reach far more patients and extend those learnings across a wider range of behaviors, disease states, and treatment responses.
+Hardware is central to Kaon’s AI strategy. Kaon is taking a first-principles approach to building its neural interfaces for safety, chronic use, and stable recordings, drawing on
+years of human research with long-term implants
+. Its ambition is continuous, 24/7 recording from targeted brain regions, paired with multimodal data capturing the context in which those neural signals arise. Much as Waymo uses experience gathered on the road to improve its driving models, Kaon aims to learn from everyday use of its interfaces to improve its models of brain activity. Some of Kaon’s interfaces will use recorded brain activity to guide stimulation, enabling “self-driving” therapies that adapt to the patient’s needs.
+Our former partner Vijay Pande long believed in the promise of AI-enabled BCI. After meeting Eddie and Peng, he recognized this was the team best suited for the mission. Eddie performs surgery on patients every week. He leads a top neuroscience lab and has been elected to both the National Academy of Sciences and the National Academy of Medicine. Peng, with stints at Medtronic and Alphabet’s Verily, turns implantable technologies into medical products. Kaon brings together Eddie’s firsthand understanding of brain anatomy, surgical constraints, electrode technology, and neural signals with Peng’s world-class engineering expertise.
+We’re proud to be the first institutional investor in Kaon, partnering with Eddie, Peng, and the team as they work to decipher the neural code and put that knowledge to work for patients.
+And you can join the journey, too! See
+Kaon’s open career opportunities
+.
+We’re deeply grateful to our former colleague Becky Pferdehirt for her contributions and commitment to our investment in Kaon.
+Subscribe now
+This newsletter is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice. Furthermore, this content is not investment advice, nor is it intended for use by any investors or prospective investors in any a16z funds. This newsletter may link to other websites or contain other information obtained from third-party sources - a16z has not independently verified nor makes any representations about the current or enduring accuracy of such information. If this content includes third-party advertisements, a16z has not reviewed such advertisements and does not endorse any advertising content or related companies contained therein. Any investments or portfolio companies mentioned, referred to, or described are not representative of all investments in vehicles managed by a16z; visit
+https://a16z.com/investment-list/
+for a full list of investments. Other important information can be found at
+a16z.com/disclosures
+. You’re receiving this newsletter since you opted in earlier; if you would like to opt out of future newsletters you may unsubscribe immediately.

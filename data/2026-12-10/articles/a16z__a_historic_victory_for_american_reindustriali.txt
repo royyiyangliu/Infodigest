@@ -1,0 +1,26 @@
+Source  : a16z
+Title   : A Historic Victory for American Reindustrialization
+Date    : 2026-12-09 21:46 UTC
+Link    : https://www.a16z.news/p/a-historic-victory-for-american-reindustrializat
+────────────────────────────────────────────────────────────
+
+Last week, the President signed into law the Bipartisan American Affordability and Jobs Act (BAAJA). The bill represents the most significant federal permitting reform in decades.
+Permitting is how people and companies obtain government approval to build. For over half a century, reviews under laws like the National Environmental Policy Act (NEPA) dramatically increased the time and expense of permitting, thereby making it far more difficult to build in America. The resulting years of project delays led to factories becoming harder to finance, infrastructure sitting unbuilt, and promising new companies dying before they could break ground. Paradoxically, these processes also harmed efforts to switch our economy to renewable energy, with major projects spending years in a review process originally designed to help the environment.
+The bipartisan passage of BAAJA removes many of these procedural barriers while leaving our core environmental laws in place. It is a historic achievement that will have an outsized impact on startups, who now have a streamlined path to reindustrialize America through innovative technologies.
+We are grateful to the bill’s drafters in both parties for taking the time to speak with us about what startups and small businesses need from permitting reform. And we are happy to see the provisions we championed become law. Here are some of the major reforms that we believe will expand opportunities for founders building in America.
+Strict, Court-Enforced Deadlines.
+The bill creates shot clocks, setting strict deadlines for federal agencies at both the initial application and authorization phases. Agencies will need to promptly tell you if your application is complete and then whether they’re granting a permit. If an agency misses a deadline, you can have a court enforce it and order the agency to decide.
+Faster, Consolidated Review.
+If several federal agencies need to weigh in, one leads the environmental review and the others work from the same report whenever possible. If the lead agency decides no NEPA report is needed, another federal agency can’t delay the process by insisting on writing its own report. You can also ask the lead agency to use an existing state or tribal review if it covers comparable ground.
+Permit Finality.
+Once your project has all the federal approvals it needs, agencies generally can’t pull or substantially change those approvals or stop work, outside of narrow circumstances. If the agency can’t justify its action in court, a judge can restore your permits, stop the interference, and award legal fees and some of the costs of the delay.
+Curbing the Litigation Veto.
+NEPA challenges must be filed within 150 days, and only by parties who face direct harm and raised the issue in any prior public comment period. And even if they win on NEPA grounds, construction can proceed while the agency fixes the error.
+These reforms and many others found in the bill will help unlock a new era of American reindustrialization with startups playing a leading role.
+Congress did its part. Now let’s build.
+Subscribe now
+This newsletter is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice. Furthermore, this content is not investment advice, nor is it intended for use by any investors or prospective investors in any a16z funds. This newsletter may link to other websites or contain other information obtained from third-party sources - a16z has not independently verified nor makes any representations about the current or enduring accuracy of such information. If this content includes third-party advertisements, a16z has not reviewed such advertisements and does not endorse any advertising content or related companies contained therein. Any investments or portfolio companies mentioned, referred to, or described are not representative of all investments in vehicles managed by a16z; visit
+https://a16z.com/investment-list/
+for a full list of investments. Other important information can be found at
+a16z.com/disclosures
+. You’re receiving this newsletter since you opted in earlier; if you would like to opt out of future newsletters you may unsubscribe immediately.

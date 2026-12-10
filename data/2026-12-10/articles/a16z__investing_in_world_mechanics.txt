@@ -1,0 +1,37 @@
+Source  : a16z
+Title   : Investing in World Mechanics
+Date    : 2026-12-09 18:15 UTC
+Link    : https://www.a16z.news/p/investing-in-world-mechanics
+────────────────────────────────────────────────────────────
+
+AI is coming to the physical world. In the past few years, we’ve seen some incredible progress - Waymos are doing
+millions of rides
+every month, Walmart
+has made
+1M+ deliveries via drones, and companies worldwide are using AI and robotics for things like
+spraying weeds
+without harming crops,
+weapons screenings
+in public spaces, and
+taking on
+dangerous mining jobs.
+It’s clear that we’re going to see enormous benefits from robotics, world action models, and other forms of physical AI. But today, we’re nowhere near reaching the potential of having robots operate reliably and safely in every home and business - let alone giving AI systems the latitude to help us in critical fields like manufacturing, medicine, and security & defense.
+One of the main factors slowing deployment? Interpretability. We can train a world model on video and then measure how accurately it can predict what will happen next. But it’s much harder to tell whether that model’s underlying
+understanding
+about how objects move and interact will hold up in a new environment. For teams building in spaces like autonomous vehicles, robots, and surgical AI, it’s a critical distinction - and it affects everything they do, from the training data they collect to whether they can reliably deploy a model.
+We believe interpretability will become a core part of how physical AI is built. That’s why we’re excited to lead
+World Mechanics’
+$30 million pre-seed round. This team builds methods to identify what concepts a model has learned, see how it uses them, and trace any unexpected behavior back to training data. This gives researchers and engineers a way to anticipate where a model might struggle, and know what to change when it does.
+For example - in recent
+surgical video work
+, the team studied what a model learned about specific actions (like cutting and suturing), and linked patterns to the clips where they surfaced. When it came to suturing, two things kept appearing together: a needle holder and tissue being closed. Either of these things could help the model label a clip correctly as “suturing” - but if it only learned to recognize the instrument, it could miss the action of suturing with different equipment. This raised an important question to test: does the model still recognize suturing when the instrument changes?
+This team has deep expertise in interpretability for physical AI - it’s a problem they’ve dedicated years to tackling. Co-founder and CEO Sonia Joseph has spent a decade studying biological and artificial intelligence, specializing in mechanistic interpretability of vision and video models during her doctorate at Mila, and at Meta FAIR, where she researched physical reasoning on the JEPA world model team and co-built and led the organization-wide interpretability forum. Co-founder Constantin Venhoff worked with interpretability teams across Google DeepMind, Meta, and Anthropic. And co-founder Ananya Kachru previously built mission-driven research talent networks at Schmidt Futures and worked at the intersection of technology and geopolitics, now leading strategy and operations at World Mechanics.
+We’re thrilled to partner with Sonia, Constantin, Ananya, and the World Mechanics team as they build the tools to make physical AI interpretable. If you’re interested in joining them on this mission, you can check out their open roles
+here
+.
+Subscribe now
+This newsletter is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice. Furthermore, this content is not investment advice, nor is it intended for use by any investors or prospective investors in any a16z funds. This newsletter may link to other websites or contain other information obtained from third-party sources - a16z has not independently verified nor makes any representations about the current or enduring accuracy of such information. If this content includes third-party advertisements, a16z has not reviewed such advertisements and does not endorse any advertising content or related companies contained therein. Any investments or portfolio companies mentioned, referred to, or described are not representative of all investments in vehicles managed by a16z; visit
+https://a16z.com/investment-list/
+for a full list of investments. Other important information can be found at
+a16z.com/disclosures
+. You’re receiving this newsletter since you opted in earlier; if you would like to opt out of future newsletters you may unsubscribe immediately.
