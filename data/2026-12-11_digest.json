@@ -1,0 +1,298 @@
+{
+  "fetch_date": "2026-12-11",
+  "fetch_time": "2026-12-11T08:19:13.600184+00:00",
+  "stats": {
+    "new_podcast_episodes": 1,
+    "new_articles": 3,
+    "new_tweets": 20,
+    "total_podcasts": 1,
+    "total_articles": 3,
+    "total_tweets": 20
+  },
+  "podcasts": [
+    {
+      "source": "Latent Space",
+      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+      "date": "2026-12-10 21:51 UTC",
+      "link": "https://www.youtube.com/watch?v=BSh9_j5MtOA",
+      "orig_link": "",
+      "audio_url": "",
+      "duration": "",
+      "summary": "",
+      "lang": "en",
+      "chars": 43667,
+      "text_file": "data/2026-12-11/podcasts/latent_space__inside_lovable_engineering_the_13b_vibe_codin.txt"
+    }
+  ],
+  "articles": [
+    {
+      "source": "a16z",
+      "title": "Uncovering Hidden Giants in the Industrial Stack",
+      "date": "2026-12-10 15:33 UTC",
+      "link": "https://www.a16z.news/p/uncovering-hidden-giants-in-the-industrial",
+      "summary": "AI for Continuous Manufacturing",
+      "chars": 14863,
+      "text_file": "data/2026-12-11/articles/a16z__uncovering_hidden_giants_in_the_industrial_st.txt"
+    },
+    {
+      "source": "a16z",
+      "title": "Daisy Wolf",
+      "date": "2026-12-10 15:02 UTC",
+      "link": "https://www.a16z.news/p/daisy-wolf",
+      "summary": "Daisy Wolf promoted to a16z General Partner",
+      "chars": 4617,
+      "text_file": "data/2026-12-11/articles/a16z__daisy_wolf.txt"
+    },
+    {
+      "source": "a16z",
+      "title": "Investing in Tacit Labs",
+      "date": "2026-12-10 14:02 UTC",
+      "link": "https://www.a16z.news/p/investing-in-tacit-labs",
+      "summary": "This newsletter is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice.",
+      "chars": 7271,
+      "text_file": "data/2026-12-11/articles/a16z__investing_in_tacit_labs.txt"
+    }
+  ],
+  "tweets": [
+    {
+      "source": "Swyx",
+      "handle": "swyx",
+      "tweet_id": "2131084461878235156",
+      "date": "2026-12-10T17:51:44.000Z",
+      "text": "@sanmikoyejo and @LesterMackey and @mark_riedl i'd be happy to put us at https://t.co/wePnOvERaw forward to host neurips in sf",
+      "url": "https://x.com/swyx/status/2131084461878235156",
+      "likes": 4,
+      "retweets": 0,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Swyx",
+      "handle": "swyx",
+      "tweet_id": "2131082118365319305",
+      "date": "2026-12-10T17:42:25.000Z",
+      "text": "ok who do i gotta ask to host NeurIPS 2027 satellite in SF?\n\nwe host good conferences https://t.co/t94UzxRJmP",
+      "url": "https://x.com/swyx/status/2131082118365319305",
+      "likes": 118,
+      "retweets": 2,
+      "is_quote": true,
+      "quoted_id": "2130927360388051327"
+    },
+    {
+      "source": "Swyx",
+      "handle": "swyx",
+      "tweet_id": "2131065225428529346",
+      "date": "2026-12-10T16:35:17.000Z",
+      "text": "@pangram https://t.co/YhkkFbIv6J",
+      "url": "https://x.com/swyx/status/2131065225428529346",
+      "likes": 2,
+      "retweets": 0,
+      "is_quote": true,
+      "quoted_id": "2130988281768612237"
+    },
+    {
+      "source": "Josh Woodward",
+      "handle": "joshwoodward",
+      "tweet_id": "2131074440427688400",
+      "date": "2026-12-10T17:11:54.000Z",
+      "text": "https://t.co/adTKC3n5km",
+      "url": "https://x.com/joshwoodward/status/2131074440427688400",
+      "likes": 27,
+      "retweets": 0,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Josh Woodward",
+      "handle": "joshwoodward",
+      "tweet_id": "2131074439009947711",
+      "date": "2026-12-10T17:11:54.000Z",
+      "text": "Get your glasses, starting today! They weigh 41g, last up to 9 hours on a single charge, translate 70+ languages live, and have a physical off switch. The audio is great - so good for phone calls on the go or listening to music. https://t.co/8kdSgSrBxB",
+      "url": "https://x.com/joshwoodward/status/2131074439009947711",
+      "likes": 352,
+      "retweets": 10,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Josh Woodward",
+      "handle": "joshwoodward",
+      "tweet_id": "2131063669878616302",
+      "date": "2026-12-10T16:29:06.000Z",
+      "text": "Glasses are out! https://t.co/JlGwGWrpPJ",
+      "url": "https://x.com/joshwoodward/status/2131063669878616302",
+      "likes": 216,
+      "retweets": 12,
+      "is_quote": true,
+      "quoted_id": "2131027965307969847"
+    },
+    {
+      "source": "Boris Cherny",
+      "handle": "bcherny",
+      "tweet_id": "2131105499487887415",
+      "date": "2026-12-10T19:15:19.000Z",
+      "text": "I talk through my to-do list with Duet on walks, and by the time I’m back Claude either has a working PR or the code is already landed and ready for me to use. From the same thread, I can start a Project or a Claude Code session, or check on one that’s running on my computer.\n\nReally excited that it’s out of research preview and in many more places today. No waitlist on Pro, Max, Ultra and Team plans where it’s available. Try it and tell me what you’d change.",
+      "url": "https://x.com/bcherny/status/2131105499487887415",
+      "likes": 1870,
+      "retweets": 64,
+      "is_quote": true,
+      "quoted_id": "2131090969177334183"
+    },
+    {
+      "source": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "tweet_id": "2131157105940038072",
+      "date": "2026-12-10T22:40:23.000Z",
+      "text": "What else should we improvel? https://t.co/KntPA2mMe7",
+      "url": "https://x.com/thsottiaux/status/2131157105940038072",
+      "likes": 1872,
+      "retweets": 48,
+      "is_quote": true,
+      "quoted_id": "2131080065643667891"
+    },
+    {
+      "source": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "tweet_id": "2131156698006159392",
+      "date": "2026-12-10T22:38:46.000Z",
+      "text": "Entering an era of leaps and breakthroughs https://t.co/NT5pOKp8f9",
+      "url": "https://x.com/thsottiaux/status/2131156698006159392",
+      "likes": 2768,
+      "retweets": 92,
+      "is_quote": true,
+      "quoted_id": "2131129311134650805"
+    },
+    {
+      "source": "Peter Yang",
+      "handle": "petergyang",
+      "tweet_id": "2131199082932977989",
+      "date": "2026-12-11T01:27:11.000Z",
+      "text": "LinkedIn is so trash with the AI slop. \n\nAt least with X I can have my Grok @bot blocking all the AI slop reply douches. \n\nI swear we're going to see the death of social media if this doesn't come under control soon. https://t.co/9jKRd7vjW1",
+      "url": "https://x.com/petergyang/status/2131199082932977989",
+      "likes": 38,
+      "retweets": 0,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Peter Yang",
+      "handle": "petergyang",
+      "tweet_id": "2131183066236465495",
+      "date": "2026-12-11T00:23:33.000Z",
+      "text": "I had dinner with @kevinhou22 from the @antigravity team last night and naturally had to complain to him about various missing features and let's just say they're cooking something with the harness akin to the jump from Gemini 3.5 to Neon.",
+      "url": "https://x.com/petergyang/status/2131183066236465495",
+      "likes": 305,
+      "retweets": 7,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Peter Yang",
+      "handle": "petergyang",
+      "tweet_id": "2131165678736740736",
+      "date": "2026-12-10T23:14:27.000Z",
+      "text": "I basically only read my emails through my agents now but @rsg's app might just bring me back to visit my inbox.\n\nIt's beautifully designed and the onboarding is quite thoughtful as well. Check it out below for iOS/Android.\n\nNot a paid promo I just like the app 🙂 https://t.co/yCONaR6x6e https://t.co/dZWBGN9DGZ",
+      "url": "https://x.com/petergyang/status/2131165678736740736",
+      "likes": 30,
+      "retweets": 3,
+      "is_quote": true,
+      "quoted_id": "2131045898612506968"
+    },
+    {
+      "source": "Nan Yu",
+      "handle": "thenanyu",
+      "tweet_id": "2131187733632803158",
+      "date": "2026-12-11T00:42:05.000Z",
+      "text": "product manager https://t.co/mipmcMw4ux",
+      "url": "https://x.com/thenanyu/status/2131187733632803158",
+      "likes": 1152,
+      "retweets": 46,
+      "is_quote": true,
+      "quoted_id": "2131115641155485782"
+    },
+    {
+      "source": "Nan Yu",
+      "handle": "thenanyu",
+      "tweet_id": "2131080812401737931",
+      "date": "2026-12-10T17:37:13.000Z",
+      "text": "We've heard your feedback about the app becoming too complex and the design team has done a big round of simplification.\n\nThings are starting to feel much nicer in codex and we will continue to push the quality and usability bar further https://t.co/1qZtIGcSjt",
+      "url": "https://x.com/thenanyu/status/2131080812401737931",
+      "likes": 345,
+      "retweets": 7,
+      "is_quote": true,
+      "quoted_id": "2131080065643667891"
+    },
+    {
+      "source": "Madhu Guru",
+      "handle": "realmadhuguru",
+      "tweet_id": "2131193127457403283",
+      "date": "2026-12-11T01:03:31.000Z",
+      "text": "model intelligence is growing exponentially. can our larp game keep up ?\n\nit’s been a great year for larping on X -  we pretended to be mind blown over navier stokes and riemann hypothesis like we’ve been thinking about it our whole life, argued about what true math is and confidently posted about p = bqp .\n\nbut our larping needs to generalize across domains. \n\nsoon there will be breakthroughs in biology, medicine, and materials science. \n\nwe’ll need to develop strong opinions on all of them within hours.\n\nprepare.",
+      "url": "https://x.com/realmadhuguru/status/2131193127457403283",
+      "likes": 15,
+      "retweets": 2,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Amjad Masad",
+      "handle": "amasad",
+      "tweet_id": "2131273343470915880",
+      "date": "2026-12-11T06:22:16.000Z",
+      "text": "AI trained on public data should be a public good.\n\nAt Replit we were one of the first companies to train coding models back in 22-23, and to me it made obvious ethical sense that since the model was trained on open-source it had to be open-source.\n\nAt minimum pretrained base models should be public while companies can keep private models post-trained on private data and environments.",
+      "url": "https://x.com/amasad/status/2131273343470915880",
+      "likes": 62,
+      "retweets": 1,
+      "is_quote": true,
+      "quoted_id": "2130627778429010240"
+    },
+    {
+      "source": "Amjad Masad",
+      "handle": "amasad",
+      "tweet_id": "2131109776130252818",
+      "date": "2026-12-10T19:32:19.000Z",
+      "text": "In the spirit of the '90s RSA T-shirts that protested government restrictions on encryption, I made a T-shirt containing the full weight of a language model downloaded from Hugging Face.\n\nCOME AND TRACE IT. https://t.co/dZoUmMd8id",
+      "url": "https://x.com/amasad/status/2131109776130252818",
+      "likes": 1887,
+      "retweets": 249,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Amjad Masad",
+      "handle": "amasad",
+      "tweet_id": "2131086456257167603",
+      "date": "2026-12-10T17:59:39.000Z",
+      "text": "Cool use case of Missions https://t.co/FM0LnIe3ga",
+      "url": "https://x.com/amasad/status/2131086456257167603",
+      "likes": 62,
+      "retweets": 1,
+      "is_quote": true,
+      "quoted_id": "2131083019087696092"
+    },
+    {
+      "source": "Guillermo Rauch",
+      "handle": "rauchg",
+      "tweet_id": "2131082259918938388",
+      "date": "2026-12-10T17:42:59.000Z",
+      "text": "We made much harder, stealth @nextjs evals with @harborframework (which powers terminal-bench).\n\nWe based them on the hardest internal problems we've solved in @vercel codebases, like subtle edge cases that led to product defects.\n\nThe data confirms the vibes. Fable is the smartest model in the world by IQ. Neon is the best price-performance, most effective model you can get today.\n\nBut models have a long way to go still. Our job has shifted from \"DX engineering\" to \"eval engineering,\" to get the agents to perform the best they can.",
+      "url": "https://x.com/rauchg/status/2131082259918938388",
+      "likes": 178,
+      "retweets": 7,
+      "is_quote": true,
+      "quoted_id": "2131067771027124295"
+    },
+    {
+      "source": "Guillermo Rauch",
+      "handle": "rauchg",
+      "tweet_id": "2131026567585521758",
+      "date": "2026-12-10T14:01:40.000Z",
+      "text": "We’ll look back on our pre-AI software engineering and think: “we accomplished all of that by hand!?”",
+      "url": "https://x.com/rauchg/status/2131026567585521758",
+      "likes": 1668,
+      "retweets": 68,
+      "is_quote": false,
+      "quoted_id": null
+    }
+  ]
+}

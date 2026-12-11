@@ -1,0 +1,93 @@
+Source  : a16z
+Title   : Uncovering Hidden Giants in the Industrial Stack
+Date    : 2026-12-10 15:33 UTC
+Link    : https://www.a16z.news/p/uncovering-hidden-giants-in-the-industrial
+────────────────────────────────────────────────────────────
+
+Three things before we get into today’s article:
+a16z’s Martin Casado writes "The Bitter Bill", along with Stanford’s Kayvon Fatahalian;
+read it here
+.
+Congratulations to Daisy Wolf
+on her promotion to General Partner at a16z!
+Finally, check out
+this year’s Cosign Awards
+, celebrating exceptional people, companies, and products that had a massive impact in 2026.
+Picture the following: It’s 6:30am in a refinery near Houston, Texas, and alarms are blaring in the plant’s control room. Temperatures in a critical unit are rising, and the process operations team is scrambling to fix the issue. A colleague is searching through dozens of time series charts produced by a decades-old piece of software (known as a data historian) to identify trends that could explain the anomaly. After 30 minutes, you decide to cut production. The team finds the issue hours later: a slow pressure drift which an operator had missed. The result is $2M in lost production. And even once production is back up, operators often run the plant well below its nameplate capacity to stay clear of trouble, leaving even more money on the table in the form of latent productivity. This scenario is all too common in production plants across the world as process data is siloed and plant monitoring relies on constant human attention.
+Now imagine an agentic operator that has access to that same legacy tech stack. It monitors parameters and trends in real time, reasons over them with the same rigor as an engineer, and suggests adjustments in natural language. These suggestions are grounded in physics, supported by process data for full explainability, and constantly improving. Instead of being welcomed to the control room by alarms, human operators receive a tailored morning briefing with suggestions for the day; potential issues are flagged before they cause disruption and multi-million dollar losses are avoided. We believe this agentic operator can finally exist today.
+Continuous Process Manufacturing
+Manufacturing is a massive market. The sector contributes
+>$3T value-added output
+annually to the U.S. economy and
+employs >12M people
+. Our oil refining example above is part of a crucial sub-area called continuous process manufacturing. In contrast to discrete manufacturing, continuous manufacturing involves “always-on” operations, with lines running 24/7 to process a steady flow of materials that serve as crucial inputs to the economy: fuel, chemicals, steel, pulp and paper, and cement to name just a few.
+Continuous process manufacturers face a unique set of challenges. Most companies, like oil refiners, buy and sell commodities with little opportunity for differentiation. So they face price pressure not only from suppliers but also customers, making cost efficiency crucial to winning against competition. In a way, production efficiency is the one lever under their control that directly ties to revenue. This focus on efficiency drives companies to improve yield, throughput, and uptime. However, pushing machines too far can lead to unplanned shutdowns or catastrophic accidents. Continuous process plants such as refineries are not just an assembly of isolated machines but large, complex chemical systems. These systems constantly need to be kept in a dynamic equilibrium, and an issue in one unit ripples through the rest of the plant. Because getting a plant back to a stable state after an interruption can take several days, the cost of an unplanned shutdown goes far beyond the lost output. Manufacturers therefore always walk a fine line, historically relying on the expertise of seasoned operators with decades of pattern recognition. However, these industry veterans are now leaving the workforce:
+~3.8M U.S. manufacturing workers are 55 years or older
+and there are
+>500k manufacturing roles open
+as of October 2026.
+The Hidden Giants
+Technology holds the promise of addressing these challenges. But today’s stack is complex and fragmented across multiple layers: At the physical process level, sensors help measure unit temperature, pressure, and flow. Distributed control systems (DCS) ingest this data and run control loops to hold machines at their setpoints (e.g., maintain a steady furnace outlet temperature). So-called historian software captures and stores years of this sensor and control data. On top, advanced process control (APC) systems model the plant and continuously adjust setpoints within operator-defined limits to optimize operations. Taken together, these layers automate control (keeping machines running where operators want them), while reasoning (diagnosing why units drift and deciding how to respond) is still the job of humans.
+Today, the software stack is dominated by a few “hidden giants,” massive, decades (or even century) old companies you have likely never heard of:
+Physical process layer
+: Emerson is the leading supplier of sensors and valves to refineries. Founded as an electric motor and fan manufacturer in 1890, the company entered the refining stack through the acquisitions of Rosemount in 1976 and Fisher Controls in 1992. Emerson has since developed into an industry giant generating
+~$4B in revenue from sensors alone, with 12M+ pressure sensor units installed
+.
+Control layer:
+One layer above, Swiss-based ABB stands as the dominant DCS player globally. Formed in the late 1980s through the merger of ASEA and Brown, Boveri & Cie (both founded in the late 1800s), it merged several products and acquired additional companies to develop its 800xA system, which has been the
+leading DCS for the past 25+ years
+. Other notable DCS players include Emerson with its Delta-V offering and Honeywell with its Experion PKS system.
+Site operations layer:
+AspenTech was founded in the early 1980s. An MIT spin-out, the company initially focused on simulation of chemical processes, but later developed into the globally dominant APC player through several acquisitions. As of 2021, it served
+80%+ of the top 20 largest companies
+in its target markets. At the historian layer, PI System is the dominant software product. Built by OSIsoft which was founded in 1980, it connected to every major DCS and became the common data layer across plants. As of 2020, the company served
+38 of the 40 top oil and gas companies
+.
+Sitting on top of this manufacturing stack are enterprise IT systems by vendors such as SAP or Oracle which facilitate business processes including procurement and accounting.
+Following their historical M&A-driven innovation playbook, the hidden giants have continued purchasing capabilities across the stack to further tighten their grip on the sector. Examples include Schneider Electric’s acquisition of industrial software player AVEVA (owner of OSIsoft’s PI System since 2021) across
+2018
+and
+2023
+, Emerson’s acquisition of AspenTech for over $13B across
+2022
+and
+2025
+, and Schneider’s
+2026 agreement
+to buy industrial data platform Cognite for ~$3B (to name just a few).
+The fragmented software landscape featuring several proprietary systems and limited integration is part of the reason for hectic mornings at the Houston refinery. Hidden giants have had little incentive to innovate over the past years, given their dominance and high customer switching costs (PI System experienced an
+average churn of 1.3% per year
+). Jointly, they are great at supporting process monitoring in a steady state, but often leave operators guessing for root causes once something goes wrong.
+The AI Opportunity
+With AI, the stack can finally move beyond control and towards reasoning.
+We envision an AI agentic operator, modeled on how a human engineer works. Technically, such a system could rely on a harness running an autonomous agentic loop, with an orchestrator agent monitoring the state of the plant continuously to: (1) Observe trends and detect deviations, (2) formulate hypotheses on deviation root causes, (3) assign hypotheses to sub-agents for verification, and (4) package sub-agent findings into recommendations for the control room. To enable steps 1 through 4, the system would need to receive access to the same data sources and tools that human engineers have at their disposal today: The harness would read historian data, DCS alarm and event logs, lab results, and documentation on the plant layout (so-called P&IDs). Access to process simulators like Aspen’s HYSYS and existing engineering models would allow the agent to conduct calculations on this data.
+Taken together, this allows for recommendations that are grounded in deterministic, physics-based tool outputs and explained in a way that is digestible and can be pressure-tested by humans. The agent can learn over time as recommendations are approved or rejected and as operators provide feedback. To make this possible, the stack does not need to be re-invented. Instead, the agent would plug into the existing control layer, leveraging computer use when data integrations are difficult to build.
+Our vision is that such a solution would not only replicate the work a great engineer can do on a 24/7 basis. It would also surface recommendations that no human could have come up with, either because early patterns leading to the recommendation are too hard to notice, or because they can only be identified by observing deviations across a wide surface area. The prize is huge as one of these decisions implemented in a timely fashion can move millions of value given that even marginal improvements in uptime result in millions of savings given the scale of these facilities.
+How to Win
+AI-native players working on agentic operators face several challenges:
+Competition:
+Emerson’s AspenTech recently launched its
+Aspen Virtual Advisor (AVA)
+, a 24/7 AI teammate, and AVEVA is starting to
+add AI assistants
+across its software portfolio. Given their high installed base, hidden giants have a clear distribution advantage when it comes to those AI tools. However, several operators we talked with stressed that these retrofitted AI solutions are still very early. This is unlikely to change in the near future, given the hidden giants’ massive scale and their recent chain of acquisitions, slowing AI efforts. In addition, the stack is split between rivals as a refinery might run Schneider’s PI System alongside AspenTech applications. Neither player has an incentive to make the other’s AI work well on its systems (e.g., AVEVA optimizing PI for Aspen Virtual Advisor), which leaves room for a neutral player that works across vendors.
+Trust:
+On the customer side, trust is a key issue. Operators are conservative and risk-averse by training, as a bad judgement call can have catastrophic consequences. This makes them wary of unproven software solutions. For instance, our conversations with refinery operators repeatedly surfaced that any new software product is usually rolled out through a strictly bounded pilot. Only if the solution’s ROI, and more importantly safety, is proven do customers proceed. As engineers and operators run clearly defined workflows (e.g., routine morning standups to discuss priorities for the day or standardized monitoring processes), the bar for integrating a new solution is often even higher than for other enterprise AI products.
+Fragmentation:
+Plant systems are siloed, and data collected by historians is rarely harmonized or richly contextualized. Solutions offered by the hidden giants frequently operate on proprietary communication protocols and decades-old programming paradigms (in fact, one of the authors of this piece still had to code in ladder logic when working at a refinery a few years ago). While leading manufacturers have started building harmonized data layers, so-called unified namespaces (UNS), several AI founders operating in the space told us they frequently experience the need for heavy data integration work before being able to deploy agents. No two plants share the exact same tech stack, whether within one customer or across customers, driving the risk of extended time to value for customers.
+A few design choices can help overcome these challenges:
+Productize deployments:
+To avoid months-long implementation projects, the best AI-native players will heavily automate tech stack integration. This not only means building connectors to common data sources like historians, but also developing agents for ontology creation (e.g., using P&IDs to map sensors to the equipment they monitor).
+Go open-loop:
+In contrast to a closed-loop approach, where AI is able to directly adjust machinery, an open-loop solution surfaces recommendations to be reviewed and then implemented by human operators. This gets AI products through the door and helps build trust, instead of asking operators for the keys to the factory on day one.
+Show your work:
+Given the risk aversion of operators, black-box solutions will see limited adoption. Winning platforms will instead back every recommendation with full explainability and an auditable chain of reasoning, so operators can reach the same conclusion themselves and gain trust in the AI solution.
+Learn on the job:
+Like human operators, agentic operators should get better with experience. Operator feedback on AI recommendations, and actual outcomes that followed should improve the platform. In contrast to the hidden giant systems, which are steady in their capabilities, this allows AI systems to improve on their own.
+We are convinced that bringing agentic reasoning capabilities to continuous manufacturing plants is a massive opportunity. The most determined teams will find ways to make this promise of agentic operators a reality and the stressful mornings at the Houston plant a thing of the past. If you are one of these teams, we would love to get in touch!
+Subscribe now
+This newsletter is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice. Furthermore, this content is not investment advice, nor is it intended for use by any investors or prospective investors in any a16z funds. This newsletter may link to other websites or contain other information obtained from third-party sources - a16z has not independently verified nor makes any representations about the current or enduring accuracy of such information. If this content includes third-party advertisements, a16z has not reviewed such advertisements and does not endorse any advertising content or related companies contained therein. Any investments or portfolio companies mentioned, referred to, or described are not representative of all investments in vehicles managed by a16z; visit
+https://a16z.com/investment-list/
+for a full list of investments. Other important information can be found at
+a16z.com/disclosures
+. You’re receiving this newsletter since you opted in earlier; if you would like to opt out of future newsletters you may unsubscribe immediately.
