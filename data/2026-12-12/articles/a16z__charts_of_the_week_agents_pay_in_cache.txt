@@ -1,0 +1,105 @@
+Source  : a16z
+Title   : Charts of the Week: Agents Pay In Cache
+Date    : 2026-12-11 15:08 UTC
+Link    : https://www.a16z.news/p/charts-of-the-week-agents-take-cache
+────────────────────────────────────────────────────────────
+
+Agents Pay In Cache
+Charts has feelings about
+the Rack Spread
+that we won’t reprise right now. Suffice it to say that the data on token spend (and even GPU pricing) is not nearly representative enough, nor is the relationship between the two nearly mature enough, to draw too many conclusions, one way or another.
+But, for those keeping Rack Spread score at home, as of earlier this week, token pricing (and token spending) increased somewhat, while GPU rental prices declined just a tad. Over the longer haul, both token spending and GPU prices are, however, up by quite a bit:
+According to data from Ornn Data and OpenRouter, year-to-date, spending is up ~300%, token consumption is up ~1,000%, all GPUs have increased in price (except the oldest A100s), and blended price/token is down ~30%.
+But, in the latest wiggle, at least, token spend increased (while token consumption decreased), GPU prices moderated and price/token actually rose.
+Make of that what you will, but the longer-term trend looks pretty good.
+It’s also a segue to highlight some amazing charts from chartmaster Peter Walker and OpenRouter’s recent
+State of AI, 2026
+report. It’s an information-dense report, and these snippets won’t do it justice, but at least a few of them bear on the observation above, specifically as it pertains to token demand and cost.
+One of the most salient observations from OpenRouter’s data is that the end of July reflected something of an inflection point for the prime determinant of token demand: agents, rather than people, became the new power-users:
+API keys classified as agentic by OpenRouter are consuming ~10x more weekly tokens than humans. Agents actually surpassed humans back in February, but the real liftoff appears to happen during the last week of July, when agents went from ~3x human demand to ~7x in less than a month.
+That’s interesting so far as it goes, and there’s no telling when that exponential finally rolls into an S-curve, but the important thing for the present is the relationship between agentic demand and prices.
+The thing is that for agents to be remotely economically feasible, given how many tokens they consume—again, agents are out-tokening humans by a factor of 10, and they’ve only been at it for a few months—
+token pricing would have to come down
+. Part of those savings have been achieved by recourse to open weight models, and part of those savings have been achieved by price cuts to frontier models, but another big (and more enduring) factor has been recourse to caching.
+To oversimplify somewhat, if Agents are going to run loops of queries and build upon their prior work, they cannot possibly regenerate fresh context from scratch each time. That would be both prohibitively time-consuming and compute-intensive. What they do instead is resort to cached tokens, which are far cheaper, and (now) more numerous, than new ones.
+OpenRouter estimates that 93% (and rising) of Agentic input tokens are read from cache, compared to ~28% for humans. In other words, Agents depend on cache to live.
+By using memory—and you can see now why the market got so excited about memory—agents have been able to scale rapidly, without breaking the bank (which would
+ipso facto
+prevent them from scaling rapidly).
+As per above, Agents are now consuming ~10x the tokens of humans (and 5x the tokens of humans and “mixed” efforts), such that they now account for just under 80% of all tokens . . . at the same time, the agentic share of spend has been hovering around 50% since May:
+Agentic token consumption and spend tracked roughly together until May, when the former kept on rising, but the latter went more or less flat.
+As you can also see from the same chart, Agents are definitely more token-consumptive, but they’re not causing a commensurate increase in “work.” Agents are 79% of the tokens, but only 21% of the generations. That too makes sense, insofar as the whole point of agents is to autonomously perform longer, more numerous, and thereby more token-intensive cycles to achieve an outcome.
+But, to repeat the point, none of that would be possible without cheaper tokens, and cheaper tokens would not be possible (to the same extent) without caching:
+YTD, agentic token pricing has dropped by almost 90%, while human keys have experienced declines of a mere ~50%. According to OpenRouter, ~32pp of the discount for agents is attributable to cached tokens (compared to just ~9pp for humans).
+You can sort of see it another way with OpenRouter’s bubble map of token cost per task domain:
+Media generation (e.g. videos, images, speech), i.e. the sorts of things that generally rely on a substantial chunk of human taste and intervention, remain the most costly AI endeavors, while more rote technical work, or at least work with substantial rote components (e.g. classification, debugging, embedding), i.e. the sorts of things that are subject to high degrees of automation, are relatively cheap.
+The takeaway here is that while people have recently focused on falling token prices as a gloomy signal for the model layer, a substantial part of the story is actually a straightforward example of (the bullish) Jevons Paradox. Cheaper tokens (via caching) have brought a previously uneconomical (and far more demand intensive) endeavor into scope, i.e. agents, which is pushing the demand curve way out and to the right. Falling aggregate token prices (combined, as it is, with skyrocketing token demand) reflect that shift just as much as anything else.
+Of course, if you just peeped at the Rack Spread, you’d divine exactly none of that, which is why you should probably peep at it a good deal less.
+SMBs On AI Rocketfuel
+On the subject of the real economics behind AI demand, JPMorganChase published some impressive results on AI adoption by SMBs.
+The first observation is that AI use definitely seems to cause revenue acceleration:
+For AI adopters, revenues started to increase almost immediately relative to the control group, and by month 18, excess revenue growth was about ~7%. To be fair, expenses also grew nearly as much over the same period, albeit with a tighter confidence interval.
+In the aggregate, JPMorganChase estimates that the average AI SMB added ~$47K of additional revenue in the first year:
+Over the full 18-month period, average cumulative added revenue comes out to $78,300, with the last six months contributing 72% more than the first six months.
+An extra ~$50K for the first year isn’t going to lead to any early retirements, but it’s not bad, and the fact of acceleration into year two is encouraging.
+Another somewhat related interesting thing is that revenue acceleration was far more pronounced for later adopters:
+The 2025 cohort of AI SMBs had excess revenue growth in-line with ‘23 and ‘24 cohorts for the first six months, but then something dramatic happened: the average revenue change went from ~5% to ~18%(!) in just four months, pacing almost 4x faster than the earlier adopters.
+Why the class of ‘25 accelerated so much sooner (and so much more steeply) is anyone’s guess, but presumably it has something to do with the maturation of the tools (and the users). The earlier cohorts also appear to accelerate more towards the end of the year (and ‘24 slightly ahead of ‘23), so that’s at least somewhat consistent with the theory.
+Good for small businesses and good for AI.
+Another Theory of Junior Hiring Malaise
+Charts has riffed on the
+junior hiring malaise before
+. While elsewhere in the labor market there’s little evidence of deterioration (
+whether AI-driven or otherwise
+), the one possible exception has been for entry-level hires, where hiring rates have fallen behind their pre-pandemic trend.
+As for what’s causing the junior hiring malaise, the evidence does not point to AI. Of the possible theories entertained,
+work from home
+(and
+more recently here
+), and relatedly,
+“aging in place”
+are the most plausible explanations for why young folks are having a harder time. The idea is that if firms are hiring remotely, they can access a broader (and
+more experienced and specialized
+) talent pool (and it would make sense that for a frontier technology, experience might come with a premium). Plus, as existing workers stay at their jobs longer, it leaves fewer new openings at the bottom rung of the ladder. The combined effect of both is a tougher row to hoe for entry-level hires.
+Some recent research offers another theory for entry-level malaise, and while AI is to blame, it’s not in the way that you might think.
+According to the researchers, it’s AI’s increasing role in the application process that’s making life more difficult for entry-level applicants. Job application slop has overwhelmed hiring firms, and has made it much harder for them to find signal in the noise. The result is that firms are resorting to in-network hiring much more so than before, which naturally puts entry-level hires (who generally lack much of a network) at a disadvantage.
+As for some of the observations to support the paper’s claims, the researchers point out that people are obviously using AI to gussy up their profiles, at the same time as online applications comprise a diminishing share of hires since 2023:
+The share of “new LinkedIn text” classified as AI-written is upwards of 40%, while the share of hiring via online applications has dropped from its high watermark, by about 18%.
+The point about AI-written LinkedIn profiles is pretty straightforward, and pairs with another observation about cover letters: before AI, a well-crafted profile and/or cover letter was at least a partial signal of the applicant’s conscientiousness and/or actual desire for the job, while after AI, profile updates and cover letters are both a dime a dozen (and so the signal is lost).
+With respect to online’s share of overall hiring, to be fair, all hiring ground to a relative halt in 2023, and a declining share of online application hiring may simply be a side effect of less demand for entry-level hires (rather than evidence that the online application process has been broken by AI), but either way, it’s consistent with the thesis.
+This too was an interesting point in favor of “AI has broken out-of-network” hiring:
+Using data from Glassdoor, the researchers note that entry-level hires (and only entry-level hires) have experienced a substantial uptick in “defensive screening,” i.e. additional in-person interviews, following the initial application.
+If firms are spending more time with qualitative in-person screening, that’s certainly a plausible response to diminished signal from an onslaught of AI-assisted applications. It’s also consistent with more selectivity given fewer entry-level openings, but it’s an interesting point, nonetheless.
+Tepid hiring with rock-bottom unemployment…what does it mean?
+Charts is going to dwell for a moment on the broader labor market to make a more substantive observation that appears to be melting into the general discourse.
+It starts with an otherwise puzzling state of affairs, whereby the economy is adding very few jobs (relative to the status quo ante), while at the same time, unemployment is relatively low. You’d think that if the economy was adding very few jobs, then the other side of the ledger, i.e. unemployment, would be high.
+But that’s not the case. What we have (and have had for some time now) is a relatively low-churn labor market, where no one is hiring, no one is firing, and no one is quitting:
+Notwithstanding the recent jump in quits, the hiring rate, separation rate, and the quit rate have all been running below their longer-term averages, roughly since Q1 ‘24.
+In other words, if you’ve got a job, you’re relatively safe—people aren’t getting fired—but at the same time, you’re not quitting your job, because very few people are getting hired. It’s not the most dynamic state of affairs, but it could certainly be a lot worse.
+If you’re on the outside looking in (like an entry-level hire), the story is a bit more challenging, but despite those challenges, the overall unemployment rate has trended steadily lower since 2025, and in all cases, is lower than at any point between November 2006 and December 2017.
+A relatively stagnant job-market and low unemployment don’t usually pair, but in this case, they do. And the reason that hiring and unemployment are simultaneously both so low comes down to one thing: demographics.
+The country is getting older, and due to both lower birthrates, and recently curbed immigration, the population isn’t growing all that much (or at all):
+Via PNC Economics, 2026 and beyond are forecast to be the first general population declines in the US since 1900 (but really ever).
+At the same time as we’re adding fewer people, the people we’ve got are increasingly aging out of the workforce, with fewer reinforcements on the way:
+The share of 65+ yos passed 16-and-below in 2025—and it’s not just share, insofar as the actual number of 16-and-belows is declining—and the gap is only expected to get wider for the foreseeable future.
+Now, population forecasts are notoriously noisy, but in this case, we know that the (formerly) largest generation (Boomers) is getting older, while the smaller generations behind them are less likely to be parents (for now) than ever before, so it seems pretty likely that the population will, in fact, continue to skew old and older, at least in the nearer term.
+All of which is to say that if the population isn’t growing—particularly the working age population—than that explains why both the hiring rate and the unemployment rate are low at the same time: the amount of job growth that we actually need to maintain low levels of unemployment, what’s referred to as the “employment breakeven,” is now structurally lower:
+PNC’s estimate for the breakeven is roughly 18K jobs, which is lower than any non-recessionary period in the series. And while estimates for the breakeven vary (some are even negative), pretty much everyone agrees that the breakeven is very low.
+A lower breakeven is interesting so far as it goes—great news, everyone, you no longer have to freak out over a tepid or negative job print, because we don’t have that many people to add to the workforce to begin with—but there’s a more important point to be made.
+From a growth standpoint, you can generally decompose growth into two parts: (1) an increase in the number of productive people; and (2) an increase in productivity for the people we’ve got. Historically, we’ve more or less always had a bit of both: we’ve steadily added workers, and we’ve gotten more productive. The precise breakdown of which factor contributes more varies on the cycle, but recently at least, roughly a third of growth is attributable to simply growth in the workforce. More workers means more work done, more shoppers, and therefore more work, etc. etc. Adding workers is a GDP growth hack, and has been for more than a century.
+But regardless of the precise breakdown as between worker growth and productivity growth, it stands to reason that two tailwinds is better than one. And that is why it matters a good deal that, as per above, the century+ era of two tailwinds is winding to a close. Now (and for the foreseeable future), we’ve only got one growth-lever at our disposal, i.e. productivity.
+If we want to maintain historic levels of growth, then productivity gains are going to have to do
+all
+of the work. That’s not something we’ve ever experienced before.
+And, of course, all those old folks aging out of the workforce don’t just go away—they still need goods and services—it’s just that the share of people carrying the load is trending progressively smaller than ever before. If fewer people have to do a larger share of the work, then productivity must increase, as a matter of necessity.
+Fortunately, for us, it just so happens that we’re in the early stages of a transformational technology that promises to super-charge productivity like never before. AI not only helps people do more with less, but it brings into scope a whole range of automation and robotics that we’ll need to carry the load, going forward.
+Charts knows that this may ruffle some feathers, but the reality is that the recent shift in construction spending and investment makes a lot of sense:
+Construction spending on single family housing has been in steady decline (although it’s roughly in-line with its prepandemic trend), while multifamily spending has been flat since late 2024. At the same time, data center spending is going parabolic, such that it’s nearly equal to multifamily spend (and roughly a quarter of all single family construction).
+Now, a lot of this contraction in shelter-construction spending is driven by the change in interest rates, but the reality is that a low-to-no-to-negative growth population shouldn’t need a big increase in places to live (in the aggregate—obviously, real estate demand has a lot of local variation). The “shelter breakeven” is lower now, too.
+What we do need is a lot more robot reinforcements, and (like it or not) that means more data centers. If productivity gains are the only path forward (and all the evidence suggests that they are), then that data center curve ought to keep bending up-and-to-the-right.
+Subscribe now
+This newsletter is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice. Furthermore, this content is not investment advice, nor is it intended for use by any investors or prospective investors in any a16z funds. This newsletter may link to other websites or contain other information obtained from third-party sources - a16z has not independently verified nor makes any representations about the current or enduring accuracy of such information. If this content includes third-party advertisements, a16z has not reviewed such advertisements and does not endorse any advertising content or related companies contained therein. Any investments or portfolio companies mentioned, referred to, or described are not representative of all investments in vehicles managed by a16z; visit
+https://a16z.com/investment-list/
+for a full list of investments. Other important information can be found at
+a16z.com/disclosures
+. You’re receiving this newsletter since you opted in earlier; if you would like to opt out of future newsletters you may unsubscribe immediately.

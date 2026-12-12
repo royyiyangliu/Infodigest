@@ -1,0 +1,289 @@
+{
+  "fetch_date": "2026-12-12",
+  "fetch_time": "2026-12-12T08:34:09.789264+00:00",
+  "stats": {
+    "new_podcast_episodes": 1,
+    "new_articles": 2,
+    "new_tweets": 20,
+    "total_podcasts": 1,
+    "total_articles": 2,
+    "total_tweets": 20
+  },
+  "podcasts": [
+    {
+      "source": "The MAD Podcast with Matt Turck",
+      "title": "Every Piece of Software Will Need to Be Rewritten | Matan Grinberg (Factory)",
+      "date": "2026-12-10 12:30 UTC",
+      "link": "https://www.youtube.com/@DataDrivenNYC/videos",
+      "orig_link": "",
+      "audio_url": "",
+      "duration": "",
+      "summary": "",
+      "lang": "en",
+      "chars": 71606,
+      "text_file": "data/2026-12-12/podcasts/the_mad_podcast_with_matt_turck__every_piece_of_software_will_need_to_be_rewri.txt"
+    }
+  ],
+  "articles": [
+    {
+      "source": "SemiAnalysis",
+      "title": "Is the US Running Out of People to Build Datacenters?",
+      "date": "2026-12-12 08:22 UTC",
+      "link": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
+      "summary": "The Labor Is There, Can You Get It On Site? How Many Electricians Are Needed, Wage Premiums, The Million-Dollar Electrician, Labor and Capex/MW by State",
+      "chars": 43011,
+      "text_file": "data/2026-12-12/articles/semianalysis__is_the_us_running_out_of_people_to_build_data.txt"
+    },
+    {
+      "source": "a16z",
+      "title": "Charts of the Week: Agents Pay In Cache",
+      "date": "2026-12-11 15:08 UTC",
+      "link": "https://www.a16z.news/p/charts-of-the-week-agents-take-cache",
+      "summary": "SMBs On AI Rocketfuel; Another Theory of Junior Hiring Malaise; Tepid hiring with rock-bottom unemployment…what does it mean?",
+      "chars": 18383,
+      "text_file": "data/2026-12-12/articles/a16z__charts_of_the_week_agents_pay_in_cache.txt"
+    }
+  ],
+  "tweets": [
+    {
+      "source": "Swyx",
+      "handle": "swyx",
+      "tweet_id": "2131621015105294557",
+      "date": "2026-12-12T05:23:48.000Z",
+      "text": "@pangram few more takes, mostly slop\n\n- https://t.co/idzmetKLfO\n- https://t.co/gr5TYflTbp\n- https://t.co/Ce8d1Iz8Lk\n\nslop has always existed, the game is finding the signal",
+      "url": "https://x.com/swyx/status/2131621015105294557",
+      "likes": 2,
+      "retweets": 0,
+      "is_quote": true,
+      "quoted_id": "2131396044621816061"
+    },
+    {
+      "source": "Swyx",
+      "handle": "swyx",
+      "tweet_id": "2131536328760393744",
+      "date": "2026-12-11T23:47:17.000Z",
+      "text": "review drive https://t.co/a3BibEE9iL",
+      "url": "https://x.com/swyx/status/2131536328760393744",
+      "likes": 1,
+      "retweets": 0,
+      "is_quote": true,
+      "quoted_id": "2131519170579980312"
+    },
+    {
+      "source": "Swyx",
+      "handle": "swyx",
+      "tweet_id": "2131522834652692482",
+      "date": "2026-12-11T22:53:40.000Z",
+      "text": "our ai tracker is here https://t.co/HTU80myqR0",
+      "url": "https://x.com/swyx/status/2131522834652692482",
+      "likes": 3,
+      "retweets": 0,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "tweet_id": "2131634402371518654",
+      "date": "2026-12-12T06:17:00.000Z",
+      "text": "GPT-6.3 Astra answers well to time-based constraints. \n\nTry telling it \"Quick, I need this in 2 mins\" or \"You can take 20 mins on this, no problem it's not urgent and I prefer it to be very polished\".",
+      "url": "https://x.com/thsottiaux/status/2131634402371518654",
+      "likes": 1423,
+      "retweets": 90,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "tweet_id": "2131602423676641488",
+      "date": "2026-12-12T04:09:55.000Z",
+      "text": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq https://t.co/ShlqcmZSAj",
+      "url": "https://x.com/thsottiaux/status/2131602423676641488",
+      "likes": 6182,
+      "retweets": 286,
+      "is_quote": true,
+      "quoted_id": "2131494304573215049"
+    },
+    {
+      "source": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "tweet_id": "2131494304573215049",
+      "date": "2026-12-11T21:00:18.000Z",
+      "text": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reasons to celebrate. Reset lands by 8pm PST. Enjoy. https://t.co/tEHTZRENg4",
+      "url": "https://x.com/thsottiaux/status/2131494304573215049",
+      "likes": 16953,
+      "retweets": 931,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Peter Yang",
+      "handle": "petergyang",
+      "tweet_id": "2131582821026369825",
+      "date": "2026-12-12T02:52:02.000Z",
+      "text": "Since everyone is saying how Astra 6.3 is AGI, I asked it to recreate 4 scenes from the GTA 6 trailer using threeJS and Blender. \n\nI pointed it to the video trailer itself, set it to extra high, and gave it 5 revision attempts.\n\nHere's a side by side collage. It's decent but I was expecting better.\n\nAny tips? Am I doing something wrong?",
+      "url": "https://x.com/petergyang/status/2131582821026369825",
+      "likes": 171,
+      "retweets": 2,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Peter Yang",
+      "handle": "petergyang",
+      "tweet_id": "2131576138317336586",
+      "date": "2026-12-12T02:25:28.000Z",
+      "text": "I finally made $2M with my virtual gf Lucia and am ready to finish GTA6 tonight. No spoilers please.\n\nAlso, I don't care how good AI is it's not going to be as good as 5,000+ people spending 10+ years working on every corner of this masterpiece.",
+      "url": "https://x.com/petergyang/status/2131576138317336586",
+      "likes": 84,
+      "retweets": 0,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Peter Yang",
+      "handle": "petergyang",
+      "tweet_id": "2131563954426290339",
+      "date": "2026-12-12T01:37:03.000Z",
+      "text": "The weird thing is 99% of these generations don't turn into any real playable games or things that last.\n\nIf \"OMGZZZ I made GTA 7\" was real then why don't people actually continue to invest in making the game good? Publish it in the App Store or Steam and make it fun?\n\nOr is that too much effort beyond a 20s twitter tech demo?",
+      "url": "https://x.com/petergyang/status/2131563954426290339",
+      "likes": 133,
+      "retweets": 3,
+      "is_quote": true,
+      "quoted_id": "2131497622548730023"
+    },
+    {
+      "source": "Nan Yu",
+      "handle": "thenanyu",
+      "tweet_id": "2131499527731589212",
+      "date": "2026-12-11T21:21:03.000Z",
+      "text": "At this point, the model is good enough where the most effective way to distribute single-player software is to send someone a pretty complete specification and just have their codex build it on their machine for them.\n\nIf they don't like exactly how it works out of the box, just prompt a couple of times and customize to their needs.\n\nThis is the real malleable software, not a bucket of parts that you stick together and it never fits quite right.",
+      "url": "https://x.com/thenanyu/status/2131499527731589212",
+      "likes": 91,
+      "retweets": 1,
+      "is_quote": true,
+      "quoted_id": "2131467777986945381"
+    },
+    {
+      "source": "Nan Yu",
+      "handle": "thenanyu",
+      "tweet_id": "2131495587371712803",
+      "date": "2026-12-11T21:05:23.000Z",
+      "text": "old gf and new gf are friends https://t.co/1Skr2Yf0FU",
+      "url": "https://x.com/thenanyu/status/2131495587371712803",
+      "likes": 114,
+      "retweets": 0,
+      "is_quote": true,
+      "quoted_id": "2131495109216842142"
+    },
+    {
+      "source": "Madhu Guru",
+      "handle": "realmadhuguru",
+      "tweet_id": "2131527015643902347",
+      "date": "2026-12-11T23:10:17.000Z",
+      "text": "How to write docs in 2026:\n\nBased:\nDump your thoughts into AI.\nKick off multiple parallel agents.\nGive increasingly nitpicky feedback.\n3 days and 50 versions later, give up and write the doc yourself.\nTell everyone a fleet of agents did the heavy lifting.\n\nCringe:\nOpen an empty doc.\nStare at it.\nWrite every word yourself.\nFeel stuck.\nFight through it.\nFinish in a day.\nGet called a boomer.",
+      "url": "https://x.com/realmadhuguru/status/2131527015643902347",
+      "likes": 121,
+      "retweets": 5,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Thariq",
+      "handle": "trq212",
+      "tweet_id": "2131588023511032238",
+      "date": "2026-12-12T03:12:42.000Z",
+      "text": "you have to start somewhere https://t.co/YCq4EknZi1",
+      "url": "https://x.com/trq212/status/2131588023511032238",
+      "likes": 662,
+      "retweets": 14,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Thariq",
+      "handle": "trq212",
+      "tweet_id": "2131522629748375631",
+      "date": "2026-12-11T22:52:51.000Z",
+      "text": "I think millennials and zoomers see nonprofits and NGOs as forms of grifting which is why measuring utility of them is so important, but that is imo more of a measure of decline of these instiutions.\n\nGood non-profits are possible and important!",
+      "url": "https://x.com/trq212/status/2131522629748375631",
+      "likes": 35,
+      "retweets": 0,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Thariq",
+      "handle": "trq212",
+      "tweet_id": "2131522628024488300",
+      "date": "2026-12-11T22:52:50.000Z",
+      "text": "This definitely exists in SF but it's centered towards very specific communities and I would love to see more diversity of people serving more diverse causes and communities.\n\nIf you have friends you think would be excellent at this, you should encourage them and back them.",
+      "url": "https://x.com/trq212/status/2131522628024488300",
+      "likes": 39,
+      "retweets": 0,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Google Labs",
+      "handle": "GoogleLabs",
+      "tweet_id": "2131529602875174973",
+      "date": "2026-12-11T23:20:33.000Z",
+      "text": "Did you know that anyone can experience Project Genie live? No subscription or invite required!\n\nJust sign in, drop into a live session, and help steer events in real time alongside others. Ready to host your own? Google AI Ultra subscribers can pick from the livestream apps and go live today.\n\nTry it today: https://t.co/c8aHYNFaFI",
+      "url": "https://x.com/GoogleLabs/status/2131529602875174973",
+      "likes": 165,
+      "retweets": 14,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Amjad Masad",
+      "handle": "amasad",
+      "tweet_id": "2131551171441827898",
+      "date": "2026-12-12T00:46:16.000Z",
+      "text": "We’re always working to find our customers the best token at the cheapest price. https://t.co/0rYYBHLyeq",
+      "url": "https://x.com/amasad/status/2131551171441827898",
+      "likes": 61,
+      "retweets": 2,
+      "is_quote": true,
+      "quoted_id": "2131540089201181101"
+    },
+    {
+      "source": "Amjad Masad",
+      "handle": "amasad",
+      "tweet_id": "2131534965041205721",
+      "date": "2026-12-11T23:41:52.000Z",
+      "text": "I have an ML project that hit a plateau, and the models from the last 3 generations made no progress, but 6.3 Astra finally broke through! https://t.co/g9HCBcEMLM",
+      "url": "https://x.com/amasad/status/2131534965041205721",
+      "likes": 279,
+      "retweets": 8,
+      "is_quote": true,
+      "quoted_id": "2131519143082144073"
+    },
+    {
+      "source": "Guillermo Rauch",
+      "handle": "rauchg",
+      "tweet_id": "2131560563985756662",
+      "date": "2026-12-12T01:23:35.000Z",
+      "text": "Made a Vercel store demo based on Neural Deformable Optimizer (NeDO) by @nvidia &amp; Dalian University.\n\nhttps://t.co/FhpF4YRGre\n\nAbsolutely incredible open research contribution by @AnkaHeChen. Not only did she \"solve\" (get it?!) cloth physics, it runs beautifully in the browser. https://t.co/cAQONFDYM6",
+      "url": "https://x.com/rauchg/status/2131560563985756662",
+      "likes": 376,
+      "retweets": 20,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Guillermo Rauch",
+      "handle": "rauchg",
+      "tweet_id": "2131440812827525386",
+      "date": "2026-12-11T17:27:44.000Z",
+      "text": "The shipping acceleration at Vercel is genuinely astonishing. And the more we use Vercel to build Vercel, the faster we get. Remember when people questioned whether AI for coding was was worth it? 😁 Pepperidge farm remembers…",
+      "url": "https://x.com/rauchg/status/2131440812827525386",
+      "likes": 426,
+      "retweets": 10,
+      "is_quote": false,
+      "quoted_id": null
+    }
+  ]
+}
