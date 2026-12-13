@@ -1,0 +1,40 @@
+Source  : GameDev Report
+Title   : Rokky: How Players Buy PC Games on Steam and Beyond in 2026 | GameDev Reports is powered by Mellow
+Date    : 2026-12-09 13:40 UTC
+Link    : https://gamedevreports.substack.com/p/rokky-how-players-buy-pc-games-on
+────────────────────────────────────────────────────────────
+
+Rokky (a PC game key distribution platform) and Sapio Research surveyed 1,500 PC players in the US and the UK (750 people in each country) in October 2026. Only those who had played or bought a game on Steam in the past month were included.
+55% of respondents are men, and 44% are women. A third of respondents (33%) are aged 30-39, and another 21% are aged 40-49. 41% of players buy 2-5 games a year, and 21% buy 6-10 games.
+A word from our sponsor
+If a contractor drew it, the answer depends on the contract — and without one, it might not be you. Mellow contracts cover IP rights and NDAs from day one, so every asset belongs to your studio and your project stays confidential. Payments and compliance run in the same flow.
+See how it works →
+Where Players Buy Games
+Over the past year, 79% of respondents bought games directly on Steam. 40% of players bought Steam game keys from licensed stores like Humble, Fanatical, and Green Man Gaming, and 39% from resellers and marketplaces (G2A.COM, Eneba, Kinguin, etc.). 33% bought from publisher and platform stores (Epic Games Store, Microsoft Store, EA Store, etc.).
+69% of players bought Steam games outside the platform over the past year. 31% bought only on Steam.
+At the same time, 21% of players in the sample didn’t buy a single game on Steam itself over the year. Almost all of them (93%) bought at least one game at full price during that time.
+❗️The numbers in the
+Newzoo & G2A.COM survey
+are noticeably lower: 14% of players bought something on marketplaces over the year, and 9% from resellers. Rokky itself attributes the difference to Newzoo also surveying console players, who have their own closed storefronts. The difference may also be due to Rokky surveying only active Steam players in the US and the UK, while Newzoo’s sample covers six countries, including Poland, Brazil, and Saudi Arabia.
+56% of respondents paid for PC Game Pass over the past year, 48% bought game bundles, and 23% subscribed to Humble Choice. 27% of players bought none of the above.
+The main reason to buy Steam games elsewhere is a lower price (56%). Store rewards and loyalty points are second (44%), and bundles are third (38%).
+94% of those who buy outside Steam check the game’s price on Steam first, and only then decide where to buy it.
+35% of off-Steam buyers get cheaper keys from other regions. 38% have used a VPN at least once to buy a key or a subscription from another region.
+Those who buy only on Steam most often cite convenience (57%). Second is the fear of scams, losing money, or buying fake keys (45%). And 25% simply don’t know that Steam game keys can be bought anywhere else.
+Only 42% of respondents know that buying Steam keys on third-party sites doesn’t break Steam’s rules (22% think it does, and 36% are unsure). Only 52% of those who buy outside Steam know this.
+44% of players say it matters to them where they buy a game if it was made by a solo developer. For games from large studios, the figure is slightly lower (36%).
+A lower price could get Steam-only buyers to purchase on a third-party platform (48%). Rewards points would motivate 22% of these players, and the ability to sell, trade, or give away keys would motivate 16%. And 28% say they won’t buy a Steam game outside Steam under any circumstances.
+How Players See Steam
+61% of players think Steam has a monopoly on the market, and another 26% are neutral or unsure. Those who buy games outside the platform call Steam a monopoly more often (67%) than those who buy only on Steam (47%).
+At the same time, players who consider Steam a monopoly view it more favorably than those who disagree: 77% of them feel positive about the platform overall. That said, 56% of them feel negative about Steam’s 30% cut.
+Overall, 74% of players feel positive about Steam as a platform, and only 5% feel negative. Of the individual aspects, players rate the quality of Steam sales the highest (69.7% positive).
+Opinions are split on games being tied to Steam (47% positive, 20% negative), the full price of games not on sale (39% positive, 25% negative), and the 30% cut from developers (38% positive, 28% negative). Roughly a third of players are neutral on all of these points.
+Those who buy only on Steam were the platform’s least engaged customers. On average, they buy 4-5 full-price games a year, while other players buy 8.
+According to Rokky, those who buy outside Steam account for roughly three-quarters of monthly spending in the sample. They also make up 69% of respondents.
+Among Steam-only buyers, only 20% feel positive about the 30% cut (34% negative), and 24% about the full price of games (28% negative). Almost half of these players are neutral.
+Prices and Discounts
+If a player wants to play a game that isn’t discounted on Steam, the most common move is simply to wait for a sale (29%). 18% would buy the game from another store or a third-party site, and 16% would buy it at full price on Steam.
+49% of players buy games at full price less often than a year ago. Only 17% buy more, and for 34%, nothing has changed.
+93% of respondents played at least one F2P game in the past month. Rokky sees no link between playing F2P titles and buying fewer full-price games. Its main hypothesis is that rising living costs are why people buy fewer games.
+Source
+To receive new posts and support my work, consider becoming a free or paid subscriber. Paid subscribers have access to the GameDev Reports MCP & a set of additional features.

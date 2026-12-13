@@ -1,0 +1,32 @@
+Source  : GameDev Report
+Title   : AppMagic: Top Mobile Games by Revenue and Downloads in November 2026 | GameDev Reports is powered by Mellow
+Date    : 2026-12-07 13:40 UTC
+Link    : https://gamedevreports.substack.com/p/appmagic-top-mobile-games-by-revenue-f29
+────────────────────────────────────────────────────────────
+
+AppMagic’s revenue figures are net of store commission and taxes. Revenue from Android stores in China is not included.
+❗️AppMagic has updated its October estimates. For example, Roblox now has $94.3 million in October revenue instead of $92.2 million, and Free Fire has 25 million downloads instead of 21.4 million in the
+previous report
+. All comparisons below use the updated figures.
+Revenue
+Roblox climbed to first place with $77.3 million in revenue (-18% MoM). No game earned more than $100 million in November. The last time that happened was in June 2026 (Honor of Kings, $90.7 million). And the leader’s revenue hasn’t dropped below $80 million since at least mid-2024.
+❗️According to AppMagic, players spent $3.2 billion on the App Store and Google Play in November (-9% MoM, -18% YoY).
+PocketGamer.biz
+notes that this was mobile’s worst month since November 2019.
+Honor of Kings earned $63.2 million in November versus $104.4 million in October (-39%) and dropped from first to fourth place. Almost the entire decline came from China, where the game’s revenue fell from $102.5 million to $61 million. This was the project’s worst month of 2026.
+A word from our sponsor
+If a contractor drew it, the answer depends on the contract — and without one, it might not be you. Mellow contracts cover IP rights and NDAs from day one, so every asset belongs to your studio and your project stays confidential. Payments and compliance run in the same flow.
+See how it works →
+MONOPOLY GO! earned $73 million (-2% MoM) and climbed to second place. Gossip Harbor earned $70.4 million (-5% MoM) and ranked 3rd.
+Pokémon GO earned $50 million in November (+110% MoM) and jumped eight spots, from 15th to 7th place. The project almost returned to its September revenue level ($51.9 million). The global GO Wild Area event took place on November 14-15, and November 14 was the game’s best revenue day of the month.
+Delta Force earned $35.4 million (+51% MoM) and returned to the top 15, landing in 11th place. October was the game’s weakest month of 2026, and the new Aurora season, with a Phantom Blade Zero collaboration, launched on November 10.
+The month’s biggest climber in the revenue top 15 is Honkai: Star Rail. The game earned $26.3 million in November, 3.2 times more than in October ($8.2 million). The project climbed 51 spots to 15th place. Version 4.7, with the new character Aha, came out on November 11, and November became the game’s second-best month of 2026 in revenue.
+Both Century Games projects declined in November. Whiteout Survival earned $47.7 million (-9% MoM) and ranked 8th; Kingshot earned $39.2 million (-12% MoM) and ranked 9th.
+Downloads
+Free Fire stayed in first place for the fifth month in a row with 33.3 million downloads in November. Its downloads have grown for three consecutive months. Block Blast! is second with 23.2 million installs, and Roblox is third (21.3 million).
+PUBG MOBILE FLASH, a lightweight PUBG Mobile client, launched on November 13. It was downloaded 11.3 million times in November. AppMagic combines FLASH with PUBG Mobile’s international versions: together, they have 16.4 million downloads and rank 4th.
+Sheru Bhai Life Simulator Game by Skorax is the only new entry in the top 15. It is a GTA-like game for Indian audiences. The game launched in mid-November and reached 10.1 million downloads by the end of the month, mostly in India and Pakistan.
+Fortnite took 14th place in November with 8.7 million downloads (+195% MoM), including 5.6 million on iOS. That is the game’s best month since May, when it returned to the App Store worldwide. Fortnite’s mobile revenue also reached $7.1 million, its highest since returning to the stores.
+Meowdoku dropped from 4th to 7th place (12 million downloads, -30% MoM), while Rotate Rings, one of October’s breakouts, was downloaded 6.5 million times in November (-48% MoM) and fell to 31st place.
+Source
+To receive new posts and support my work, consider becoming a free or paid subscriber. Paid subscribers have access to the GameDev Reports MCP & a set of additional features.

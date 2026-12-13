@@ -1,0 +1,37 @@
+Source  : GameDev Report
+Title   : Niko Partners: Asia and MENA Gaming Markets in 2026 | GameDev Reports is powered by Mellow
+Date    : 2026-12-10 08:31 UTC
+Link    : https://gamedevreports.substack.com/p/niko-partners-asia-and-mena-gaming-b81
+────────────────────────────────────────────────────────────
+
+Niko Partners updated its market model following H1'26 results. The company tracks 13 countries: China, Japan, and South Korea (East Asia); India; six Southeast Asian countries (SEA-6: Indonesia, Malaysia, the Philippines, Singapore, Thailand, and Vietnam); and three MENA countries (MENA-3: Egypt, Saudi Arabia, and the UAE). Revenue covers player spending on PC, mobile, and console games, excluding advertising, real-money gaming, and hardware. Players are people who have played for at least 60 minutes in the past 30 days. Among other sources, the forecast draws on a survey of more than 11,000 players.
+Market
+In 2026, players in Asia and MENA will spend $92.8 billion on games (+4.5% YoY). In June, Niko Partners expected $91.8 billion and 3.4% growth.
+A word from our sponsor
+You found the right contractor, and they said yes. Now there’s a contract to draft, an NDA to sign, and a cross-border payment to set up. Mellow handles all of it in one flow — contracts with IP and NDA clauses, compliant payments, and every document in one place.
+See how it works →
+By 2030, analysts estimate the region’s revenue will grow to $105.5 billion. In the June 2026 model, the estimate was lower: $103.6 billion.
+The number of players will reach 1.76 billion in 2026 (+3.4% YoY). By 2030, it will reach 2 billion.
+Niko Partners estimates that global player spending on games will exceed $200 billion for the first time in 2026. The 13 markets the company tracks will account for 46.4% of global revenue.
+Asia and MENA have more than 345 million paying players, roughly one in five players in these regions. Niko Partners notes that revenue in mature markets relies mostly on existing payers. Emerging markets, meanwhile, still have plenty of room to convert new players into payers.
+In 2026, China will account for 59.5% of the covered regions’ revenue, and Japan and South Korea for another 30.7%. By 2030, the three countries will earn a combined $94.4 billion, or 89.4% of total revenue.
+By player count in 2026, China ranks first (41.9%), India second (31.2%), and Southeast Asia third (17%).
+Countries and Regions
+The China forecast was raised. Niko Partners attributes the faster growth in 2026 to strong results from existing games and a stronger yuan. The country’s market is now expected to exceed $60 billion as early as 2029, with a CAGR of 3.9% through 2030.
+The 2026 forecast for South Korea was raised on an improved economic outlook. Japan’s, on the other hand, was trimmed slightly: players in the country are spending less on mobile games. East Asia’s CAGR through 2030 is 2.3% (2.5% in June).
+India remains the fastest-growing market: its revenue CAGR through 2030 is 10.4%, and its player CAGR is 6.7%. The country will gain almost 150 million new gamers over five years.
+Southeast Asia’s forecast was cut the most: its revenue CAGR is now 3.3%, vs. 4.8% in the June model. Thailand, Indonesia, and the Philippines will grow the fastest in the region in 2026. That said, the updated forecast expects revenue declines in the Philippines and Singapore.
+MENA-3 is the second-fastest-growing region by revenue after India, with a CAGR of 5.6% through 2030.
+The region is expected to lead in ARPU growth at least through 2030, followed by India. By 2030, ARPU in MENA-3 should reach $36, almost $10 more than in 2025.
+Trends
+PC game revenue in the regions is growing faster and faster. Niko Partners projects the PC segment will outpace mobile in growth through 2030. Key drivers include major premium releases (including GTA VI on PC in 2027), steady spending in evergreen titles, and cross-platform games, where players increasingly pay via PC.
+The console segment remains relatively small, but 2026 turned out very well. The analysts attribute this to the GTA VI launch and strong Nintendo Switch 2 sales, despite price increases. Going forward, Niko Partners expects next-gen consoles and more AAA and live-service console games to support growth.
+New growth opportunities are emerging beyond the traditional audience. Niko Partners notes that localization, more inclusive content, and genre blending are helping. Revenue is growing from female gamers and from audience segments few companies used to target.
+Publishers are increasingly building direct relationships with players: taking payments outside the usual storefronts and building communities around games for out-of-game monetization. According to the analysts, this improves margins, diversifies revenue, and increases LTV. Niko Partners calls it a structural shift in how publishers monetize IP and players.
+Game companies in Asia and MENA are investing heavily in generative AI, both to speed up development and for the games themselves. UGC tools are one area that could be monetized. Players worldwide have mixed feelings about AI, but attitudes in Asia and MENA are more positive.
+Rising memory and component prices are hurting the affordability of gaming hardware. This could slow sales of next-gen consoles and GPUs, with players putting off purchases and upgrades. But according to Niko Partners, it won’t significantly affect spending on games and services.
+The macroeconomic situation remains difficult: currency fluctuations, inflation, and geopolitics, including the 2026 conflict around Iran. Some markets were hurt, but overall regional growth wasn’t significantly affected.
+Governments are increasingly introducing restrictions for children and teenagers on social media and in games, including age verification. In Egypt, for example, Roblox was banned completely. But demand for games remains stable, and players find ways around the restrictions.
+Niko Partners’ main thesis: the Asian and MENA markets are not uniform. Each market has its own drivers across platforms, genres, and monetization, as well as its own set of challenges. So no single universal strategy works for all of them.
+Source
+To receive new posts and support my work, consider becoming a free or paid subscriber. Paid subscribers have access to the GameDev Reports MCP & a set of additional features.

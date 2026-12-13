@@ -1,0 +1,24 @@
+Source  : GameDev Report
+Title   : Amir Satvat: Open Roles in the Gaming Industry Rose to 18,000 in 2026 | GameDev Reports is powered by Mellow
+Date    : 2026-12-07 08:30 UTC
+Link    : https://gamedevreports.substack.com/p/amir-satvat-open-roles-in-the-gaming
+────────────────────────────────────────────────────────────
+
+Amir Satvat
+founded ASGC
+, a free project that helps people in the gaming industry find work. As part of the project, Amir tracks job openings across the industry every day. He published the results on LinkedIn.
+According to Amir’s data, in November 2026, the gaming industry had an average of 18,000 open roles at any given time. In March 2025, there were 15,000 such roles, and in August 2024, 14,000.
+❗️This is the average number of open roles over the trailing 12 months. Actual hiring over a year is usually higher because roles close and new ones open in their place throughout the year.
+A word from our sponsor
+The right artist for your game rarely lives down the street. Mellow takes distance out of the equation: contracts with IP and NDA clauses, cross-border compliance, and payments, all in one flow. Hire for talent, not for location.
+See how it works →
+Amir believes that in 2026, hiring in the industry will slightly outpace layoffs for the third year in a row. According to ASGC’s latest forecast (November 23), 14,259 people will lose their jobs this year.
+From August 2024 to November 2026, China’s share of open roles doubled, from 15% to 30%.
+The APAC region now accounts for 47% of open roles worldwide. In March 2025, it was 41%, and in August 2024, 31%.
+North America excluding California also grew its share, from 10% to 15%. The most new roles appeared in Quebec, British Columbia, Washington State, New York, and Ontario.
+California’s share, however, fell from 14% to 10%. Overall, North America now accounts for 25% of open roles. That's slightly more than in March 2025 (22%).
+Europe’s share declined slightly, from 24% to 21%. However, the total number of roles grew, so Europe has more openings in absolute terms: ~3,800 vs. ~3,400 in August 2024.
+The MENA countries’ share of open roles shrank from 5% to 2%. Latin America still accounts for 1%.
+The share of remote roles dropped the most: from 15% to 4%. The study only counts fully remote roles not tied to any country or region.
+Source
+To receive new posts and support my work, consider becoming a free or paid subscriber. Paid subscribers have access to the GameDev Reports MCP & a set of additional features.

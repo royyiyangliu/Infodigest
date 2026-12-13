@@ -1,0 +1,27 @@
+Source  : GameDev Report
+Title   : GameDev Reports Premium (07.12.26 - 13.12.26) - GameStop is now making half of its sales from collectibles
+Date    : 2026-12-12 12:30 UTC
+Link    : https://gamedevreports.substack.com/p/gamedev-reports-premium-071226-131226
+────────────────────────────────────────────────────────────
+
+Hey! Hope you're all doing well. While checking the business news, the GameStop report caught my interest, so I dove deeper into the company's data and found some interesting things. Hope you’ll like it.
+GameStop now makes half of its sales from collectibles
+GameStop reported its Q3 (August-October 2026), and collectibles, led by trading cards, grew 47% YoY to $376.6M. That's 50.5% of net sales, up from 31.2% a year ago. Video games (new hardware, accessories, and software) fell 42.5% to $214.3M.
+Total net sales fell 9.1% to $746M, mainly due to store closures and the sale of the French business. But operating income hit a Q3 record of $163.7M (vs. $41.3M a year ago), and gross margin rose to 45.9% from 33.3%.
+For context, in FY2015, GameStop net sales were $9.4B with a 6.9% operating margin. Then came seven years of operating losses (FY2018-FY2024). In the first nine months of FY2026 (February-October), sales were $2.4B, but the operating margin hit 19.7%, almost triple the best result since FY2014. Collectibles grew from 7.5% of sales in FY2017 to 45.6% in the first nine months of FY2026.
+What exactly counts as "collectibles"? According to
+GameStop's 10-Q
+, it includes new and pre-owned trading cards, fees for submitting customers' cards to a grading service, and figures, apparel, toys, and home goods. GameStop doesn't say how much of its revenue comes from cards, but it calls collectibles and trading cards "our largest product category" and says consumer attention is very noticeable there.
+Until recently, we might have said the collectibles share is growing because other categories are declining. However, since 2025, the category is growing on its own:
+Collectibles: $695M → $1,082M (+56%)
+Video games (new hardware, accessories, software, digital): $1,217M → $764M (-37%)
+Pre-owned and refurbished: $613M → $526M (-14%)
+Total: $2,526M → $2,372M (-6%)
+First nine months of FY2025 vs. FY2026.
+As game buying moves to digital and platforms like Sony have told partners that the
+last date to order new PlayStation discs is December 1, 2027
+, GameStop seems to be finding a way to stay in the business of selling physical products to gamers.
+GameStop has been building this business with PSA for two years. In May 2024, its stores started buying PSA-graded cards. In October 2024, they began accepting cards; by mid-2025, PSA had graded over 1M cards submitted through GameStop. In April 2026, it launched Power Packs, digital packs that unlock real PSA-graded cards. Stores have also been rebuilt with table space for card-game events.
+❗️PSA (Professional Sports Authenticator) is the biggest trading card grading company. It checks that a card is genuine, grades its condition from 1 to 10, and seals it in a plastic case. Graded cards sell for much more than raw ones.
+That’s what updated GameStop looks like (photo: r/Superstonk).
+Read more

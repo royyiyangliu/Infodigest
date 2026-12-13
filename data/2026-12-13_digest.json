@@ -1,0 +1,370 @@
+{
+  "fetch_date": "2026-12-13",
+  "fetch_time": "2026-12-13T06:43:44.239855+00:00",
+  "stats": {
+    "new_podcast_episodes": 1,
+    "new_articles": 11,
+    "new_tweets": 20,
+    "total_podcasts": 1,
+    "total_articles": 11,
+    "total_tweets": 20
+  },
+  "podcasts": [
+    {
+      "source": "No Priors",
+      "title": "How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI",
+      "date": "2026-12-10 11:00 UTC",
+      "link": "https://www.youtube.com/watch?v=K-7ml6dpVJo",
+      "orig_link": "",
+      "audio_url": "",
+      "duration": "",
+      "summary": "",
+      "lang": "en",
+      "chars": 64018,
+      "text_file": "data/2026-12-13/podcasts/no_priors__how_devin_hit_13b_in_2_years_cognition_ceo_sc.txt"
+    }
+  ],
+  "articles": [
+    {
+      "source": "Epoch AI",
+      "title": "What happens if AI revenue growth doesn't slow?",
+      "date": "2026-12-10 18:26 UTC",
+      "link": "https://epochai.substack.com/p/what-happens-if-ai-revenue-growth",
+      "summary": "Analysts expect a slowdown, but extending the current trend gives $500 billion to $1 trillion by the end of 2027",
+      "chars": 12108,
+      "text_file": "data/2026-12-13/articles/epoch_ai__what_happens_if_ai_revenue_growth_doesnt_slow.txt"
+    },
+    {
+      "source": "GameDev Report",
+      "title": "GameDev Reports Premium (07.12.26 - 13.12.26) - GameStop is now making half of its sales from collectibles",
+      "date": "2026-12-12 12:30 UTC",
+      "link": "https://gamedevreports.substack.com/p/gamedev-reports-premium-071226-131226",
+      "summary": "GameStop found an interesting way of keeping its “physical” DNA.",
+      "chars": 2871,
+      "text_file": "data/2026-12-13/articles/gamedev_report__gamedev_reports_premium_071226_-_131226_-_gam.txt"
+    },
+    {
+      "source": "GameDev Report",
+      "title": "Weekly Gaming Reports Recap: December 7 - December 11 (2026)",
+      "date": "2026-12-11 18:40 UTC",
+      "link": "https://gamedevreports.substack.com/p/weekly-gaming-reports-recap-december-430",
+      "summary": "GTA VI sold 58.5 million copies on consoles; Asian companies took 53% of $100M+ gaming M&A deals in 2026.",
+      "chars": 28406,
+      "text_file": "data/2026-12-13/articles/gamedev_report__weekly_gaming_reports_recap_december_7_-_dece.txt"
+    },
+    {
+      "source": "GameDev Report",
+      "title": "InvestGame: Asia's Share of Large Gaming M&A Deals Doubled in 2026 | GameDev Reports is powered by Mellow",
+      "date": "2026-12-11 16:10 UTC",
+      "link": "https://gamedevreports.substack.com/p/investgame-asias-share-of-large-gaming",
+      "summary": "Asian companies took 53% of $100M+ gaming deals in 2026.",
+      "chars": 2118,
+      "text_file": "data/2026-12-13/articles/gamedev_report__investgame_asias_share_of_large_gaming_ma_dea.txt"
+    },
+    {
+      "source": "GameDev Report",
+      "title": "Niko Partners: Asia and MENA Gaming Markets in 2026 | GameDev Reports is powered by Mellow",
+      "date": "2026-12-10 08:31 UTC",
+      "link": "https://gamedevreports.substack.com/p/niko-partners-asia-and-mena-gaming-b81",
+      "summary": "Niko Partners shared their HY 2026 update: Asia and MENA gaming markets are on track to reach $105.5 billion by 2030.",
+      "chars": 6062,
+      "text_file": "data/2026-12-13/articles/gamedev_report__niko_partners_asia_and_mena_gaming_markets_in.txt"
+    },
+    {
+      "source": "GameDev Report",
+      "title": "Rokky: How Players Buy PC Games on Steam and Beyond in 2026 | GameDev Reports is powered by Mellow",
+      "date": "2026-12-09 13:40 UTC",
+      "link": "https://gamedevreports.substack.com/p/rokky-how-players-buy-pc-games-on",
+      "summary": "69% of Steam players bought Steam games outside the platform; 61% call Steam a monopoly, but 74% feel positive about it.",
+      "chars": 5467,
+      "text_file": "data/2026-12-13/articles/gamedev_report__rokky_how_players_buy_pc_games_on_steam_and_b.txt"
+    },
+    {
+      "source": "GameDev Report",
+      "title": "Bryter: How PC and Console Gamers Feel About AI in Games in 2026 | GameDev Reports is powered by Mellow",
+      "date": "2026-12-09 08:30 UTC",
+      "link": "https://gamedevreports.substack.com/p/bryter-how-pc-and-console-gamers",
+      "summary": "70% of PC and console players are comfortable with AI in games.",
+      "chars": 2178,
+      "text_file": "data/2026-12-13/articles/gamedev_report__bryter_how_pc_and_console_gamers_feel_about_a.txt"
+    },
+    {
+      "source": "GameDev Report",
+      "title": "GameDiscoverCo: Top Games on Steam and Consoles in November 2026 | GameDev Reports is powered by Mellow",
+      "date": "2026-12-08 17:10 UTC",
+      "link": "https://gamedevreports.substack.com/p/gamediscoverco-top-games-on-steam-7a3",
+      "summary": "GTA VI sold 58.5 million copies on consoles; cheap indie games took over Steam's new release charts; Counter-Strike 2 is back on top - and more in GameDiscoverCo's November charts.",
+      "chars": 6452,
+      "text_file": "data/2026-12-13/articles/gamedev_report__gamediscoverco_top_games_on_steam_and_console.txt"
+    },
+    {
+      "source": "GameDev Report",
+      "title": "AppMagic: Top Mobile Games by Revenue and Downloads in November 2026 | GameDev Reports is powered by Mellow",
+      "date": "2026-12-07 13:40 UTC",
+      "link": "https://gamedevreports.substack.com/p/appmagic-top-mobile-games-by-revenue-f29",
+      "summary": "Roblox is on top, but with the lowest revenue since at least mid-2024.",
+      "chars": 4079,
+      "text_file": "data/2026-12-13/articles/gamedev_report__appmagic_top_mobile_games_by_revenue_and_down.txt"
+    },
+    {
+      "source": "GameDev Report",
+      "title": "Amir Satvat: Open Roles in the Gaming Industry Rose to 18,000 in 2026 | GameDev Reports is powered by Mellow",
+      "date": "2026-12-07 08:30 UTC",
+      "link": "https://gamedevreports.substack.com/p/amir-satvat-open-roles-in-the-gaming",
+      "summary": "Hiring is set to outpace layoffs for the third year in a row; China's share of open roles doubled.",
+      "chars": 2194,
+      "text_file": "data/2026-12-13/articles/gamedev_report__amir_satvat_open_roles_in_the_gaming_industry.txt"
+    },
+    {
+      "source": "GameDev Report",
+      "title": "GameDev Reports Premium (30.11.26 - 06.12.26) - Steam is rethinking Steam Next Fest",
+      "date": "2026-12-06 10:30 UTC",
+      "link": "https://gamedevreports.substack.com/p/gamedev-reports-premium-301126-061226",
+      "summary": "Steam got so crowded that Valve cancelled Next Fest and is working internally on the new approach to the Fests, submissions and, hopefully, discoverability.",
+      "chars": 1037,
+      "text_file": "data/2026-12-13/articles/gamedev_report__gamedev_reports_premium_301126_-_061226_-_ste.txt"
+    }
+  ],
+  "tweets": [
+    {
+      "source": "Swyx",
+      "handle": "swyx",
+      "tweet_id": "2131898680370516135",
+      "date": "2026-12-12T23:47:08.000Z",
+      "text": "https://t.co/qiIIhiYB06 https://t.co/p1xkuslcm7",
+      "url": "https://x.com/swyx/status/2131898680370516135",
+      "likes": 4,
+      "retweets": 0,
+      "is_quote": true,
+      "quoted_id": "2131854948530888783"
+    },
+    {
+      "source": "Swyx",
+      "handle": "swyx",
+      "tweet_id": "2131853860335694292",
+      "date": "2026-12-12T20:49:02.000Z",
+      "text": "@bramus try here https://t.co/RkerFc9lFW https://t.co/A4VCpvwfoX",
+      "url": "https://x.com/swyx/status/2131853860335694292",
+      "likes": 3,
+      "retweets": 0,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Swyx",
+      "handle": "swyx",
+      "tweet_id": "2131660072971342019",
+      "date": "2026-12-12T07:59:00.000Z",
+      "text": "anyone building any app with search at all should drop in @bramus' https://t.co/qfRQGcTRR9 component immediately. https://t.co/GydmDkcnJM https://t.co/tMRcgN5o4z",
+      "url": "https://x.com/swyx/status/2131660072971342019",
+      "likes": 529,
+      "retweets": 27,
+      "is_quote": true,
+      "quoted_id": "2131016096606273838"
+    },
+    {
+      "source": "Josh Woodward",
+      "handle": "joshwoodward",
+      "tweet_id": "2131796260906803644",
+      "date": "2026-12-12T17:00:10.000Z",
+      "text": "Fun fact: some eager clickers/tappers out there have spawned 500M bananas on the home screen as of yesterday! But not sure I've seen anyone post a video (yet) of how to clean them all up! Have you found it? https://t.co/4eGcC4UeHq",
+      "url": "https://x.com/joshwoodward/status/2131796260906803644",
+      "likes": 258,
+      "retweets": 15,
+      "is_quote": true,
+      "quoted_id": "2130394645901525044"
+    },
+    {
+      "source": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "tweet_id": "2131982894872789205",
+      "date": "2026-12-13T05:21:47.000Z",
+      "text": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.\n\nI have 500 codes to hand out.",
+      "url": "https://x.com/thsottiaux/status/2131982894872789205",
+      "likes": 6404,
+      "retweets": 365,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "tweet_id": "2131944016975696273",
+      "date": "2026-12-13T02:47:17.000Z",
+      "text": "Asked Astra to pick 10 things from the thread and make an edit.\n\n\"Look through https://t.co/V4ec9oRSxo and find 10 impressive and diverse examples and make a video with music to post back on x. Visual, but don't make the underlying examples about games or animation, people have seen a lot of it and understand it's super good at it already.\"",
+      "url": "https://x.com/thsottiaux/status/2131944016975696273",
+      "likes": 1579,
+      "retweets": 110,
+      "is_quote": true,
+      "quoted_id": "2131857045674680493"
+    },
+    {
+      "source": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "tweet_id": "2131869234397696476",
+      "date": "2026-12-12T21:50:08.000Z",
+      "text": "Speeds are back within target. Go wild. https://t.co/eP713RGAkg",
+      "url": "https://x.com/thsottiaux/status/2131869234397696476",
+      "likes": 5589,
+      "retweets": 144,
+      "is_quote": true,
+      "quoted_id": "2131814510151516209"
+    },
+    {
+      "source": "Peter Yang",
+      "handle": "petergyang",
+      "tweet_id": "2131902599259681186",
+      "date": "2026-12-13T00:02:43.000Z",
+      "text": "Justice for Jacky https://t.co/aM3fboMNF2",
+      "url": "https://x.com/petergyang/status/2131902599259681186",
+      "likes": 162,
+      "retweets": 6,
+      "is_quote": true,
+      "quoted_id": "2131864927468179523"
+    },
+    {
+      "source": "Peter Yang",
+      "handle": "petergyang",
+      "tweet_id": "2131891791440019772",
+      "date": "2026-12-12T23:19:46.000Z",
+      "text": "My review of GTA 6 after beating the game in 70 hours:\n\n1. Jason and Lucia's banter is the heart of the game. I played them together whenever I could. I love how the characters are motivated to start a new life beyond crime and how that forces you to choose where to spend your money (e.g., on family savings or new cars and guns).\n\n2. Planning a bank heist is always thrilling. I loved how some prep helped you rob the bank vaults easier (e.g., stashing a car in a nearby garage for a quick change) but I also love how crazy things can get when a robbery goes wrong. For example, I escaped a 4-star wanted level as Lucia by fleeing into the swamp and then almost got eaten by an alligator. Had to wait with almost 0 health for Jason to come save me.\n\n3. The best moments are the final missions of each chapter. A tip is to ask AI for a spoiler-free list of chapters so you can save right before them and replay them. My favorites are the end of chapter 1 for how surprising it is and the end of chapter 3 for the skill it takes to pull off the heist perfectly. These missions are more thrilling than 99% of blockbuster movies.\n\n4. The story isn't perfect. The main villains could've had more presence throughout instead of barely getting any screen time. Chapter 5 also semi-jumps the shark with new characters I couldn't care less about and outlandish missions. But the ending was poignant and even surprising, maybe because I got the best ending 🙂 Lucia's voice actress, Manni, deserves all the flowers.\n\n5. The music from Justice is incredible. The original songs are straight bangers and play at the right moments. I love Go Easy by Dua Lipa,  it's my go-to workout song now :)\n\n6. I have no self-control with games, so I only jump in for masterpieces like Baldur's Gate 3, Cyberpunk 2077, and now GTA 6. This and Cyberpunk's Phantom Liberty are the best story-driven open world games I've played. I have no regrets spending 70 hours and plan to finish the rest of the side missions.\n\n7. It's clear that every corner of this game was handcrafted because someone cared about every NPC line, random event, and little detail. I don't think any AI is capable of generating anything close to this without human guidance. I'm looking forward to more masterpieces from game devs who care about craft AND can wield the best AI tools to make their dreams a reality VS one-shot slop.\n\ntl;dr It's the best open world love story ever made, go play it.",
+      "url": "https://x.com/petergyang/status/2131891791440019772",
+      "likes": 185,
+      "retweets": 5,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Peter Yang",
+      "handle": "petergyang",
+      "tweet_id": "2131856665037418497",
+      "date": "2026-12-12T21:00:11.000Z",
+      "text": "I asked GPT-6.3 Astra and Gemini 4 Neon to generate a satirical essay of an AI influencer hyping up a new model launch.\n\nCan you guess which one is Neon and which one is Astra?\n\n📌 Watch my video to find out: https://t.co/GP7mmodBwX https://t.co/UKvR2NtBEJ https://t.co/hCOQOX0k2X",
+      "url": "https://x.com/petergyang/status/2131856665037418497",
+      "likes": 12,
+      "retweets": 0,
+      "is_quote": true,
+      "quoted_id": "2131786163417698775"
+    },
+    {
+      "source": "Nan Yu",
+      "handle": "thenanyu",
+      "tweet_id": "2131950127984291859",
+      "date": "2026-12-13T03:11:34.000Z",
+      "text": "Gotchu\n\nhttps://t.co/wHuMLommYf https://t.co/e3kmpDaisj https://t.co/H1tz5dU4me",
+      "url": "https://x.com/thenanyu/status/2131950127984291859",
+      "likes": 5,
+      "retweets": 1,
+      "is_quote": true,
+      "quoted_id": "2131935986678440230"
+    },
+    {
+      "source": "Madhu Guru",
+      "handle": "realmadhuguru",
+      "tweet_id": "2131799173200855454",
+      "date": "2026-12-12T17:11:44.000Z",
+      "text": "I got sick of my toddler's illogical arguments so I formalized all her statements from the last 1 week into Lean and presented her with mathematically verifiable proofs.\n\nholy shit she still doesn’t get it.\n\nsomeone talk some sense into her.",
+      "url": "https://x.com/realmadhuguru/status/2131799173200855454",
+      "likes": 31,
+      "retweets": 1,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Thariq",
+      "handle": "trq212",
+      "tweet_id": "2131839966821163019",
+      "date": "2026-12-12T19:53:50.000Z",
+      "text": "I would love more high quality “short form” games- like I’d play for 30 min to 1 hour and pay $5 https://t.co/hNnSmcjR1s",
+      "url": "https://x.com/trq212/status/2131839966821163019",
+      "likes": 1992,
+      "retweets": 52,
+      "is_quote": true,
+      "quoted_id": "2131348620851159376"
+    },
+    {
+      "source": "Guillermo Rauch",
+      "handle": "rauchg",
+      "tweet_id": "2131950687844233453",
+      "date": "2026-12-13T03:13:48.000Z",
+      "text": "Generational cloud https://t.co/BmxcK2uuQV",
+      "url": "https://x.com/rauchg/status/2131950687844233453",
+      "likes": 180,
+      "retweets": 6,
+      "is_quote": true,
+      "quoted_id": "2131833287379398799"
+    },
+    {
+      "source": "Aaron Levie",
+      "handle": "levie",
+      "tweet_id": "2131805294619676965",
+      "date": "2026-12-12T17:36:03.000Z",
+      "text": "The models are definitely getting insane. Anything that is pure code or code adjacent will see a massive boost of acceleration due to AI. \n\nBecause we’ve spent the past few decades building digital tools for major areas of knowledge work, and because models can write code and use computers effectively now, agents are getting increasingly good at leveraging these same tools. And for any field where a tool doesn’t exist, we can generally expect them to come.\n\nAs a result, the leverage you’re seeing in software engineering will flow into gaming, film production, manufacturing, robotics, life sciences, finance, and many other fields that are heavily driven by how much information you can process or create to produce value. Crazy times.",
+      "url": "https://x.com/levie/status/2131805294619676965",
+      "likes": 370,
+      "retweets": 25,
+      "is_quote": true,
+      "quoted_id": "2131710174582960467"
+    },
+    {
+      "source": "Ryo Lu",
+      "handle": "ryolu_",
+      "tweet_id": "2131953317786083708",
+      "date": "2026-12-13T03:24:15.000Z",
+      "text": "was just at 日月潭 (sun moon lake) in taiwan 🇹🇼\n\nmade this on my way back with gpt-6.3 astra\n\nruns in real time in your browser with webgpu. turn on sound, make it rain, stay for sunset\n\nhttps://t.co/8utjl19Zi0 https://t.co/9b7VVi4Og1",
+      "url": "https://x.com/ryolu_/status/2131953317786083708",
+      "likes": 411,
+      "retweets": 15,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Garry Tan",
+      "handle": "garrytan",
+      "tweet_id": "2131933774892118036",
+      "date": "2026-12-13T02:06:36.000Z",
+      "text": "Using Astra 6.3 to fix every project I am working on simultaneously is way more fun than even a Saturday playing GTA6",
+      "url": "https://x.com/garrytan/status/2131933774892118036",
+      "likes": 926,
+      "retweets": 35,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Garry Tan",
+      "handle": "garrytan",
+      "tweet_id": "2131863228859011305",
+      "date": "2026-12-12T21:26:16.000Z",
+      "text": "New goals and objectives unlocked https://t.co/tngoLxsGWB",
+      "url": "https://x.com/garrytan/status/2131863228859011305",
+      "likes": 7,
+      "retweets": 0,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Garry Tan",
+      "handle": "garrytan",
+      "tweet_id": "2131862450823905352",
+      "date": "2026-12-12T21:23:11.000Z",
+      "text": "Something worth considering. The model itself is just the core engine of superintelligence. \n\nThere is still magic in wiring up the mechanisms around it https://t.co/QO6hRBU6v4",
+      "url": "https://x.com/garrytan/status/2131862450823905352",
+      "likes": 6,
+      "retweets": 0,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Matt Turck",
+      "handle": "mattturck",
+      "tweet_id": "2131861031291125829",
+      "date": "2026-12-12T21:17:32.000Z",
+      "text": "Years of hot takes on X only to get mogged in one day by an account named Dario Amodei’s Horse",
+      "url": "https://x.com/mattturck/status/2131861031291125829",
+      "likes": 304,
+      "retweets": 16,
+      "is_quote": false,
+      "quoted_id": null
+    }
+  ]
+}

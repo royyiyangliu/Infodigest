@@ -1,0 +1,26 @@
+Source  : GameDev Report
+Title   : Bryter: How PC and Console Gamers Feel About AI in Games in 2026 | GameDev Reports is powered by Mellow
+Date    : 2026-12-09 08:30 UTC
+Link    : https://gamedevreports.substack.com/p/bryter-how-pc-and-console-gamers
+────────────────────────────────────────────────────────────
+
+Bryter surveyed 1,500 PC and console gamers in the US, the UK, and Germany.
+70% of players are comfortable with AI being used in games.
+A word from our sponsor
+The right artist for your game rarely lives down the street. Mellow takes distance out of the equation: contracts with IP and NDA clauses, cross-border compliance, and payments, all in one flow. Hire for talent, not for location.
+See how it works →
+Players’ top 3 acceptable uses of AI are QA and bug detection (55%), anti-cheat and security (47%), and NPC behavior and dialogue (33%).
+Players are least willing to see AI in marketing materials (4%) and in character voice generation (9%). Bryter explains that people want an honest depiction of the game before they buy it.
+70% of players say it is extremely or very important for developers to disclose AI use.
+Women gamers care about this more than men: 43% of women and 36% of men said it is “extremely important.”
+❗️That said, big projects may be wary of disclosing AI use. According to
+Chris Zukowski
+, only 8% of the top 25 demos at the October 2026 Steam Next Fest disclosed AI use, compared with 34.6% of all festival participants.
+For 47% of players, AI-generated content in a game makes no difference to their purchase decision. 33% are more likely to buy such a game, and 20% are less likely.
+Young players are the least comfortable with AI in games. 27% of players aged 18-24 feel uncomfortable with AI, compared with 14% of those aged 25-34 and 13% of those aged 35-44.
+Young players are also more likely to walk away from a purchase: 34% of players aged 18-24 are less likely to buy a game with AI, compared with 22% of those aged 25-34 and 17% of those aged 35-44.
+❗️
+Bain & Company
+paints a different picture: 59% of teens ages 13 to 17 became more comfortable with AI in games than they were a year earlier. However, Bain & Company asked about changes in attitude over the year, not current comfort levels, and surveyed players across all platforms in eight countries.
+Source
+To receive new posts and support my work, consider becoming a free or paid subscriber. Paid subscribers have access to the GameDev Reports MCP & a set of additional features.

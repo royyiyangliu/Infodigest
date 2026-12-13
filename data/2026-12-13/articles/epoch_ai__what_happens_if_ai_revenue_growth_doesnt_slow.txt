@@ -1,0 +1,124 @@
+Source  : Epoch AI
+Title   : What happens if AI revenue growth doesn't slow?
+Date    : 2026-12-10 18:26 UTC
+Link    : https://epochai.substack.com/p/what-happens-if-ai-revenue-growth
+────────────────────────────────────────────────────────────
+
+This is a guest post by Joan Cabezas, an independent researcher working on benchmarks and investing in data and compute at
+Base10
+.
+Last year, Anthropic aimed to more than double its annualized revenue from
+$9 billion
+to at least
+$20 billion
+. That would have implied growing about 7–9% each month — a substantial (but normal) slowdown from its ~20% monthly growth rate in 2025.
+Prediction markets
+and
+the media
+thought the goal might be optimistic.
+Instead, Anthropic smashed past that to hit
+$81 billion
+in October 2026. Its average monthly growth rate increased to ~24%.
+Now, estimates for what Anthropic will hit next year are mostly in the
+$120 billion and $200 billion
+range, assuming a substantial slowdown of the monthly growth rate. But what if the trend continues next year as it continued this year? What revenues could we expect in that world?
+Here, we propose a speculative framework to answer that question. We model past revenue trends as periods of relatively steady growth, interrupted by temporary adoption surges. These surges may occur when capability improvements “unlock” a use case for production, with the first company to do so capturing a disproportionate share of the new demand. To better represent the entire frontier, we have combined annualized revenues from Anthropic and OpenAI for this model.
+We refer to these use-case-enabling-capabilities as “unlocks,” and we extrapolate this pattern to make educated guesses about three potential scenarios for revenue through 2027: (1) ~$500 billion if the historical baseline continues without another unlock; (2) ~$700 billion if the next unlock is similar to the previous ones; and (3) ~$1 trillion if the next surge is stronger.
+Furthermore, if revenue per unit of compute continues at the same rate it held through 2025, then our estimates indicate that the duo will have enough compute to sustain even the largest $1 trillion scenario.
+Revenue to date
+We estimate OpenAI and Anthropic reached roughly
+$120 billion in combined annualized revenue
+by September 2026: about $50 billion reported for OpenAI and an estimated $70 billion for Anthropic, consistent with
+its recent S-1 filing
+. Together, the two companies account for the vast majority of frontier-lab revenue we can meaningfully track: Google and Meta’s AI revenue is difficult to separate from their broader revenue streams.
+The pair’s revenue is roughly
+5.5× higher
+than the $22 billion it was a year ago. Since early 2024, the two labs have grown at approximately 13% per month,
+reaching 3.1× in 2024 and 4.7× in 2025
+. This includes two periods of unusually rapid growth separated by steadier periods that we call baselines. In those steadier periods, combined revenue grew at 9.9% per month through 2024, 11.1% from August to December 2025, and 10.8% from June to October 2026, which we round to a 10% baseline.
+Explaining the unlocks
+We observe two periods, in 2025 and 2026, when combined OpenAI and Anthropic revenue appears to have accelerated way beyond its ~10% monthly pace. We call these periods unlocks: improvements in AI capabilities that may have made new applications commercially useful, leading to several months of unusually rapid adoption and usage growth.
+One possible pattern is that the company first to get to this unlock captures a disproportionate share of the initial demand, as OpenAI did with chatbots in 2023 and Anthropic may have done with coding agents in 2025–26.
+Unlock #0: Chatbots
+ChatGPT was the original unlock: OpenAI’s annualized revenue grew about 30% a month between March and August 2023, from roughly $0.2 billion to $1 billion, then settled toward 10% a month. It has the same pattern as the two later surges, but we leave it out of our chart and estimates given that rapid growth after introducing a new product/category is not particularly informative of future growth rates.
+Unlock #1: Coding becomes economically useful
+The first surge begins around February 2025, alongside
+Claude 3.7 Sonnet
+and the first Claude Code preview. Coding is a plausible explanation. OpenAI’s growth rate increased from roughly 9–10% to ~13% monthly, while Anthropic accelerated faster to ~24%. Jointly, they reached about 15%.
+It seems plausible that Anthropic accelerated more partly because it was the first mover, and partly because it was starting from a smaller revenue base. OpenAI began from a much larger revenue base and still accounted for most of the increase in absolute dollars. Its reported revenue implies ~12% monthly growth during the first half of 2025, compared with the 9% in late 2024. Because this is very modest, and the data is too sparse, it’s hard to establish a distinct OpenAI growth peak. Anthropic’s acceleration is more clearly documented, suggesting it disproportionately drove the increase in combined growth rates. OpenAI also released several important products during this period, including o3-mini,
+Deep Research
+, and GPT-4o image generation, although their individual revenue contributions are difficult to isolate.
+After roughly five months, combined revenue growth returned toward 10–11% per month between August and December 2025.
+Unlock #2: Agents enter the enterprise
+The second surge begins around January 2026 and is considerably larger than the first, reaching 21% in combined monthly growth rate. It follows the
+release of Claude Opus 4.5
+and coincides with the rapid scaling of Claude Code and other agentic coding workflows.
+Unlike the first unlock, this second peak was primarily driven by Anthropic. From January 2026 to June 2026, Anthropic’s annualized revenue increased from roughly $9 billion to $56 billion, accounting for around 80% of the increase in combined OpenAI and Anthropic revenue. Anthropic was a similar size to OpenAI during this period, suggesting that future unlocks could be comparably large.
+Coding appears to have been an important factor, but the second peak coincides with a much broader enterprise expansion. Anthropic’s business subscriptions quadrupled between the start of the year and February. Between February and April, the number of customers
+spending over $1M
+annually doubled from 500 to more than 1,000.
+After roughly five months of unprecedented growth, Anthropic’s growth rate began returning to its baseline range.
+Possible future scenarios
+Based on this idea of relatively stable growth with intermittent unlocks, we laid out three possible future scenarios. All three follow from the premise that the growth rate could continue.
+The market expects a slowdown instead. Analysts expect Anthropic to book about
+$130
+billion of revenue during 2027 and OpenAI has told investors to expect about
+$105
+billion, roughly $235 billion combined. Our baseline implies almost $80 billion over that, with $310 billion booked during 2027, and the unlock scenarios considerably more.
+Market expectations have been too low before: Anthropic’s own best case for 2026 was a
+$26
+billion run-rate, and it passed $80 billion in October. Hence we think it is worth modeling what to expect if growth again fails to slow.
+Scenario 1: Baseline
+Our simplest scenario assumes no further unlocks. We extrapolate the baseline trend of 10% combined revenue growth per month from our October 2026 estimate of $131 billion to reach roughly $500 billion by December 2027.
+This baseline case implies existing capabilities continue to be adopted at a steady rate, but no new capability improvements produce another growth surge.
+Scenario 2: A similar unlock
+Our second scenario considers what happens if another unlock occurs in 2027. It averages the two surges so far: combined revenue grew about 15% per month during the first (February–June 2025) and about 21% per month during the second (January–May 2026), or roughly 18% between them. The scenario assumes another five months at that rate, followed by a return to the 10% baseline. Under this scenario, combined annualized revenue reaches approximately $700 billion by December 2027.
+Scenario 3: A larger unlock
+The second unlock was larger than the first. If this upward trend continues, the next unlock could produce ~25–26% monthly growth for five months before returning to baseline. This larger unlock would result in approximately $1 trillion in combined annualized revenue by December 2027.
+Capabilities in the next unlock
+Predicting which capability improvement might trigger the next wave of adoption is difficult, but several possibilities stand out.
+One of the most promising is fast, reliable computer use. We are beginning to see progress with the release of
+GPT-6.1 Terra
+, which could extend AI adoption well beyond coding into a much broader range of work.
+Another possibility is personal agents.
+OpenClaw
+offered an early glimpse of what an agent accessible 24/7 from your phone, with its own computer, can enable, and projects such as
+Instinct
+,
+Muse
+,
+Grokbot
+, and
+OpenAI Dot
+suggest that both frontier labs and newer entrants are pursuing this opportunity. If successful, personal agents could bring AI to a much wider consumer audience while substantially increasing usage among existing users.
+Robotics or recursive self-improvement (RSI) are both contenders as well. Both could have enormous economic outcomes, although how much they could influence revenue by 2027 is much less clear.
+Any of these developments could create a new demand explosion, but it’s uncertain which will come first or how quickly adoption will follow.
+Can infrastructure keep up through 2027?
+Will OpenAI and Anthropic have enough compute for these scenarios to be physically possible?
+If revenue per unit of compute stays flat, as it
+roughly did in 2025
+, compute has to grow as fast as revenue:
+We estimate the two labs’ compute can grow 4× per year: global compute stock has grown
+~2.5× per year
+since 2024, and the
+fraction of global compute
+going to OpenAI and Anthropic has grown about 1.5× per year, implying
+~4×
+in total.
+SemiAnalysis
+estimates that data centers outside China added about 25 GW of IT capacity in 2026 and will add 51 GW in 2027, with
+most of the US portion
+already under construction or financed. OpenAI and Anthropic together had
+about 3.3 GW
+at the end of 2025 and, by SemiAnalysis’s estimate,
+roughly 10 GW
+at the end of 2026.
+Thus, at 3-4× per year, supply covers the baseline (which needs 3.2×) and accounting for efficiency gains it should be close to the $700 billion average unlock scenario (4.2×). Only $1 trillion needs more compute or an increase in compute efficiency: at 5.7× per year, the labs would have to earn about 1.5× more revenue from each unit of compute. At the same time, Anthropic’s
+S-1
+implies that at most ~26% of its compute spending goes to serving paying customers, so raising that share to roughly 40% would close the gap without any additional capacity. Thus, all three scenarios would be physically possible.
+These scenarios aren’t guaranteed
+Our model indicates that if revenue continues growing near the ~10% monthly rate observed outside the two major surges, Anthropic and OpenAI’s combined annualized revenue will reach roughly $500 billion by December 2027. One additional five-month adoption surge raises it to roughly $700 billion to a trillion, depending on whether the next unlock continues to increase in intensity.
+We are not claiming the minimum expected is $500 billion; demand could slow, regulation could kick in, or open source could catch up. There is also not enough evidence to know whether these unlocks will repeat. We have observed only two, and Anthropic heavily influenced both. But the difference between the scenarios is significant: only a few months of faster adoption can roughly double the 2027 endpoint.
+We do not currently see an obvious compute constraint that would prevent this growth rate through 2027. Much of the infrastructure relevant to the next year’s growth is already financed or under construction.
+For now, the main uncertainty is therefore the revenue side: whether the historical ~10% monthly growth rate continues, goes down, or surges from another unlock.
+Thanks for reading! Subscribe for free to receive new posts.

@@ -1,0 +1,60 @@
+Source  : GameDev Report
+Title   : GameDiscoverCo: Top Games on Steam and Consoles in November 2026 | GameDev Reports is powered by Mellow
+Date    : 2026-12-08 17:10 UTC
+Link    : https://gamedevreports.substack.com/p/gamediscoverco-top-games-on-steam-7a3
+────────────────────────────────────────────────────────────
+
+Data from GameDiscoverCo Pro
+. The unit charts include both direct Steam sales and keys sold outside the platform. The revenue charts include only direct Steam sales, and all revenue is gross (before platform fees and taxes).
+Top 10 new Steam releases by copies sold
+There were almost no major AA or AAA releases in November: many big players chose not to launch at the same time as GTA VI. So the new release chart by copies sold is mostly cheap indie games.
+The leader of the month is Worst Class Ever, a school troublemaker sim by China’s Funcore Games. It sold 1.07 million copies. It is an asynchronous multiplayer game where student players go up against a teacher player.
+The only major new release in the chart is Football Manager 27 (530k copies sold). It launched nine days before GTA VI came out on consoles, and only 33% of FM 27 players on Steam own GTA V. Its peak CCU was 79k, just below Football Manager 26 (~85k).
+A word from our sponsor
+You found the right contractor, and they said yes. Now there’s a contract to draft, an NDA to sign, and a cross-border payment to set up. Mellow handles all of it in one flow — contracts with IP and NDA clauses, compliant payments, and every document in one place.
+See how it works →
+All the other games in the Top 10 are priced at $6.99 to $9.99 (excluding launch discounts). They are not necessarily short, though. Median playtime is 11.5 hours in Slotbound and 4.5 hours in Potato Please and No Asteroids.
+Autobattler Slotbound (377k copies sold) was made with AI coding assistants, and its pixel art is AI-generated too. No Asteroids (296k copies sold) was also made with AI.
+Zombies Aren’t Real sold 310k copies. The game is still in Early Access, and its main hook is that it takes place in real-world locations.
+Top 10 new Steam releases by revenue
+With no major releases, the Top 10 new releases by revenue is weaker than in previous months. Football Manager 27 earned $18.95 million, and every other game made less than $3.5 million.
+In November, only one new release cleared $10 million.
+In October
+, eight did.
+Korean MMO ArcheAge Chronicles is second ($3.28 million). For a game of this scale, that is a fairly weak result.
+Worst Class Ever is third ($3.12 million), and hardcore 2D survival sim Casualties: Unknown, priced at $23, is fourth (revenue of $2.84 million).
+Top 10 Steam games by revenue (all games)
+Counter-Strike 2 leads all Steam games by revenue ($107.77 million). After two months of decline, its revenue grew again, up from $72.67 million in October.
+Apex Legends is second ($72.02 million).
+Phantom Blade Zero ($65.77 million) is third by revenue. In its launch month, the game earned $119.87 million. According to GameDiscoverCo estimates, it has sold 3.6 million copies on Steam, with over 1 million keys sold outside the platform. Together with 2.2 million copies sold on PS5, total sales exceed 7 million copies.
+Dota 2 dropped to fourth place ($46.63 million). In October, it earned $94.46 million.
+Euro Truck Simulator 2 earned $36.55 million thanks to its Iceland DLC and strong bundle sales.
+Aion 2 earned $32.80 million in its second month. In total, the game has made $139 million in gross revenue on Steam.
+Call of Duty: Modern Warfare 4’s revenue fell more than threefold, to $30.5 million (#7). In its launch month, the game earned $98.38 million.
+Shooter Bodycam earned $26.37 million in November after a major update. In total, it has sold over 3.5 million copies on Steam, and its lifetime revenue is $88 million.
+October’s hit Probably Stolen - Cyberpunk Shopkeeper Sim earned $17.69 million in its second month (#10 overall).
+Top 11-30 on Steam by revenue
+Crime sandbox Rob Run was popular with streamers (at least until GTA VI came out). The game earned $12.79 million (#11).
+Crimson Desert ($11.81 million, #13) climbed the chart thanks to a DLC released in late October.
+MapleStory ($6.66 million, #20) climbed the chart thanks to a relaunch in the style of World of Warcraft Forever.
+There are almost no cheap $5-15 co-op games in this part of the chart. It is either $60 games with new DLC or F2P titles with deep monetization.
+Console Games sales
+According to GameDiscoverCo estimates, GTA VI sold 58.5 million copies in November, around $5 billion in gross revenue. PlayStation accounted for 45.5 million copies (77%), and Xbox for 13 million (23%).
+That is at least 50% more than GameDiscoverCo expected before launch. It means almost half of current-generation console owners bought the game. Exact numbers will come with Take-Two’s next earnings report.
+❗️According to Alinea Analytics, GTA VI sold 53 million copies in its first week, 75.7% of them on PS5 (
+digest
+).
+GameDiscoverCo plotted the Top 5 new PlayStation releases together with GTA VI on a linear scale to show how massive its sales are. The other games are simply not visible on the chart.
+Without GTA VI, November’s console releases were fairly weak. Co-op puzzle game Bombanana! sold 81k copies on PlayStation and 15k on Xbox. That is #1 on the chart (excluding GTA VI).
+Godzilla: Destroy All Monsters Melee Remastered, a remake of the 2002 game, sold 71k copies on PlayStation and 46k on Xbox. Including Steam and the eShop, total sales exceed 200k copies. This is a rare case of a non-AAA game selling as well, or better, on consoles than on Steam.
+DreamWorks Shrek 2 Remastered sold 55k copies on PlayStation, 25k on Xbox, and over 65k in the eShop.
+In the Western eShop, November’s biggest new release on Switch 2 is The Legend of Zelda: Ocarina of Time. According to GameDiscoverCo estimates, its sales are in the millions.
+❗️Nintendo itself reported that the Ocarina of Time remake sold 5.2 million copies in its first four days (
+digest
+).
+Twitch
+GTA VI was by far the most-watched game on Twitch in November with 223.24 million hours, even though it only came out mid-month. World of Warcraft (100.63 million hours), which is seeing renewed interest, and League of Legends (78.04 million hours) are next.
+Rob Run (27.62 million hours) made the Top 10 among all games.
+Among new releases, besides GTA VI and Rob Run, viral incremental games Potato Please (1.88 million hours) and Playrooms (1.44 million hours), as well as Trees Hate You (1.15 million hours), drew strong viewership.
+Source
+To receive new posts and support my work, consider becoming a free or paid subscriber. Paid subscribers have access to the GameDev Reports MCP & a set of additional features.

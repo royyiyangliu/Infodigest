@@ -1,0 +1,14 @@
+Source  : GameDev Report
+Title   : GameDev Reports Premium (30.11.26 - 06.12.26) - Steam is rethinking Steam Next Fest
+Date    : 2026-12-06 10:30 UTC
+Link    : https://gamedevreports.substack.com/p/gamedev-reports-premium-301126-061226
+────────────────────────────────────────────────────────────
+
+Hey! This has been a busy release week! We released Hela: Of Mice and Magic, which was developed by an amazing team at Windup Games. It’s a co-op (up to 4 players) cozy adventure set in the marvelous Nordic setting. You should try it!
+Steam is rethinking Steam Next Fest
+Valve
+canceled February's Steam Next Fest
+. The official reason is a "substantial increase in games and their associated content," which slowed down reviews, plus "a significant influx" of new Steam Direct sign-ups. Valve is hiring more reviewers and aims to bring the festival back in June. Developers registered for February are automatically deregistered, and if they release before June, they can't take part in that one either.
+I think this is not just about solving the Steam Next Fest issue. I believe Valve is thinking about the “post-AI” game submissions process, and discoverability on the platform in general.
+Back in October, How To Market A Game found that Next Fest demos reached 51.7% of the year's Steam releases in 2026, vs. 33.6% in 2024.
+Read more

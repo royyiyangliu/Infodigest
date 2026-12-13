@@ -1,0 +1,219 @@
+Source  : GameDev Report
+Title   : Weekly Gaming Reports Recap: December 7 - December 11 (2026)
+Date    : 2026-12-11 18:40 UTC
+Link    : https://gamedevreports.substack.com/p/weekly-gaming-reports-recap-december-430
+────────────────────────────────────────────────────────────
+
+Reports of the week:
+Amir Satvat: Open Roles in the Gaming Industry Rose to 18,000 in 2026
+AppMagic: Top Mobile Games by Revenue and Downloads in November 2026
+GameDiscoverCo: Top Games on Steam and Consoles in November 2026
+Bryter: How PC and Console Gamers Feel About AI in Games in 2026
+Rokky: How Players Buy PC Games on Steam and Beyond in 2026
+Niko Partners: Asia and MENA Gaming Markets in 2026
+InvestGame: Asia's Share of Large Gaming M&A Deals Doubled in 2026
+Thanks for reading! Subscribe to receive gaming market updates daily. You can support the newsletter by becoming a paid subscriber too (comes with benefits!)
+Amir Satvat: Open Roles in the Gaming Industry Rose to 18,000 in 2026
+Amir Satvat
+founded ASGC
+, a free project that helps people in the gaming industry find work. As part of the project, Amir tracks job openings across the industry every day. He published the results on LinkedIn.
+According to Amir’s data, in November 2026, the gaming industry had an average of 18,000 open roles at any given time. In March 2025, there were 15,000 such roles, and in August 2024, 14,000.
+❗️This is the average number of open roles over the trailing 12 months. Actual hiring over a year is usually higher because roles close and new ones open in their place throughout the year.
+A word from our sponsor
+The right artist for your game rarely lives down the street. Mellow takes distance out of the equation: contracts with IP and NDA clauses, cross-border compliance, and payments, all in one flow. Hire for talent, not for location.
+See how it works →
+Amir believes that in 2026, hiring in the industry will slightly outpace layoffs for the third year in a row. According to ASGC’s latest forecast (November 23), 14,259 people will lose their jobs this year.
+From August 2024 to November 2026, China’s share of open roles doubled, from 15% to 30%.
+The APAC region now accounts for 47% of open roles worldwide. In March 2025, it was 41%, and in August 2024, 31%.
+North America excluding California also grew its share, from 10% to 15%. The most new roles appeared in Quebec, British Columbia, Washington State, New York, and Ontario.
+California’s share, however, fell from 14% to 10%. Overall, North America now accounts for 25% of open roles. That's slightly more than in March 2025 (22%).
+Europe’s share declined slightly, from 24% to 21%. However, the total number of roles grew, so Europe has more openings in absolute terms: ~3,800 vs. ~3,400 in August 2024.
+The MENA countries’ share of open roles shrank from 5% to 2%. Latin America still accounts for 1%.
+The share of remote roles dropped the most: from 15% to 4%. The study only counts fully remote roles not tied to any country or region.
+Source
+AppMagic: Top Mobile Games by Revenue and Downloads in November 2026
+AppMagic’s revenue figures are net of store commission and taxes. Revenue from Android stores in China is not included.
+❗️AppMagic has updated its October estimates. For example, Roblox now has $94.3 million in October revenue instead of $92.2 million, and Free Fire has 25 million downloads instead of 21.4 million in the
+previous report
+. All comparisons below use the updated figures.
+Revenue
+Roblox climbed to first place with $77.3 million in revenue (-18% MoM). No game earned more than $100 million in November. The last time that happened was in June 2026 (Honor of Kings, $90.7 million). And the leader’s revenue hasn’t dropped below $80 million since at least mid-2024.
+❗️According to AppMagic, players spent $3.2 billion on the App Store and Google Play in November (-9% MoM, -18% YoY).
+PocketGamer.biz
+notes that this was mobile’s worst month since November 2019.
+Honor of Kings earned $63.2 million in November versus $104.4 million in October (-39%) and dropped from first to fourth place. Almost the entire decline came from China, where the game’s revenue fell from $102.5 million to $61 million. This was the project’s worst month of 2026.
+A word from our sponsor
+If a contractor drew it, the answer depends on the contract — and without one, it might not be you. Mellow contracts cover IP rights and NDAs from day one, so every asset belongs to your studio and your project stays confidential. Payments and compliance run in the same flow.
+See how it works →
+MONOPOLY GO! earned $73 million (-2% MoM) and climbed to second place. Gossip Harbor earned $70.4 million (-5% MoM) and ranked 3rd.
+Pokémon GO earned $50 million in November (+110% MoM) and jumped eight spots, from 15th to 7th place. The project almost returned to its September revenue level ($51.9 million). The global GO Wild Area event took place on November 14-15, and November 14 was the game’s best revenue day of the month.
+Delta Force earned $35.4 million (+51% MoM) and returned to the top 15, landing in 11th place. October was the game’s weakest month of 2026, and the new Aurora season, with a Phantom Blade Zero collaboration, launched on November 10.
+The month’s biggest climber in the revenue top 15 is Honkai: Star Rail. The game earned $26.3 million in November, 3.2 times more than in October ($8.2 million). The project climbed 51 spots to 15th place. Version 4.7, with the new character Aha, came out on November 11, and November became the game’s second-best month of 2026 in revenue.
+Both Century Games projects declined in November. Whiteout Survival earned $47.7 million (-9% MoM) and ranked 8th; Kingshot earned $39.2 million (-12% MoM) and ranked 9th.
+Downloads
+Free Fire stayed in first place for the fifth month in a row with 33.3 million downloads in November. Its downloads have grown for three consecutive months. Block Blast! is second with 23.2 million installs, and Roblox is third (21.3 million).
+PUBG MOBILE FLASH, a lightweight PUBG Mobile client, launched on November 13. It was downloaded 11.3 million times in November. AppMagic combines FLASH with PUBG Mobile’s international versions: together, they have 16.4 million downloads and rank 4th.
+Sheru Bhai Life Simulator Game by Skorax is the only new entry in the top 15. It is a GTA-like game for Indian audiences. The game launched in mid-November and reached 10.1 million downloads by the end of the month, mostly in India and Pakistan.
+Fortnite took 14th place in November with 8.7 million downloads (+195% MoM), including 5.6 million on iOS. That is the game’s best month since May, when it returned to the App Store worldwide. Fortnite’s mobile revenue also reached $7.1 million, its highest since returning to the stores.
+Meowdoku dropped from 4th to 7th place (12 million downloads, -30% MoM), while Rotate Rings, one of October’s breakouts, was downloaded 6.5 million times in November (-48% MoM) and fell to 31st place.
+Source
+GameDiscoverCo: Top Games on Steam and Consoles in November 2026
+Data from GameDiscoverCo Pro
+. The unit charts include both direct Steam sales and keys sold outside the platform. The revenue charts include only direct Steam sales, and all revenue is gross (before platform fees and taxes).
+Top 10 new Steam releases by copies sold
+There were almost no major AA or AAA releases in November: many big players chose not to launch at the same time as GTA VI. So the new release chart by copies sold is mostly cheap indie games.
+The leader of the month is Worst Class Ever, a school troublemaker sim by China’s Funcore Games. It sold 1.07 million copies. It is an asynchronous multiplayer game where student players go up against a teacher player.
+The only major new release in the chart is Football Manager 27 (530k copies sold). It launched nine days before GTA VI came out on consoles, and only 33% of FM 27 players on Steam own GTA V. Its peak CCU was 79k, just below Football Manager 26 (~85k).
+A word from our sponsor
+You found the right contractor, and they said yes. Now there’s a contract to draft, an NDA to sign, and a cross-border payment to set up. Mellow handles all of it in one flow — contracts with IP and NDA clauses, compliant payments, and every document in one place.
+See how it works →
+All the other games in the Top 10 are priced at $6.99 to $9.99 (excluding launch discounts). They are not necessarily short, though. Median playtime is 11.5 hours in Slotbound and 4.5 hours in Potato Please and No Asteroids.
+Autobattler Slotbound (377k copies sold) was made with AI coding assistants, and its pixel art is AI-generated too. No Asteroids (296k copies sold) was also made with AI.
+Zombies Aren’t Real sold 310k copies. The game is still in Early Access, and its main hook is that it takes place in real-world locations.
+Top 10 new Steam releases by revenue
+With no major releases, the Top 10 new releases by revenue is weaker than in previous months. Football Manager 27 earned $18.95 million, and every other game made less than $3.5 million.
+In November, only one new release cleared $10 million.
+In October
+, eight did.
+Korean MMO ArcheAge Chronicles is second ($3.28 million). For a game of this scale, that is a fairly weak result.
+Worst Class Ever is third ($3.12 million), and hardcore 2D survival sim Casualties: Unknown, priced at $23, is fourth (revenue of $2.84 million).
+Top 10 Steam games by revenue (all games)
+Counter-Strike 2 leads all Steam games by revenue ($107.77 million). After two months of decline, its revenue grew again, up from $72.67 million in October.
+Apex Legends is second ($72.02 million).
+Phantom Blade Zero ($65.77 million) is third by revenue. In its launch month, the game earned $119.87 million. According to GameDiscoverCo estimates, it has sold 3.6 million copies on Steam, with over 1 million keys sold outside the platform. Together with 2.2 million copies sold on PS5, total sales exceed 7 million copies.
+Dota 2 dropped to fourth place ($46.63 million). In October, it earned $94.46 million.
+Euro Truck Simulator 2 earned $36.55 million thanks to its Iceland DLC and strong bundle sales.
+Aion 2 earned $32.80 million in its second month. In total, the game has made $139 million in gross revenue on Steam.
+Call of Duty: Modern Warfare 4’s revenue fell more than threefold, to $30.5 million (#7). In its launch month, the game earned $98.38 million.
+Shooter Bodycam earned $26.37 million in November after a major update. In total, it has sold over 3.5 million copies on Steam, and its lifetime revenue is $88 million.
+October’s hit Probably Stolen - Cyberpunk Shopkeeper Sim earned $17.69 million in its second month (#10 overall).
+Top 11-30 on Steam by revenue
+Crime sandbox Rob Run was popular with streamers (at least until GTA VI came out). The game earned $12.79 million (#11).
+Crimson Desert ($11.81 million, #13) climbed the chart thanks to a DLC released in late October.
+MapleStory ($6.66 million, #20) climbed the chart thanks to a relaunch in the style of World of Warcraft Forever.
+There are almost no cheap $5-15 co-op games in this part of the chart. It is either $60 games with new DLC or F2P titles with deep monetization.
+Console Games sales
+According to GameDiscoverCo estimates, GTA VI sold 58.5 million copies in November, around $5 billion in gross revenue. PlayStation accounted for 45.5 million copies (77%), and Xbox for 13 million (23%).
+That is at least 50% more than GameDiscoverCo expected before launch. It means almost half of current-generation console owners bought the game. Exact numbers will come with Take-Two’s next earnings report.
+❗️According to Alinea Analytics, GTA VI sold 53 million copies in its first week, 75.7% of them on PS5 (
+digest
+).
+GameDiscoverCo plotted the Top 5 new PlayStation releases together with GTA VI on a linear scale to show how massive its sales are. The other games are simply not visible on the chart.
+Without GTA VI, November’s console releases were fairly weak. Co-op puzzle game Bombanana! sold 81k copies on PlayStation and 15k on Xbox. That is #1 on the chart (excluding GTA VI).
+Godzilla: Destroy All Monsters Melee Remastered, a remake of the 2002 game, sold 71k copies on PlayStation and 46k on Xbox. Including Steam and the eShop, total sales exceed 200k copies. This is a rare case of a non-AAA game selling as well, or better, on consoles than on Steam.
+DreamWorks Shrek 2 Remastered sold 55k copies on PlayStation, 25k on Xbox, and over 65k in the eShop.
+In the Western eShop, November’s biggest new release on Switch 2 is The Legend of Zelda: Ocarina of Time. According to GameDiscoverCo estimates, its sales are in the millions.
+❗️Nintendo itself reported that the Ocarina of Time remake sold 5.2 million copies in its first four days (
+digest
+).
+Twitch
+GTA VI was by far the most-watched game on Twitch in November with 223.24 million hours, even though it only came out mid-month. World of Warcraft (100.63 million hours), which is seeing renewed interest, and League of Legends (78.04 million hours) are next.
+Rob Run (27.62 million hours) made the Top 10 among all games.
+Among new releases, besides GTA VI and Rob Run, viral incremental games Potato Please (1.88 million hours) and Playrooms (1.44 million hours), as well as Trees Hate You (1.15 million hours), drew strong viewership.
+Source
+Bryter: How PC and Console Gamers Feel About AI in Games in 2026
+Bryter surveyed 1,500 PC and console gamers in the US, the UK, and Germany.
+70% of players are comfortable with AI being used in games.
+A word from our sponsor
+The right artist for your game rarely lives down the street. Mellow takes distance out of the equation: contracts with IP and NDA clauses, cross-border compliance, and payments, all in one flow. Hire for talent, not for location.
+See how it works →
+Players’ top 3 acceptable uses of AI are QA and bug detection (55%), anti-cheat and security (47%), and NPC behavior and dialogue (33%).
+Players are least willing to see AI in marketing materials (4%) and in character voice generation (9%). Bryter explains that people want an honest depiction of the game before they buy it.
+70% of players say it is extremely or very important for developers to disclose AI use.
+Women gamers care about this more than men: 43% of women and 36% of men said it is “extremely important.”
+❗️That said, big projects may be wary of disclosing AI use. According to
+Chris Zukowski
+, only 8% of the top 25 demos at the October 2026 Steam Next Fest disclosed AI use, compared with 34.6% of all festival participants.
+For 47% of players, AI-generated content in a game makes no difference to their purchase decision. 33% are more likely to buy such a game, and 20% are less likely.
+Young players are the least comfortable with AI in games. 27% of players aged 18-24 feel uncomfortable with AI, compared with 14% of those aged 25-34 and 13% of those aged 35-44.
+Young players are also more likely to walk away from a purchase: 34% of players aged 18-24 are less likely to buy a game with AI, compared with 22% of those aged 25-34 and 17% of those aged 35-44.
+❗️
+Bain & Company
+paints a different picture: 59% of teens ages 13 to 17 became more comfortable with AI in games than they were a year earlier. However, Bain & Company asked about changes in attitude over the year, not current comfort levels, and surveyed players across all platforms in eight countries.
+Source
+Rokky: How Players Buy PC Games on Steam and Beyond in 2026
+Rokky (a PC game key distribution platform) and Sapio Research surveyed 1,500 PC players in the US and the UK (750 people in each country) in October 2026. Only those who had played or bought a game on Steam in the past month were included.
+55% of respondents are men, and 44% are women. A third of respondents (33%) are aged 30-39, and another 21% are aged 40-49. 41% of players buy 2-5 games a year, and 21% buy 6-10 games.
+A word from our sponsor
+If a contractor drew it, the answer depends on the contract — and without one, it might not be you. Mellow contracts cover IP rights and NDAs from day one, so every asset belongs to your studio and your project stays confidential. Payments and compliance run in the same flow.
+See how it works →
+Where Players Buy Games
+Over the past year, 79% of respondents bought games directly on Steam. 40% of players bought Steam game keys from licensed stores like Humble, Fanatical, and Green Man Gaming, and 39% from resellers and marketplaces (G2A.COM, Eneba, Kinguin, etc.). 33% bought from publisher and platform stores (Epic Games Store, Microsoft Store, EA Store, etc.).
+69% of players bought Steam games outside the platform over the past year. 31% bought only on Steam.
+At the same time, 21% of players in the sample didn’t buy a single game on Steam itself over the year. Almost all of them (93%) bought at least one game at full price during that time.
+❗️The numbers in the
+Newzoo & G2A.COM survey
+are noticeably lower: 14% of players bought something on marketplaces over the year, and 9% from resellers. Rokky itself attributes the difference to Newzoo also surveying console players, who have their own closed storefronts. The difference may also be due to Rokky surveying only active Steam players in the US and the UK, while Newzoo’s sample covers six countries, including Poland, Brazil, and Saudi Arabia.
+56% of respondents paid for PC Game Pass over the past year, 48% bought game bundles, and 23% subscribed to Humble Choice. 27% of players bought none of the above.
+The main reason to buy Steam games elsewhere is a lower price (56%). Store rewards and loyalty points are second (44%), and bundles are third (38%).
+94% of those who buy outside Steam check the game’s price on Steam first, and only then decide where to buy it.
+35% of off-Steam buyers get cheaper keys from other regions. 38% have used a VPN at least once to buy a key or a subscription from another region.
+Those who buy only on Steam most often cite convenience (57%). Second is the fear of scams, losing money, or buying fake keys (45%). And 25% simply don’t know that Steam game keys can be bought anywhere else.
+Only 42% of respondents know that buying Steam keys on third-party sites doesn’t break Steam’s rules (22% think it does, and 36% are unsure). Only 52% of those who buy outside Steam know this.
+44% of players say it matters to them where they buy a game if it was made by a solo developer. For games from large studios, the figure is slightly lower (36%).
+A lower price could get Steam-only buyers to purchase on a third-party platform (48%). Rewards points would motivate 22% of these players, and the ability to sell, trade, or give away keys would motivate 16%. And 28% say they won’t buy a Steam game outside Steam under any circumstances.
+How Players See Steam
+61% of players think Steam has a monopoly on the market, and another 26% are neutral or unsure. Those who buy games outside the platform call Steam a monopoly more often (67%) than those who buy only on Steam (47%).
+At the same time, players who consider Steam a monopoly view it more favorably than those who disagree: 77% of them feel positive about the platform overall. That said, 56% of them feel negative about Steam’s 30% cut.
+Overall, 74% of players feel positive about Steam as a platform, and only 5% feel negative. Of the individual aspects, players rate the quality of Steam sales the highest (69.7% positive).
+Opinions are split on games being tied to Steam (47% positive, 20% negative), the full price of games not on sale (39% positive, 25% negative), and the 30% cut from developers (38% positive, 28% negative). Roughly a third of players are neutral on all of these points.
+Those who buy only on Steam were the platform’s least engaged customers. On average, they buy 4-5 full-price games a year, while other players buy 8.
+According to Rokky, those who buy outside Steam account for roughly three-quarters of monthly spending in the sample. They also make up 69% of respondents.
+Among Steam-only buyers, only 20% feel positive about the 30% cut (34% negative), and 24% about the full price of games (28% negative). Almost half of these players are neutral.
+Prices and Discounts
+If a player wants to play a game that isn’t discounted on Steam, the most common move is simply to wait for a sale (29%). 18% would buy the game from another store or a third-party site, and 16% would buy it at full price on Steam.
+49% of players buy games at full price less often than a year ago. Only 17% buy more, and for 34%, nothing has changed.
+93% of respondents played at least one F2P game in the past month. Rokky sees no link between playing F2P titles and buying fewer full-price games. Its main hypothesis is that rising living costs are why people buy fewer games.
+Source
+Niko Partners: Asia and MENA Gaming Markets in 2026
+Niko Partners updated its market model following H1'26 results. The company tracks 13 countries: China, Japan, and South Korea (East Asia); India; six Southeast Asian countries (SEA-6: Indonesia, Malaysia, the Philippines, Singapore, Thailand, and Vietnam); and three MENA countries (MENA-3: Egypt, Saudi Arabia, and the UAE). Revenue covers player spending on PC, mobile, and console games, excluding advertising, real-money gaming, and hardware. Players are people who have played for at least 60 minutes in the past 30 days. Among other sources, the forecast draws on a survey of more than 11,000 players.
+Market
+In 2026, players in Asia and MENA will spend $92.8 billion on games (+4.5% YoY). In June, Niko Partners expected $91.8 billion and 3.4% growth.
+A word from our sponsor
+You found the right contractor, and they said yes. Now there’s a contract to draft, an NDA to sign, and a cross-border payment to set up. Mellow handles all of it in one flow — contracts with IP and NDA clauses, compliant payments, and every document in one place.
+See how it works →
+By 2030, analysts estimate the region’s revenue will grow to $105.5 billion. In the June 2026 model, the estimate was lower: $103.6 billion.
+The number of players will reach 1.76 billion in 2026 (+3.4% YoY). By 2030, it will reach 2 billion.
+Niko Partners estimates that global player spending on games will exceed $200 billion for the first time in 2026. The 13 markets the company tracks will account for 46.4% of global revenue.
+Asia and MENA have more than 345 million paying players, roughly one in five players in these regions. Niko Partners notes that revenue in mature markets relies mostly on existing payers. Emerging markets, meanwhile, still have plenty of room to convert new players into payers.
+In 2026, China will account for 59.5% of the covered regions’ revenue, and Japan and South Korea for another 30.7%. By 2030, the three countries will earn a combined $94.4 billion, or 89.4% of total revenue.
+By player count in 2026, China ranks first (41.9%), India second (31.2%), and Southeast Asia third (17%).
+Countries and Regions
+The China forecast was raised. Niko Partners attributes the faster growth in 2026 to strong results from existing games and a stronger yuan. The country’s market is now expected to exceed $60 billion as early as 2029, with a CAGR of 3.9% through 2030.
+The 2026 forecast for South Korea was raised on an improved economic outlook. Japan’s, on the other hand, was trimmed slightly: players in the country are spending less on mobile games. East Asia’s CAGR through 2030 is 2.3% (2.5% in June).
+India remains the fastest-growing market: its revenue CAGR through 2030 is 10.4%, and its player CAGR is 6.7%. The country will gain almost 150 million new gamers over five years.
+Southeast Asia’s forecast was cut the most: its revenue CAGR is now 3.3%, vs. 4.8% in the June model. Thailand, Indonesia, and the Philippines will grow the fastest in the region in 2026. That said, the updated forecast expects revenue declines in the Philippines and Singapore.
+MENA-3 is the second-fastest-growing region by revenue after India, with a CAGR of 5.6% through 2030.
+The region is expected to lead in ARPU growth at least through 2030, followed by India. By 2030, ARPU in MENA-3 should reach $36, almost $10 more than in 2025.
+Trends
+PC game revenue in the regions is growing faster and faster. Niko Partners projects the PC segment will outpace mobile in growth through 2030. Key drivers include major premium releases (including GTA VI on PC in 2027), steady spending in evergreen titles, and cross-platform games, where players increasingly pay via PC.
+The console segment remains relatively small, but 2026 turned out very well. The analysts attribute this to the GTA VI launch and strong Nintendo Switch 2 sales, despite price increases. Going forward, Niko Partners expects next-gen consoles and more AAA and live-service console games to support growth.
+New growth opportunities are emerging beyond the traditional audience. Niko Partners notes that localization, more inclusive content, and genre blending are helping. Revenue is growing from female gamers and from audience segments few companies used to target.
+Publishers are increasingly building direct relationships with players: taking payments outside the usual storefronts and building communities around games for out-of-game monetization. According to the analysts, this improves margins, diversifies revenue, and increases LTV. Niko Partners calls it a structural shift in how publishers monetize IP and players.
+Game companies in Asia and MENA are investing heavily in generative AI, both to speed up development and for the games themselves. UGC tools are one area that could be monetized. Players worldwide have mixed feelings about AI, but attitudes in Asia and MENA are more positive.
+Rising memory and component prices are hurting the affordability of gaming hardware. This could slow sales of next-gen consoles and GPUs, with players putting off purchases and upgrades. But according to Niko Partners, it won’t significantly affect spending on games and services.
+The macroeconomic situation remains difficult: currency fluctuations, inflation, and geopolitics, including the 2026 conflict around Iran. Some markets were hurt, but overall regional growth wasn’t significantly affected.
+Governments are increasingly introducing restrictions for children and teenagers on social media and in games, including age verification. In Egypt, for example, Roblox was banned completely. But demand for games remains stable, and players find ways around the restrictions.
+Niko Partners’ main thesis: the Asian and MENA markets are not uniform. Each market has its own drivers across platforms, genres, and monetization, as well as its own set of challenges. So no single universal strategy works for all of them.
+Source
+InvestGame: Asia's Share of Large Gaming M&A Deals Doubled in 2026
+InvestGame counts control acquisitions of gaming companies valued at $100 million or more. From January 1, 2023, to November 18, 2026, 39 such deals were announced.
+Large deals
+In 2025, 8 control acquisitions of gaming companies valued at $100 million or more were announced. In 2026, there have already been 19; the largest is the $55 billion acquisition of EA.
+Asian companies accounted for more than half of large deals in 2026 (53%). A year earlier, their share was half that, at 25%.
+A word from our sponsor
+The right artist for your game rarely lives down the street. Mellow takes distance out of the equation: contracts with IP and NDA clauses, cross-border compliance, and payments, all in one flow. Hire for talent, not for location.
+See how it works →
+European companies accounted for 35% of large deals in 2026, and North American companies for 12%. In 2025, by contrast, half of these deals were made in North America.
+In 2023 and 2024, Asian companies’ share was even lower. In 2024, Israeli companies (SuperPlay and Plarium) accounted for a quarter of large deals.
+❗For context, this year’s large Asian deals include Savvy Games Group’s
+acquisition of Moonton
+(Mobile Legends: Bang Bang) for about $6 billion and Alibaba’s
+sale of Lingxi Games
+to Trustar Capital for more than $1.5 billion.
+Strategic buyers’ deals
+In the second part, InvestGame looks at 68 deals of any size (both control acquisitions and minority stakes) that 20 strategic buyers announced from January 1, 2025, to November 18, 2026. PIF and Tencent are the most active.
+Asian companies accounted for almost half of these deals (31 of 68). South Korea had the most (11), followed by China and Japan (7 each).
+Outside Asia, the US leads with 9 deals. In Europe, Sweden, the UK, and Germany had the most (5 deals each).
+InvestGame notes that some of the companies with the biggest cash piles, including NetEase, haven’t made a large deal since early 2025.
+Source
