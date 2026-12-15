@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-15T23:32:31.247214+00:00",
+  "stats": {
+    "tweets": 8,
+    "podcasts": 1,
+    "articles": 0
+  },
+  "tweets": [
+    {
+      "author": "Aaron Levie",
+      "handle": "levie",
+      "summary_zh": "Box 首席执行官 Aaron Levie 认为，未来任何数字化产出（软件、研究、洞察、网络安全决策、娱乐、制造设计等）的处理与生产效率都将被 AI 加速至少 **100 倍**，因此企业的护城河不能再仅仅是其数字化产出本身。长期来看，真正的护城河是那些无法以同等速度被加速的东西：物理定律约束、用户/客户网络效应、客户信任、大规模数据积累、深度的监管与知识产权壁垒，以及模型难以捕获的、基于客户反馈闭环的独特专业知识。他承认这些护城河的强度会随时间减弱，但仍是比其他选择更稳妥的押注，关键在于找准要打磨的方向。"
+    },
+    {
+      "author": "Josh Woodward",
+      "handle": "joshwoodward",
+      "summary_zh": "Google 副总裁、Gemini 应用及 Google Labs 负责人 Josh Woodward 宣布新版 Gemini agent 正式发布：它是一个连续的单一对话线程，像给可信助理发短信一样处理快速问答和后台事务，**免费**，今日起在美国、加拿大、澳大利亚和韩国陆续上线。他透露内部和受信测试者已使用一段时间，上周临时关闭时用户纷纷抱怨要求恢复，被视为跨过了关键门槛。普通聊天模式保留，用于写作、编程与深度工作，且内部正在测试与新 agent 架构对齐的升级版聊天 harness。"
+    },
+    {
+      "author": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "summary_zh": "OpenAI Codex 负责人 Thibault Sottiaux 宣布一项新功能发布：首先面向所有 Pro 及 Business 100 套餐开放，假期期间会向 Plus 用户提供部分额度，并坦言该功能\"相当耗费算力\"；先上线 MacOS，Windows 随后跟进。他还以\"48 天后\"的引用推文调侃外界此前的质疑，暗示团队确实在这段时间内全力冲刺交付。"
+    },
+    {
+      "author": "Peter Yang",
+      "handle": "petergyang",
+      "summary_zh": "产品类内容创作者 Peter Yang 实测新的电脑操控（computer use）agent \"Skydive\"打星际争霸 2：能赢简单、或许中等难度的电脑，但会输给困难难度，擅长宏观运营、拙于微操，他调侃也许需要升级到 **500** 档套餐才能用上 \"fast mode\"。他认为 Skydive 电脑操控提速的关键在于能理解视频与音频的模型，据他所知 OpenAI 和 Gemini 现已都具备这一能力；同时他也肯定 @FarzaTV 与 @heyclicky 在 **6 个月前**就率先探索了这一方向。"
+    },
+    {
+      "author": "Swyx",
+      "handle": "swyx",
+      "summary_zh": "Latent Space 播客主持人、AI Engineer 大会创始人 swyx（Shawn Wang）在引用推文中指出，仅 **6 个月前**，电脑操控（computer use）还被普遍认为\"太慢\"、需要全新训练范式才能解决，暗示如今的进展已远超当时预期。他还提到相关产品的变化并非简单切换，不同方案各有所长。"
+    },
+    {
+      "author": "Guillermo Rauch",
+      "handle": "rauchg",
+      "summary_zh": "Vercel 首席执行官 Guillermo Rauch 宣布其所称\"最好的 agent 界面\" @bot 现已获得 Vercel 部署基础设施的支持。他声称一组 @bot agent 如今可以构建并运营任何类型、任何规模的端到端线上业务，从一位访客扩展到数十亿用户。"
+    },
+    {
+      "author": "Alex Albert",
+      "handle": "alexalbert__",
+      "summary_zh": "Anthropic Claude 关系负责人 Alex Albert 认为，能\"看着你工作、实时语音指导你构建任何东西\"的 AI（像钢铁侠托尼·斯塔克那样）正在成为现实。他预测很快人们会习惯架起摄像头，从焊接到高尔夫挥杆，在任何事情上都获得实时 AI 指导。"
+    },
+    {
+      "author": "Matt Turck",
+      "handle": "mattturck",
+      "summary_zh": "FirstMark Capital 合伙人 Matt Turck 观察到，薪酬谈判中候选人如今明显会让 AI\"写一封列出 offer 中所有应争取条款的邮件\"，导致条款和薪资金额双双通胀，他自嘲\"资本可以随意压榨信息不对称的劳动者的日子更好玩\"。他还祝贺 ClickHouse 团队，称其业务在规模化后仍持续加速和复利增长。"
+    }
+  ],
+  "podcasts": [
+    {
+      "source": "Unsupervised Learning",
+      "title": "Ep 99: What’s Next for AI Training Data: Synthetic Data, RL &amp; Owning Your Model",
+      "date": "2026-12-14 13:55 UTC",
+      "duration": "",
+      "link": "https://www.youtube.com/watch?v=dL4GstJ-s-Y",
+      "summary_zh": "Redpoint 投资人 Jacob Efron 对话刚晋升独角兽的 DatologyAI 创始人 Ari Morcos（前 Meta、Google DeepMind 研究员），主题是 AI 训练数据的下一步。\n\n**核心判断：数据墙被高估。** Ari 认为 Ilya \"预训练已死\"的判断这次错了。原因一是忽视了合成数据。原因二是\"公共互联网已被用尽\"这一前提不成立：多个基于 Common Crawl 过滤的公开数据集训练出的模型性能相近，但各自选中的数据几乎没有重叠，说明大量有用数据被过度过滤了。他用榨橙子作比喻：手榨之后的橙子放进榨汁机，还能再榨出**3 倍**的汁。何况全球绝大多数数据是躺在企业服务器上的私有数据。\n\n**合成数据：**做对了才有效。\"生成器驱动\"方式（让大模型凭空生成数据）本质上是变相蒸馏，学生无法超过老师，还会出现模式坍塌。Datology 押注\"改写\"（rephrasing）：把高质量的真实数据改写成多种格式，比如把一篇并购新闻改成阅读理解题或播客对话。信息来自原始数据而不是模型，所以可以用便宜的小模型来改写，训练出的模型还能超过改写模型本身。最大的坑是对错误的数据做增强：随机挑数据做合成，效果中性甚至有害。\n\n**RL 环境：**关键看两点。一是难度要落在\"金发姑娘区间\"，全得零分或全得满分都浪费算力。二是能否被模型\"作弊\"（reward hacking）。他举 Harvey 的 legal benchmark 为例，靠简单的格式技巧就能拿分。\n\n**效率数据：**Datology 的文本数据比最好的公开数据集算力效率高**6-20 倍**，VLM 数据高**100 倍以上**。自主研究 agent DataSmith 发现的数据配方，token 效率比最佳替代方案高出**数百倍**，并且发现\"加数学数据最能提升编程能力\"。\n\n**企业自有模型：**在同等成本下，专用模型总能胜过通用模型。企业通常在调用闭源 API 跑通业务、看到 token 账单之后，才开始考虑自训模型。他预计多数公司有**3-10 个**关键任务值得用专用模型，大型金融机构会有数十到数百个，最多低千级。他认为到 **2027 年底前**，企业几乎不需要自己的 AI 人才就能训练模型。更深层的理由是控制权：前沿实验室会与客户竞争、涨价，甚至在推理资源紧张时断供。\n\n**行业观点：**数据标注供应商每半年就要转型一次（从 SFT 数据转到 RL 环境和评测），这门生意\"有时间期限\"，实验室会把这类工作收回内部。Palo Alto 收购 Applied Compute 印证了\"模型所有权\"的叙事。他看好 Google 新一代 Gemini 和 Meta 的进展（\"别跟小扎对赌\"）。\n\n**新场景：**量化基金 HRT 既是客户也是投资方。Datology 能训练出知识截止时间严格（如 2019 年）的模型，用于回测，避免未来数据泄露。"
+    }
+  ],
+  "articles": []
+}
