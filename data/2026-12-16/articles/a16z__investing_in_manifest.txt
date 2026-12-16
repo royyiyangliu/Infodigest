@@ -1,0 +1,25 @@
+Source  : a16z
+Title   : Investing in Manifest
+Date    : 2026-12-15 17:50 UTC
+Link    : https://www.a16z.news/p/investing-in-manifest
+────────────────────────────────────────────────────────────
+
+If we want AI models to do useful work, we need a reliable way to tell whether they’ve done it well.
+Often this is in the form of evaluation. In reinforcement learning (RL), we evaluate how well a model completed a task and express that assessment as a reward. As a model learns, these evaluations provide feedback to guide the model’s future decisions.
+Evaluation is also a core component of developing agentic software. As agents generate more code, evaluation helps teams iterate and ship sooner by revealing whether changes to an agent harness improve its performance or introduce regressions.
+However, there wasn’t a shared representation for evaluation in AI. Every lab, data vendor, and engineering team built their own way to define and run the same tasks. To make the problem worse, executing these tasks at scale requires sophisticated infrastructure managed by teams of engineers. The eval problem in AI is a classical M x N problem: every task had to be rebuilt for every harness that ran it. The problem needed to be reduced badly.
+Until Harbor won the market.
+Harbor was built by the team behind Terminal-Bench, the de facto standard for evaluating coding models. Building a benchmark meant building the infrastructure to run it, so the team turned the infrastructure into a framework anyone can use. Today, Harbor processes more than 600T tokens and $400M in token spend a week, and the team started a company behind it:
+Manifest
+.
+Manifest’s cofounders, Alex Shaw, Ryan Marten, and Andy Konwinski, are great examples of research taste meets engineering craft and urgency. Alex co-created Terminal-Bench and Harbor while researching at Laude Institute. Ryan led Terminal-Bench 3 and 4 and co-led OpenThoughts. And Andy Konwinski, a Databricks cofounder we’ve known for many years, has provided invaluable guidance on both Harbor and Terminal-Bench. Together with a community of open-source contributors, they shipped a standard that now defines the category, and they keep raising the bar on how models and software should get evaluated.
+A shared framework makes tasks reusable, but teams still need a way to collaborate and manage the work of running them at scale. Today they are launching Harbor Hub, a central location to manage environments, rollouts, and results on top of the Harbor format. Many enterprises and frontier AI labs are already power users of the platform, and we think Harbor Hub will democratize evaluation of models at scale. You can try it out
+here
+.
+We’re excited to co-lead Manifest’s seed round, join the board, and partner with Alex, Ryan, and Andy as they make eval-driven development the way AI gets built. And if you want to help define what “good” looks like for the next generation of models, Manifest is hiring.
+Subscribe now
+This newsletter is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice. Furthermore, this content is not investment advice, nor is it intended for use by any investors or prospective investors in any a16z funds. This newsletter may link to other websites or contain other information obtained from third-party sources - a16z has not independently verified nor makes any representations about the current or enduring accuracy of such information. If this content includes third-party advertisements, a16z has not reviewed such advertisements and does not endorse any advertising content or related companies contained therein. Any investments or portfolio companies mentioned, referred to, or described are not representative of all investments in vehicles managed by a16z; visit
+https://a16z.com/investment-list/
+for a full list of investments. Other important information can be found at
+a16z.com/disclosures
+. You’re receiving this newsletter since you opted in earlier; if you would like to opt out of future newsletters you may unsubscribe immediately.

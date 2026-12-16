@@ -1,0 +1,280 @@
+{
+  "fetch_date": "2026-12-16",
+  "fetch_time": "2026-12-16T07:51:24.005459+00:00",
+  "stats": {
+    "new_podcast_episodes": 1,
+    "new_articles": 1,
+    "new_tweets": 20,
+    "total_podcasts": 1,
+    "total_articles": 1,
+    "total_tweets": 20
+  },
+  "podcasts": [
+    {
+      "source": "Latent Space",
+      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "date": "2026-12-15 21:51 UTC",
+      "link": "https://www.youtube.com/@LatentSpacePod",
+      "orig_link": "",
+      "audio_url": "",
+      "duration": "",
+      "summary": "",
+      "lang": "en",
+      "chars": 60990,
+      "text_file": "data/2026-12-16/podcasts/latent_space__how_harbor_became_the_standard_for_ai_agent_e.txt"
+    }
+  ],
+  "articles": [
+    {
+      "source": "a16z",
+      "title": "Investing in Manifest",
+      "date": "2026-12-15 17:50 UTC",
+      "link": "https://www.a16z.news/p/investing-in-manifest",
+      "summary": "a16z co-leads Manifest’s seed round",
+      "chars": 3897,
+      "text_file": "data/2026-12-16/articles/a16z__investing_in_manifest.txt"
+    }
+  ],
+  "tweets": [
+    {
+      "source": "Swyx",
+      "handle": "swyx",
+      "tweet_id": "2132969891343090109",
+      "date": "2026-12-15T22:43:45.000Z",
+      "text": "excited to cover the rise of TerminalBench, Harbor, and now @ManifestHQ on the pod! https://t.co/CXSQDLsWfV https://t.co/WWKJT1rIR1",
+      "url": "https://x.com/swyx/status/2132969891343090109",
+      "likes": 56,
+      "retweets": 1,
+      "is_quote": true,
+      "quoted_id": "2132961948774056170"
+    },
+    {
+      "source": "Josh Woodward",
+      "handle": "joshwoodward",
+      "tweet_id": "2133035614996185445",
+      "date": "2026-12-16T03:04:55.000Z",
+      "text": "Fixed two bugs overnight while holding at &lt;50% rollout, ramping up full speed now, thanks for the patience! https://t.co/6p6wAOOOOA https://t.co/IG3owFBj08",
+      "url": "https://x.com/joshwoodward/status/2133035614996185445",
+      "likes": 336,
+      "retweets": 11,
+      "is_quote": true,
+      "quoted_id": "2132521071551402326"
+    },
+    {
+      "source": "Josh Woodward",
+      "handle": "joshwoodward",
+      "tweet_id": "2132967719947633087",
+      "date": "2026-12-15T22:35:07.000Z",
+      "text": "🎉 Now rolling out: Gemini Decision 2\n\nDon’t duct-tape custom classifiers and slow LLMs just to grade text, audio, or PDFs. Gemini Decision 2 does it in one pass across 256K multimodal context, is now #1 on the Artificial Analysis Decision Index, and charges $0.10 for input and $0 for output. Build with it using the Gemini API, look for gemini-decision-2.\n\nWhat’s new:\n- SOTA decision model\n- much faster (143 ms median)\n- better accuracy",
+      "url": "https://x.com/joshwoodward/status/2132967719947633087",
+      "likes": 427,
+      "retweets": 15,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Josh Woodward",
+      "handle": "joshwoodward",
+      "tweet_id": "2132899782121365980",
+      "date": "2026-12-15T18:05:10.000Z",
+      "text": "🎉 Now rolling out: Lyria 4 (“Nano Banana for music”)\n\nLyria 4 evolves music generation into co-production. One bad bridge used to mean trashing a great chorus. But now you can now swap stems or genres, rewrite lyrics, translate vocals, or build around your own recordings without starting over. Try the full experience in @GoogleFlowMusic (https://t.co/GSccY9Gb8j) or the Gemini API.\n\nWhat’s new:\n- conversational editing of stems, genres, lyrics\n- studio-grade 48kHz tracks up to 5 minutes\n- lyric translation in 28 languages\n- turn a hummed melody into an instrument\n- inpainting and extending\n- co-created with artists",
+      "url": "https://x.com/joshwoodward/status/2132899782121365980",
+      "likes": 928,
+      "retweets": 85,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "tweet_id": "2132943121143239029",
+      "date": "2026-12-15T20:57:22.000Z",
+      "text": "Skydive + GPT-6.3 Astra in persistent mode",
+      "url": "https://x.com/thsottiaux/status/2132943121143239029",
+      "likes": 8305,
+      "retweets": 190,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Peter Yang",
+      "handle": "petergyang",
+      "tweet_id": "2133052013672091845",
+      "date": "2026-12-16T04:10:04.000Z",
+      "text": "Sus gmail sus https://t.co/UQfpl5xwPy",
+      "url": "https://x.com/petergyang/status/2133052013672091845",
+      "likes": 16,
+      "retweets": 3,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Peter Yang",
+      "handle": "petergyang",
+      "tweet_id": "2133026644139106697",
+      "date": "2026-12-16T02:29:16.000Z",
+      "text": "I hope this superhero era of movies can end and we can go back to making classics like Gladiator, Last Samurai, Tombstone and the like.\n\nSuperhero AI CGI slop fest gets real old real fast - last good superhero movie I watched was Logan. https://t.co/0N9FmJK99L",
+      "url": "https://x.com/petergyang/status/2133026644139106697",
+      "likes": 163,
+      "retweets": 6,
+      "is_quote": true,
+      "quoted_id": "2132976096538714144"
+    },
+    {
+      "source": "Peter Yang",
+      "handle": "petergyang",
+      "tweet_id": "2132996647269605812",
+      "date": "2026-12-16T00:30:04.000Z",
+      "text": "I spent 3 years working on analytics + tooling and looking at the best Roblox games, before you vibe code anything you need to think about:\n\n1. Core loop: What is the central gameplay loop that makes the game fun? For example, in an RPG, it's explore -> fight -> upgrade. Without a fun core loop, you don't have a game.\n\n2. Progression: As players keep going through your core loop, how can they feel a sense of progression? In a RPG, that could be earning XP/coins, unlocking a skill tree, getting more levels, etc. Without progression, your game will be boring as hell no matter how good the graphics are.\n\nIf you're vibe coding a game you shouldn't run some loop to make the graphics as good as they can be (while the game is as boring as it can be), you should focus on nailing the above with some prototype first and getting it into the hands of players for feedback.\n\nI haven't played either xQc or poteto's games but 99% of the AI game slop I see on here don't have either of the above and are just optimized for graphics and engagement on X.",
+      "url": "https://x.com/petergyang/status/2132996647269605812",
+      "likes": 295,
+      "retweets": 13,
+      "is_quote": true,
+      "quoted_id": "2132993375737684270"
+    },
+    {
+      "source": "Thariq",
+      "handle": "trq212",
+      "tweet_id": "2133000468104413515",
+      "date": "2026-12-16T00:45:15.000Z",
+      "text": "The top two steams on Twitch are vibe coding https://t.co/Cw12LC7P5G",
+      "url": "https://x.com/trq212/status/2133000468104413515",
+      "likes": 3756,
+      "retweets": 114,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Google Labs",
+      "handle": "GoogleLabs",
+      "tweet_id": "2132900886397796709",
+      "date": "2026-12-15T18:09:33.000Z",
+      "text": "🎶 Lyria 4 is available now in Google Flow Music 🎵\n\n🎙️ Try it todayyyyy\n\n(note: this post is designed to be sung out loud to all of your friends, family, coworkers, etc) https://t.co/eLbpWxTyAv",
+      "url": "https://x.com/GoogleLabs/status/2132900886397796709",
+      "likes": 308,
+      "retweets": 19,
+      "is_quote": true,
+      "quoted_id": "2132898593702920498"
+    },
+    {
+      "source": "Amjad Masad",
+      "handle": "amasad",
+      "tweet_id": "2132897122131612024",
+      "date": "2026-12-15T17:54:35.000Z",
+      "text": "The number one question I get since starting Replit:\n\nIs Replit built with Replit?\n\nIt's even more radical now: Nearly all work at Replit is done in Replit.\n\nMega-bootstrapping. https://t.co/uvtJPgl7ct",
+      "url": "https://x.com/amasad/status/2132897122131612024",
+      "likes": 314,
+      "retweets": 23,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Amjad Masad",
+      "handle": "amasad",
+      "tweet_id": "2132894608556486732",
+      "date": "2026-12-15T17:44:36.000Z",
+      "text": "We asked Replit Missions to optimize our own billing infrastructure.\n\nIt made billing 9x faster for our biggest customers, reduced database writes by 77%, and formally proved the billing math correct in Lean. https://t.co/DUck0rwqEA",
+      "url": "https://x.com/amasad/status/2132894608556486732",
+      "likes": 140,
+      "retweets": 8,
+      "is_quote": true,
+      "quoted_id": "2132883391498600499"
+    },
+    {
+      "source": "Amjad Masad",
+      "handle": "amasad",
+      "tweet_id": "2132865247400616144",
+      "date": "2026-12-15T15:47:56.000Z",
+      "text": "If the universe will eventually be teeming with an astronomical number of digital minds, why do we find ourselves alive at the precise moment we’re about to create the first one?",
+      "url": "https://x.com/amasad/status/2132865247400616144",
+      "likes": 3041,
+      "retweets": 128,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Aaron Levie",
+      "handle": "levie",
+      "tweet_id": "2133084083085312409",
+      "date": "2026-12-16T06:17:30.000Z",
+      "text": "Key point here. Literally almost everything we’re seeing with AI right now is still about agents leveraging the tools we already use. And they’re still insanely productive. But the speed bumps, inefficiencies, slowdowns are there because people can only do things serially, and agents have largely had to carry over these deficiencies.\n\nThings will actually start to get wild as a new crop of tools are built for a world where an agent is the main or *only* user of the service. When you have swarms of agents that use tools 100X faster (or in parallel) compared to people, everything will need to change.\n\nWe’re seeing signs of this in search, finance, infra, coding, 3D modeling, and other categories but the list will eventually be far longer. Cyber, manufacturing, life sciences, commerce, knowledge worker tools, and on and on. \n\nEssentially any area where agents can usefully parallelize work, and where that parallelization throughput is slowed down due to friction in tools that humans needed, will be rebuilt for agents. It may happen slowly and subtly, but agents will eventually prefer the tools built for them, and those will become better and better until they topple the historical ones.\n\nThe internet and software will largely be built primarily for agents to be productive over time.",
+      "url": "https://x.com/levie/status/2133084083085312409",
+      "likes": 11,
+      "retweets": 0,
+      "is_quote": true,
+      "quoted_id": "2132575280967393505"
+    },
+    {
+      "source": "Ryo Lu",
+      "handle": "ryolu_",
+      "tweet_id": "2133033327535984686",
+      "date": "2026-12-16T02:55:49.000Z",
+      "text": "added ferries, towns, better lighting\nalso as a mac screensaver\n\ndownload here: https://t.co/8utjl19Zi0 https://t.co/bMoyvVCtJK https://t.co/gF8nbuUwTI",
+      "url": "https://x.com/ryolu_/status/2133033327535984686",
+      "likes": 161,
+      "retweets": 2,
+      "is_quote": true,
+      "quoted_id": "2131953317786083708"
+    },
+    {
+      "source": "Garry Tan",
+      "handle": "garrytan",
+      "tweet_id": "2133080111771713882",
+      "date": "2026-12-16T06:01:44.000Z",
+      "text": "This has been pretty amazing for analyzing video https://t.co/z0aLZrEGZj",
+      "url": "https://x.com/garrytan/status/2133080111771713882",
+      "likes": 52,
+      "retweets": 2,
+      "is_quote": true,
+      "quoted_id": "2132955991616741488"
+    },
+    {
+      "source": "Garry Tan",
+      "handle": "garrytan",
+      "tweet_id": "2133040192802226534",
+      "date": "2026-12-16T03:23:06.000Z",
+      "text": "It’s a pattern 😞 https://t.co/iuTmSIpIOs",
+      "url": "https://x.com/garrytan/status/2133040192802226534",
+      "likes": 101,
+      "retweets": 3,
+      "is_quote": true,
+      "quoted_id": "2133027525076922575"
+    },
+    {
+      "source": "Garry Tan",
+      "handle": "garrytan",
+      "tweet_id": "2133009425653010533",
+      "date": "2026-12-16T01:20:51.000Z",
+      "text": "We need to fund recovery and treatment instead of more funding towards Jackie Fielder’s nonprofit cronies who increase the cycle of doing drugs until you die on the streets https://t.co/TLswlW8khf",
+      "url": "https://x.com/garrytan/status/2133009425653010533",
+      "likes": 47,
+      "retweets": 2,
+      "is_quote": true,
+      "quoted_id": "2133007123185639501"
+    },
+    {
+      "source": "Matt Turck",
+      "handle": "mattturck",
+      "tweet_id": "2132889776088817790",
+      "date": "2026-12-15T17:25:24.000Z",
+      "text": "𝘌𝘯𝘵𝘦𝘳𝘱𝘳𝘪𝘴𝘦 𝘴𝘢𝘭𝘦𝘴 (𝘯.): a noun phrase referring to the process of convincing large corporations that Anthropic cannot do the thing you're selling out of the box.",
+      "url": "https://x.com/mattturck/status/2132889776088817790",
+      "likes": 536,
+      "retweets": 31,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Zara Zhang",
+      "handle": "zarazhangrui",
+      "tweet_id": "2132875238157541643",
+      "date": "2026-12-15T16:27:38.000Z",
+      "text": "Aaand: https://t.co/8UwBYBxLHn",
+      "url": "https://x.com/zarazhangrui/status/2132875238157541643",
+      "likes": 0,
+      "retweets": 0,
+      "is_quote": false,
+      "quoted_id": null
+    }
+  ]
+}
