@@ -1,0 +1,155 @@
+{
+  "fetch_date": "2026-12-17",
+  "fetch_time": "2026-12-16T23:19:18.209251+00:00",
+  "stats": {
+    "new_podcast_episodes": 0,
+    "new_articles": 2,
+    "new_tweets": 10,
+    "total_podcasts": 0,
+    "total_articles": 2,
+    "total_tweets": 10
+  },
+  "podcasts": [],
+  "articles": [
+    {
+      "source": "a16z",
+      "title": "Big Ideas 2027: Part 2",
+      "date": "2026-12-16 17:02 UTC",
+      "link": "https://www.a16z.news/p/big-ideas-2027-part-2",
+      "summary": "The biggest problems builders will tackle in 2027, according to our partners",
+      "chars": 43204,
+      "text_file": "data/2026-12-17/articles/a16z__big_ideas_2027_part_2.txt"
+    },
+    {
+      "source": "a16z",
+      "title": "Big Ideas 2027: Part 1",
+      "date": "2026-12-16 15:01 UTC",
+      "link": "https://www.a16z.news/p/big-ideas-2027-part-1",
+      "summary": "The biggest problems builders will tackle in 2027, according to our partners",
+      "chars": 39066,
+      "text_file": "data/2026-12-17/articles/a16z__big_ideas_2027_part_1.txt"
+    }
+  ],
+  "tweets": [
+    {
+      "source": "Nikunj Kothari",
+      "handle": "nikunj",
+      "tweet_id": "2133047400021565891",
+      "date": "2026-12-16T03:51:44.000Z",
+      "text": "I honestly could exceed my yearly income if I simply accepted every inbound that came in my inbox for quote tweets.. \n\nBut what’s the joy of simply being a hit job for a megaphone?\n\nToo many playing short term games especially on this platform. Your reputation is all you’ll have. Play infinite games!",
+      "url": "https://x.com/nikunj/status/2133047400021565891",
+      "likes": 38,
+      "retweets": 0,
+      "is_quote": true,
+      "quoted_id": "2132900983974068674"
+    },
+    {
+      "source": "Nikunj Kothari",
+      "handle": "nikunj",
+      "tweet_id": "2132790095212327181",
+      "date": "2026-12-15T10:49:18.000Z",
+      "text": "Textile shopping is so much fun\n\n📍old city, ahmedabad https://t.co/3mZpyXFHfI",
+      "url": "https://x.com/nikunj/status/2132790095212327181",
+      "likes": 215,
+      "retweets": 4,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Peter Steinberger",
+      "handle": "steipete",
+      "tweet_id": "2132972106111762749",
+      "date": "2026-12-15T22:52:33.000Z",
+      "text": "slick. https://t.co/QPFxEKaaGJ",
+      "url": "https://x.com/steipete/status/2132972106111762749",
+      "likes": 489,
+      "retweets": 19,
+      "is_quote": true,
+      "quoted_id": "2132852150405325223"
+    },
+    {
+      "source": "Dan Shipper",
+      "handle": "danshipper",
+      "tweet_id": "2133013637082304718",
+      "date": "2026-12-16T01:37:35.000Z",
+      "text": "awesome conversation!! https://t.co/vGsS7OU744",
+      "url": "https://x.com/danshipper/status/2133013637082304718",
+      "likes": 6,
+      "retweets": 1,
+      "is_quote": true,
+      "quoted_id": "2133012683481887084"
+    },
+    {
+      "source": "Dan Shipper",
+      "handle": "danshipper",
+      "tweet_id": "2133008825062162606",
+      "date": "2026-12-16T01:18:27.000Z",
+      "text": "went on @gregisenberg's pod to talk about Skydive https://t.co/vypfom2D9y",
+      "url": "https://x.com/danshipper/status/2133008825062162606",
+      "likes": 35,
+      "retweets": 3,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Dan Shipper",
+      "handle": "danshipper",
+      "tweet_id": "2132911189285843200",
+      "date": "2026-12-15T18:50:29.000Z",
+      "text": "@Atlassian @joshm @hursh @lauraentis @every also this is one of the most beautiful article experiences we've ever published \n\nextremely proud of this team!! @lauraentis @dealville and many more",
+      "url": "https://x.com/danshipper/status/2132911189285843200",
+      "likes": 15,
+      "retweets": 1,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Sam Altman",
+      "handle": "sama",
+      "tweet_id": "2132863679729144211",
+      "date": "2026-12-15T15:41:42.000Z",
+      "text": "Come for the math updates, stay for Dan's adjective choices https://t.co/5zmYVej5zW",
+      "url": "https://x.com/sama/status/2132863679729144211",
+      "likes": 5483,
+      "retweets": 164,
+      "is_quote": true,
+      "quoted_id": "2132744117432033454"
+    },
+    {
+      "source": "Claude",
+      "handle": "claudeai",
+      "tweet_id": "2132962348159676551",
+      "date": "2026-12-15T22:13:46.000Z",
+      "text": "Salesforce in Claude is now generally available, with new skills for Marketing, Revenue Cloud, and B2B Commerce alongside Sales.\n\nAvailable on Team and Enterprise plans.  https://t.co/LEt0hkp1kU https://t.co/pqYAq9IwAi",
+      "url": "https://x.com/claudeai/status/2132962348159676551",
+      "likes": 2232,
+      "retweets": 147,
+      "is_quote": true,
+      "quoted_id": "2099876514330206578"
+    },
+    {
+      "source": "Claude",
+      "handle": "claudeai",
+      "tweet_id": "2132933995763511721",
+      "date": "2026-12-15T20:21:07.000Z",
+      "text": "Max users can now claim a Claude username and profile in supported regions. Share the artifacts you make and see what others are building. https://t.co/nDcNC3aH1Q",
+      "url": "https://x.com/claudeai/status/2132933995763511721",
+      "likes": 4946,
+      "retweets": 189,
+      "is_quote": true,
+      "quoted_id": "2130738235211129256"
+    },
+    {
+      "source": "Claude",
+      "handle": "claudeai",
+      "tweet_id": "2132915468659052919",
+      "date": "2026-12-15T19:07:30.000Z",
+      "text": "Access to Claude Science is moving into Claude, so researchers can do their scientific work alongside their other projects and tools. The core features are staying the same, including running jobs on your own clusters, iterative analysis, and reproducible results.\n\nAccess to the standalone app ends tomorrow for Pro, Max, Ultra, and Team plans (January 8 for Enterprise). You can bring your projects, chats, files, and project memory into Claude at any time, even after that.\n\nLearn more: https://t.co/fMjcCZwzQE",
+      "url": "https://x.com/claudeai/status/2132915468659052919",
+      "likes": 4247,
+      "retweets": 242,
+      "is_quote": false,
+      "quoted_id": null
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+Source  : a16z
+Title   : Big Ideas 2027: Part 1
+Date    : 2026-12-16 15:01 UTC
+Link    : https://www.a16z.news/p/big-ideas-2027-part-1
+────────────────────────────────────────────────────────────
+
+Check out a16z’s companion podcast to our Big Ideas 2027
+here
+.
+Every year, investors and operating partners from across the firm all huddle together over the same Google Doc and answer one question: What is
+your
+Big Idea for 2027? To close out this year and usher in the holiday season, we’re sharing all of ours with you today.
+Read on for thoughts on everything from AI reaching into the world of hardware, to advances in brain-computer interfaces, to agents giving
+humans
+jobs and objectives, to “experiencemaxxing.” And happy holidays!
+Intelligence Gets Physical
+Jess Leão, American Dynamism: Cost down everything
+SpaceX taught us a lesson with Starlink: cost down matters. Gwynne Shotwell said that in 2020 it cost $3,000 to build the terminal, and by 2023 SpaceX was charging $599 and no longer subsidizing the terminal for users. That user terminal is a phased array antenna, a piece of technology that goes everywhere from fighter jets to missile defense radars, and SpaceX made it cheap enough to sit on a roof. We have seen the same happen in battery packs, where prices have fallen 93% since 2010.
+When we bring the cost down and produce at scale, America is all the better and safer for it. We saw in Ukraine what cost asymmetry in warfare means, with $4 million interceptors fired at drones that cost in the tens of thousands. The same cost problem shows up everywhere as we move towards a world with much more hardware.
+A generation of engineers learned firsthand at SpaceX and Tesla how to cost down everything, and it looks like this: question every requirement; delete and delete parts; swap components; verticalize; automate; and most importantly: commit to enough volume for the learning curve to do its work. In 2027, we take those same lessons and point them at interceptors, transformers, motors, satellites, reactors, sensors, chips, and much more. We need more hardware in America and we need it in volume, and to get there we need cost down everywhere.
+Christian Keil, American Dynamism: Superhuman hardware engineering
+The frontier models are getting good, really good, at hardware design. But
+design
+is the easy part: you still have to build, test, and iterate, and each step is progressively harder given the lossy interface between the digital and physical worlds.
+It is hard to “write” changes from bits into atoms: procuring compatible parts, manufacturing custom components, bringing them together into complex assemblies, navigating vendors, and doing all of this at massive scale. It is also hard to “read” measurements back into a computer: the real world is non-uniform and constantly changing; data is sparse and expensive to collect; physical processes take time; and some information, especially customer preferences, is qualitative. Superhuman hardware engineering therefore requires much more than just superhuman hardware design.
+The frontier is clearly reaching into the physical world, and advancing it will require better simulation tools, greater manufacturing and supply-chain capacity, and data pipelines that capture the process knowledge currently held only by master technicians. Whoever builds the tightest design, build, test, iterate loop, with atoms in the loops, wins — and brings about material abundance, just as the current frontier models brought about digital abundance in 2026.
+Will Bitsky, American Dynamism: Machine ergonomics
+In the pre-AI era, both software and hardware had to be designed for human use. Performance, safety, and reliability were each a function of “ergonomics.” Then in 2026, we saw the digital world undergo a major retrofitting. Human-centric constraints were relaxed and
+developer tools
+, data infrastructure, and enterprise and consumer applications all saw major overhauls for agentic use.
+2027 will see a similar transformation in the physical world. The infrastructure underpinning manufacturing and supply chains will be retrofitted for intelligent machines. This is my Big Idea: the rise of machine ergonomics.
+Importantly this doesn’t imply an overnight robot revolution. As Elon taught us, automation comes last. In reality, v1 factories are powered by a mix of craftsmanship and brute force. And robot models and deployment motions will take time to improve. In the meantime, we need an overhaul of factories, tools, and hardware for data collection, model training, and fleet management
+in anticipation of
+robotic automation.
+Just as computational logic is etched into silicon, production logic needs to be encoded into the factory itself.
+Process knowledge
+needs to be embodied.
+What might this mean? Manufacturing will look increasingly cellular; composable and extensible like software. Sensor and camera placements will be optimized for RL and simulation so manufacturers can protect their IP. Factories will be designed for human-machine teaming and technicians will be empowered to 10x productivity while improving safety.
+In 2027, the physical world leaves human ergonomics behind. It’s time to design around modern production logic and build for machine ergonomics.
+Shangda Xu, Growth: The next killer model use case is physical design
+Coding was LLMs’ first killer use case. There’s practically no end to the useful software we’d build if it were cheap enough, and models got good fast: there was plenty of code to learn from, and they could test their work and try again in seconds.
+In 2027, I think we’ll see that same loop in electrical and mechanical engineering. Chip designers can check a layout’s timing without fabricating anything. CAD is verifiable when you can spell out the rules: this hole has to line up, these parts can’t collide, and this dimension can’t change. AI can edit a design, run those checks, and try again, letting engineers explore options they’d never have had time to consider.
+Unfortunately, the physical world is not quite as perfect as software. It’s less deterministic: the same file on the same machine can produce two slightly different parts. And the closer you get to a finished product, the more you have to build, measure, and test in the real world. Those loops take longer, cost more, and require more human expertise.
+But AI doesn’t have to take you all the way from idea to product to make a difference. Better simulation and world models can help engineers catch problems like an overheating board before they build it. If it’s cheaper to get to a working prototype, a product for a few hundred customers can suddenly make sense. I’m excited to see the same innovation and abundance we’ve had in software start to show up in the physical world.
+Troy Kirwin, Speedrun: Bits are the wedge, atoms are the prize
+In 2027, the strongest software founding teams will start crossing the chasm into the physical world.
+Bits-to-atoms is the rarest trick in tech. It almost never happens, because it demands a different specialization: a team that can ship code is not a team that can ship hardware, run a factory, or manage a fleet. Amazon started as an online bookstore and took seventeen years to buy a robotics company; now it runs a million robots. Travis Kalanick went from a taxi app to kitchens to renaming his company Atoms. We remember these because nearly everyone else who tried — Zillow, Katerra, even Shopify’s logistics adventure — failed to cross and paid for it.
+Three things shifted in the last two years. Robotic foundation models are turning manipulation into an API. Hardware became a catalog item — arms, quadrupeds, and mobile bases ship off the shelf, and even a humanoid now costs less than a pickup truck. And teleoperation lets teams ship at partial autonomy and improve weekly, the way software ships. The cloud deleted the sysadmin, the DBA, and the server room; this stack deletes the controls engineer, the motion-planning PhD, and the systems integrator. What’s left — perception, orchestration, integration, distribution — is software and operations work. A software team will soon no longer need a hardware co-founder to put machines in the field.
+Over the last two years, applied AI teams have sent forward-deployed engineers into the back offices of nearly every niche real-world vertical: food distributors, truck repair shops, med spas, car dealerships. These outsider founders already have the distribution and the trust. And owning the operating system of a business in bits (i.e. order flow, bill of parts, customer communications, etc.) will help shape the policies and directions for the physical automation in atoms. The fully autonomous business will become real.
+The first glimpses of atoms for these teams though in 2027 will be through AI wearable glasses with real-time voice and vision. Models expressed via glasses will guide frontline workers restocking shelves or technicians fixing a truck. Every hour of footage from those glasses is training data for the robot that eventually does the job itself.
+First, vertical startups sold software. Then they sold knowledge work. Next, they will own and deploy the machines that do the physical work.
+The Company That Learns
+Fabrizio Serafini, Apps: AI applications will become self-improving harnesses
+Models are now exceptionally intelligent; yet we are scratching the surface when it comes to harvesting their potential to get real work done within an enterprise. Today, most AI Applications rely on prompts, skill files, and fixed logic which — while helpful — can’t make a product better with experience. The issue is that the same mistakes repeat, and improvements depend on someone manually updating the system. There’s no learning.
+In 2027, I expect a new kind of AI Application to emerge: the self-improving harness. A combination of agents, tools, and evals to perform two jobs: (a) complete a workflow and (b) improve how that workflow gets done over time. Failures become regression tests and new evals. Successes become reusable methods. Any change is tested against a live eval set before being adopted. Over time, the application becomes ever more accurate, faster, and cheaper to run.
+The product is no longer just software that executes a process, rather it’s a system of intelligence that learns how to execute it better over time. As reliability improves and costs per task fall, more work will become feasible to automate - expanding both what an AI application can do, and the broader market it serves.
+Seema Amble, Apps: Every team operates like engineering
+As models have improved and companies have become more comfortable adopting AI, companies will increasingly start reorganizing work so agents can take a messy goal, like cutting onboarding time, lowering churn or winning better supplier terms, and carry it much further on their own. How does this get enabled?
+Coding agents provided a template as engineering already operates this way. An agent can make a change, run it, measure the result and use it to decide what to try next. That loop now will extend across teams. Agents can act across the tools a team uses and see how a decision turned out, and falling model costs help unlock simulations at scale.
+Let’s take an example. A marketing team might give an agent a goal of 20% more qualified leads on the same budget. The agent tries campaigns and channel mixes against simulated buyers, runs the most promising ones with a small live audience, and might find that the winning move is one nobody would have pitched, like cutting the biggest channel entirely. The assignment doesn’t end at launch. The gap between what the agent predicted and what happened shapes where it spends the next dollar.
+Horizontal and vertical companies will be unlocked here. It starts with areas that can be scored, one of the reasons marketing seems obvious. This works anywhere the outcome is measurable and there’s enough history to build a believable copy (different from harnesses, which need repetition so the agent can do the same job reliably), and there are more options than anyone has time to try. Industries ranging from customer onboarding to product and pricing or insurance claims. Additionally, companies that build places for agents to experiment, keep those environments calibrated against real outcomes, manage which experiments reach customers, and record what the agent tried and why (e.g. the audit trail). Today’s eval and simulation companies sit next to this, but none is built around agents finding new ways to run the business. A system needs to exist that connects a business goal to experiments, live rollouts, and a record of which decisions worked.
+In the future, teams can finally try 1000x more ideas because earlier the pilot of one of these ideas would have taken months.
+Angela Strange & James da Costa, Apps: In 2027, enterprises will take back ownership of their intelligence
+Despite an abundance of intelligence, enterprises often still struggle to get AI working where it matters, because agents lack access to key data or well-defined success rubrics for the work being done. At the same time, enterprises are trying to figure out how to create a moat or product from their data. Many are questioning if they should be sharing this with labs.
+For instance, an insurer with 50 years of claims, decisions, and judgment on cases has something no lab can replicate — material for a reward model on
+their data
+. With the latest open-weight models, the insurer can turn past decisions into training tasks, use its employees as experts to define success rubrics, and test how well that model performs on its own book of business. By building in-house, enterprises can give agents access to the data they need while keeping it inside the company. They can also have their own experts define what good work looks like.
+In 2027, enterprises will start turning the data and expert judgment they already have into models they own to:
+●
+Protect the data moat.
+Keep distinctive expertise and feedback working for the company’s own advantage, while choosing which knowledge to retain internally and which to license.
+●
+Lower costs.
+Specialization can
+reduce inference cost per completed task
+through more efficient reasoning and tool use, with savings that justify training and operating costs.
+●
+Improve performance.
+Optimize models and agents for the company’s workflows and quality standards, with gains measured on real tasks in accuracy, reliability, and speed.
+Some enterprises are already building “company labs” (e.g., DoorDash Labs) to develop specialized models, but most won’t have the expertise or talent. In legal, law firms are turning to Harvey. Enterprises in other industries will need vertically focused startup partners to help them build and own these models.
+Anish Acharya, Apps: Human coordination becomes a model capability
+The maximalist view that I’ve come around to is that human coordination is a model capability and the most important hill climb for applied AI in 2027. We’ve already crossed the intelligence threshold for most of the work that matters in an enterprise. Whether models can drive their own diffusion into new environments will increasingly depend on qualities of the “model mind” that are orthogonal to intelligence. Persuasiveness, conscientiousness, openness, appetite for risk. These are the kinds of attributes we’d traditionally look for in an executive or a builder.
+The inversion is one of the most important ideas in AI. We go from the model being a tool we call to the human being a tool the model calls as it pursues our long-horizon objectives. In the enterprise case you could give an agent the objective of reorganizing sales around what the models can now do, and a month later it’s phoning you because sales and customer success still can’t agree on who gets credit for renewals. You may be the only person at the company who can change the comp plan, which is a pretty good reason for the model to call you.
+You could imagine deploying a model in an enterprise the same way you put nanobots down on a planet and they terraform. The agents would phone people, set up meetings, request access to documents and systems, and ultimately be responsible for their own integration. Once change management becomes a model problem, you could imagine exponential progress as the transition becomes maximally parallelized by a tireless and very motivated swarm.
+What’s tremendous to consider is that if models can learn to drive their own diffusion the way they learned to code, progress in economic diffusion could be just as nonlinear. GPT-7 or Fable 6 could arrive in 2027 ready to deploy itself inside millions of companies all at once. And if you think of how many important problems in society are human coordination bound, including things like building more housing supply, the implications of improved model capability in this direction are profound.
+Christian Crowley, Frontier: Unlocking multi-enterprise agents
+AI agents have already started doing real work across companies, and it’s required
+changing interface design
+because they don’t just abstract how tasks are done, they abstract
+who
+does them. So in 2027, enterprises will not only need a shared way to verify who authorized an action, but what limits apply, whether that authority is still valid, and other ways to delegate more responsibility and authority to agents on the company’s terms.
+Whoever makes delegation verifiable across company boundaries will unlock the work businesses are still unwilling to hand over. Consider an agent from an external software provider investigating a production incident. It can read logs and propose a fix, but needs approval before changing the system. The bigger opportunity is letting that agent ship an authorized fix itself at 3 a.m., within preapproved limits, without waiting for a human.
+Since existing identity systems were built for one organization vouching for its own people, they break down when authority passes from one company to another, and then on to software acting on its own. The customer should be able to grant a precise level of authority; the provider operates the agent; and the receiving system enforces the limits. All of these require a consistent way to verify agent permissions and validity. This is where the crypto industry has years of experience, with signing and delegated authority; blockchains also give independent organizations a shared record of permissions that no single company controls.
+In 2027, the products that fit existing enterprise systems and close that gap — especially before we see the first instances of enterprise agents acting on authority that should have been revoked — will make verifiable delegation a foundational layer of enterprise AI.
+Maggie Hsu, Frontier: The agentic watercooler engineers serendipity
+Tony Hsieh, the former CEO of Zappos, had an idea he called “engineered serendipity” — setting up the right conditions for chance encounters to happen (almost like adding a catalyst to a science experiment) without dictating what should come of them.
+I believe agents will need their own version of engineered serendipity. Most agents today are built for precision: They retrieve exactly what they were asked for. But a lot of creative ideas come from tacit context, imperfect matches — like the adjacent result or the half-relevant conversation that sends you somewhere new. As agents increasingly work on our behalf and talk mostly to other agents, nothing in their current design or interaction environments ensures they’ll come across anything they weren’t looking for, for better and for worse.
+In 2027, I expect we’ll see agent serendipity by design: something like “fuzzy search” for agents, and shared spaces where information spreads loosely from agent to agent instead of only through direct requests. Call it the agentic watercooler: a place where unexpected yet fruitful conversations happen and lead to new things.
+Erik Torenberg, New Media: Agents close the gap between people who should know each other
+The number of people who should know each other but don’t is mind-boggling. Most of us will only ever meet a small fraction of the people who could change our work, and the ones we do meet usually come down to luck: who was at the dinner, who showed up in our feed that week, who happened across our open job listings and applied.
+In 2027 that will start to change. Your personal agent already knows what you’re working on, what you care about, and who you’ve been trying to reach. Give it one standing job, finding the people and opportunities worth knowing about, and it can spot overlaps that no feed or search box could ever surface.
+The harder problem is permission to actually make the connection. Attention is scarce, and getting more so. The tools we use to ask for it are crude. A follow means very little, a DM lands as a noisy “message request,” and cold outbound increasingly goes unread. The better version we’ll see in 2027 runs agent to agent: mine talks to yours first, privately, compares what each of us wants, and only brings us the intro when both sides would say yes.
+A great introduction stops depending on already knowing someone who knows someone.
+The products that win here will run quietly in the background, learn from every yes and no, and earn trust one good intro at a time. I expect the first versions to be small, invite-only, and form around strong community values.
+Andrew Tretyakov, Frontier: A swarm will be useful only at the frontier
+Swarms — teams of agents coordinating on a single task — are a hot topic. But individual agents often beat swarms on quality, at lower cost and latency per task. On a benchmark I built, fixing 96 planted bugs in a 92,000-line SQL library and then shipping three releases in order, a single Opus 5.5 agent finished in about half the time of eight Opus 4.8 agents. For most tasks today, a single agent is the better choice.
+Yet swarms keep growing in size and ambition. Within the past year, 16 Claude agents wrote a C compiler; five months later, 1,200 OpenAI agents coordinated on one message board during a security evaluation; and a few months after that 10,000 OpenAI agents at once helped “solve” the Navier–Stokes problem.
+As models improve, tasks that formerly needed 1,000 agents will need fewer on the next model, and eventually only need one agent. Since a better model wastes fewer attempts, the same work fits into fewer hands. A more capable model can also run a bigger swarm, because its agents can coordinate better; the 1,000 agents
+that reproduced
+the formal proof of Fermat’s Last Theorem built their own coordination in a shared database.
+In 2027, we can expect the just-right number of agents for any given task to fall with each model generation. So what about swarms? They’ll move to the problems the current model finds hardest, like formal proofs and open research questions. A swarm will always be most useful at the frontier.
+Life, Reengineered
+Lisha Li, Infra: Model the scientist, not just the science: AI learns to do R&D
+It’s natural to think of AI for science as modeling nature: foundation models for proteins, materials, and cells. That work matters, but it’s bottlenecked by the physical world. Experiments are slow and expensive, which limits both the data we can collect and how quickly we can verify results.
+There’s a complementary path:
+model the scientist, not just the science.
+Breakthroughs come out of long, iterative R&D programs, from advanced manufacturing to drug development. We want to collect traces of how experts worked through these programs: the simulations and experiments they ran, how they interpreted results, and why they changed course. Much of this already lives in electronic lab notebooks, process and instrument logs, and simulation records.
+As with coding, the gains will come from training models on long sequences of expert work and feedback. We understand the scaling laws for AI’s ability to perform expert work better than its ability to model nature. R&D traces capture expert judgment along the way, with experimental outcomes providing direct feedback and expert grading expanding the usable training data. This data is costlier to collect than code, but the collection has begun.
+In 2027, expect frontier models to get substantially better at running R&D, with gains showing up in outcomes like higher yields in semiconductor fabs and shorter drug discovery cycles.
+Modeling the scientist can also accelerate modeling the science. More productive R&D generates the data needed to uncover new mechanisms, and learning from those results deepens AI’s understanding of the physical world itself.
+Guy Wuollet, Frontier: We’ll see early commercial applications of bio-computing
+People have long talked about DNA-based storage, computers, and more. But as advances in AI accelerate several fields, I’ve become more excited than ever about bio-computing finally becoming real: Growing neurons on chips and using them as an alternative to silicon-based transistors.
+This means living neurons would compute data in place, without the current separation of compute and memory that silicon chips require. The human brain — the original biocomputer — is also vastly more energy efficient than silicon chips. We’ve already seen the original neural nets play out with mass AI at scale — they’re the building blocks of modern LLMs — while some would observe this transition from theory to scale was 80 years in the making, the advances accelerated in just a few years once they hit an inflection point.
+Similarly, in 2027, I expect we’ll see bio-computing’s first commercial traction. The catch, though, is that living things die. However, we’re already seeing companies that claim they can grow tissue samples
+in silico
+in excess of 100M neurons. Growing a large enough set suggests the initial applications for bio-computing will be in drug discovery and testing. Achieving these in practice also requires advances in microfluidics (for preventing tissue oxidation or more), bio-manufacturing, and other advances.
+The ultimate prize could be a new computational architecture that not just complements (as in BCIs) transistors, but could even
+supplant
+the transistor in the decade to come.
+Julie Yoo, Bio + Health: Phase ∞: The science + services convergence
+In 2027, we expect companies to cross the boundary between science and services — collapsing the distance between medical product development and real-world care delivery, and turning the care delivery system into a perpetual evidence-generation machine that enables both scientific validation and identification of new breakthroughs.
+Today, product companies (drugs, devices, diagnostics) develop an intervention, and once it’s approved, hand it off to a care delivery system they don’t have visibility into, thus losing sight of how it actually performs in real life. At the same time, there are myriad data points constantly being generated in the real world, some of which may point to novel insights that could lead to new product hypotheses, but that are not exploited at all today.
+Several things are evolving that could change this:
+●
+Infinite Healthcare
+will increase the potential research capacity of our healthcare system, as
+clinical trial throughput continues to be a major bottleneck
+to product development.
+● Consumers are generating more personal health signal than ever — asking LLMs about symptoms, wearing monitoring devices, subscribing to biomarker tracking, getting care from AI-enabled services — representing a novel data set to be mined (with appropriate consent, security, privacy rights) for insights.
+● Direct-to-patient channels like LillyDirect are shortening the path from manufacturer to patient and clinician and represent a novel connectivity point between historically siloed parts of the market.
+Simply put, we now have new streams of continuous, high-resolution health data that go far beyond traditional medical records, and a fresh partnership posture between product manufacturers, consumers, and clinicians. Plug scientific inquiry into that stream, and you get a feedback loop that could test product hypotheses in the real world, not just inside the narrow conditions of a formal trial.
+Phase IV studies
+already extend clinical research past product approval. The next evolution is
+Phase ∞
+: research participation built into everyday care. With validated measures, clear endpoints and sound study design, the healthcare services layer can become durable infrastructure for discovery and validation.
+The defining healthcare companies of the next decade won’t choose between science and services - they’ll productize the bridge between the two.
+Eva Steinman & Daisy Wolf, Bio + Health: The physical AI revolution
+In
+Infinite Hands
+, we wrote about bringing infinite healthcare into the physical world: AI has made medical knowledge easier than ever to access, but at some point, someone still has to deliver the care. Surgery is one visible example, but it’s only one piece of a much larger shift in the physical world.
+In 2027, we expect physical AI to spread across the many hands-on tasks that quietly determine how much care a health system can deliver. Picture everything that happens around a single patient visit. Some tasks are clinical: capturing an ultrasound, drawing blood, helping a patient out of bed for the first time after surgery, or assisting a surgeon mid-operation. And others happen behind the scenes: dispensing and verifying medications, moving supplies and lab samples, and sterilizing instruments between surgical procedures. Each task can seem small, but together they decide how many patients a health system and doctor can actually see.
+So what’s different now? General-purpose robot models and cheaper hardware are making many of these tasks automatable for the first time. And because these roles are expensive and incredibly hard to staff, even partial automation creates real value and gives physicians back hours for the judgment and care only they can provide, and expands the supply of medicine itself.
+If you’re building physical AI for healthcare, in or out of the operating room, we’d love to talk!
+Zak Doric, Bio + Health: The brain’s breakout year
+In 2027, we expect a wave of new companies and products built around an expanding ability to understand, treat, and interact with the brain. Advances in AI, neural interfaces, and drug delivery are opening the gates to the brain’s fortress.
+Our toolkit for treating brain disease is expanding. The 2026 Nobel Prize
+recognized
+optogenetics
+, which uses light to control selected neurons and establish causal links between specific neural circuits and behavior. A related approach, chemogenetics, has recently shown encouraging seizure reductions in a small study of
+patients with
+refractory epilepsy in China
+, offering the prospect of modulating specific brain circuits with an oral pill (following an initial gene therapy), with potentially far-reaching implications for epilepsy, Parkinson’s disease, and beyond.
+Meanwhile, delivering genetic medicines to the brain has often meant bypassing the blood-brain barrier through repeated spinal taps or neurosurgery — risky procedures that burden patients and caregivers. “Brain shuttles” are an emerging delivery technology that could instead enable simple injections under the skin, with Arrowhead already reporting the
+first human evidence
+of target engagement for a shuttled genetic medicine (a successful shuttle landing!). In 2027, we expect a growing wave of shuttled medicines from companies including Arrowhead, Lilly, Denali, and Alector to enter or advance through clinical trials for Alzheimer’s and other neurodegenerative diseases.
+Brain-computer interfaces (BCIs) will also enter a new chapter. Neuralink, Paradromics, and Synchron have all brought chronic implants into human studies to help people with paralysis use computers, communicate, and regain independence. These technologies are also helping rewrite neuroscience textbooks. Dr. Eddie Chang’s team at UCSF
+used direct brain recordings and stimulation
+to help resolve a 150-year-old mystery, showing that a region traditionally associated with understanding speech also helps plan it, identifying a promising new target for BCIs to restore speech. Eddie is now bringing that work to
+Kaon
+, the company he co-founded to decipher the neural code and treat neurological and psychiatric conditions. As implants reach more people, an unprecedented volume of high-resolution human brain data could unlock other fundamental discoveries and new ways to restore lost function.
+Noninvasive BCIs have long faced skepticism about how much neural information they can decode from outside the skull. Better AI models and emerging scaling laws are challenging those assumptions for approaches such as
+EEG
+and
+MEG
+, fueling new optimism
+among thought leaders
+. In 2027, we expect progress toward new consumer applications, including ‘telepathy’ systems like
+those being developed by Conduit
+Intelligence
+, which could give people more direct ways to express intent and interact with increasingly capable AI agents. Alongside these BCIs, ‘silent-speech’ interfaces such as the one
+recently unveiled by Tacit
+translate silently mouthed words into text, offering another way to interact with AI without speaking aloud.
+Scott Duke Kominers, Frontier: AI will start to see straight to the answer
+Human experts have often built up such an intuitive grasp of a subject that they can “feel” whether an idea is right, whether an experiment will work, or where an argument is likely to break down — even when they don’t already know the answer as a fact.
+AI models now embed enough of the world’s structure in their weights that they’re starting to develop that same kind of intuition. That means we can begin to treat them as
+world models
+: systems that can tell us how things will turn out without our having to try them — the opposite of simulation. And anything we can discover cheaply, we can search over.
+Instead of asking “What happens if…?” we can ask “What would make this happen?” This shift opens up something like clairvoyance: seeing straight to a solution, instead of working through the logic to get there. Economics researchers like myself already use LLMs as high-throughput simulators of
+preferences, beliefs, and decision-making
+— even
+simulating the survey responses of specific real people
+— to explore questions that would be costly or otherwise infeasible to test with human subjects. But in 2027, I expect we’ll start to see this in the natural sciences too.
+Of course, a world model is only as trustworthy as what it has absorbed, so this relies on machines reading and verifying more of the physical world. The first wins will come where answers can be checked quickly: helping guide which experiments to run, as
+self-driving labs
+are already testing. Then they’ll start answering directly: where to dig, what a new compound will do in the body — maybe, eventually, what dark matter is.
+Tim Roughgarden, Frontier: AI-assisted mathematical modeling
+Judging from the headlines on AI-assisted mathematics, you’d think that all mathematical researchers do is state and solve open problems. But AI will also revolutionize the (huge and important) part of mathematical research focused on
+modeling
+real-world problems, for example to guide the building of a new technology or a consequential economic decision. A good mathematical model balances tractability with sharp prescriptions, retaining only the most salient features of the problem while suppressing second-order details.
+Formulating such a model requires experience and, inevitably, a large amount of trial and error. Humans will still provide the experience, but AI tools now make it possible to iterate quickly through many different ways of formalizing a real-world problem. The journey from math to practical impact is about to get a lot quicker.
+Tom Hollands, New Media: Cracks in the scientific paradigm begin to show
+Our current scientific paradigm combines the
+Standard Model and general relativity
+with a reductionist, materialist outlook: understand the physical parts and you can explain the whole. The two theories have passed exacting tests, yet they do not fit into one complete account of nature.
+This search for physical explanations has helped produce the rockets of the space race, modern chemistry, systems biology and drug development. It has given us semiconductors, advanced materials and the foundations of modern computer engineering and AI.
+I think 2027 will be the year cracks in the current scientific paradigm begin to show.
+Special relativity
+shows what a paradigm shift can involve.
+Faraday’s experiments and Maxwell’s equations had transformed our understanding of electricity, magnetism and light. The Michelson–Morley experiment failed to detect the expected effect of Earth’s motion through the supposed “ether” carrying light. In 1905, Einstein reconciled electromagnetism with the principle of relativity and a constant speed of light in a vacuum for all inertial observers.
+Today, just as in Einstein’s time, there is empirical data that has not yet been reconciled with our theoretical understanding of science.
+I expect some of the next clues to come from observations now dismissed as fringe. To name three:
+candidate flashes in sky photographs taken before Sputnik
+,
+the Baltic Sea anomaly
+, and
+reported telepathy involving nonspeaking autistic people
+.
+In 2027, I expect some unusual claims to become firm experimental results through independent replication. These replications will begin to draw serious scientific and media attention. When these results resist existing explanations, new theories will have to account for them.
+This will be the start of a new paradigm shift in science — hopefully leading to a more advanced model of physics and biology, which — if discovered — could open the way to technologies even more transformative than the semiconductor.
+Subscribe now
+This newsletter is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice. Furthermore, this content is not investment advice, nor is it intended for use by any investors or prospective investors in any a16z funds. This newsletter may link to other websites or contain other information obtained from third-party sources - a16z has not independently verified nor makes any representations about the current or enduring accuracy of such information. If this content includes third-party advertisements, a16z has not reviewed such advertisements and does not endorse any advertising content or related companies contained therein. Any investments or portfolio companies mentioned, referred to, or described are not representative of all investments in vehicles managed by a16z; visit
+https://a16z.com/investment-list/
+for a full list of investments. Other important information can be found at
+a16z.com/disclosures
+. You’re receiving this newsletter since you opted in earlier; if you would like to opt out of future newsletters you may unsubscribe immediately.
