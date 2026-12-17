@@ -1,0 +1,343 @@
+{
+  "fetch_date": "2026-12-18",
+  "fetch_time": "2026-12-17T20:56:09.342903+00:00",
+  "stats": {
+    "new_podcast_episodes": 1,
+    "new_articles": 8,
+    "new_tweets": 20,
+    "total_podcasts": 1,
+    "total_articles": 8,
+    "total_tweets": 20
+  },
+  "podcasts": [
+    {
+      "source": "Latent Space",
+      "title": "🔬 A GPU for Biology — Adrian Veres &amp; Sam Sinai, Dyno Therapeutics",
+      "date": "2026-12-17 02:22 UTC",
+      "link": "https://www.youtube.com/@LatentSpacePod",
+      "orig_link": "",
+      "audio_url": "",
+      "duration": "",
+      "summary": "",
+      "lang": "en",
+      "chars": 122713,
+      "text_file": "data/2026-12-18/podcasts/latent_space__a_gpu_for_biology_adrian_veres_amp_sam_sinai_.txt"
+    }
+  ],
+  "articles": [
+    {
+      "source": "SemiAnalysis",
+      "title": "Ingot We Trust: Musk’s Moves Towards U.S. Solar Supremacy",
+      "date": "2026-12-17 15:05 UTC",
+      "link": "https://newsletter.semianalysis.com/p/ingot-we-trust-musks-moves-towards",
+      "summary": "How ChipBook data led us to Tesla's Fort Bend and SpaceX's Bastrop solar fabs, why the tools arrived years early, the HJT and TOPCon split, and what 2,102 crystal pullers mean in gigawatts and land",
+      "chars": 42006,
+      "text_file": "data/2026-12-18/articles/semianalysis__ingot_we_trust_musks_moves_towards_us_solar_s.txt"
+    },
+    {
+      "source": "a16z",
+      "title": "Stripe & the APIs of the Future",
+      "date": "2026-12-17 15:02 UTC",
+      "link": "https://www.a16z.news/p/stripe-and-the-apis-of-the-future",
+      "summary": "What people still misunderstand about Stripe",
+      "chars": 37262,
+      "text_file": "data/2026-12-18/articles/a16z__stripe_the_apis_of_the_future.txt"
+    },
+    {
+      "source": "GameDev Report",
+      "title": "Sensor Tower: Gaming Market Predictions for 2027 | GameDev Reports is powered by Mellow",
+      "date": "2026-12-17 13:40 UTC",
+      "link": "https://gamedevreports.substack.com/p/sensor-tower-gaming-market-predictions",
+      "summary": "~1.6 million new mobile games are coming in 2027; web shop growth will slow down.",
+      "chars": 5428,
+      "text_file": "data/2026-12-18/articles/gamedev_report__sensor_tower_gaming_market_predictions_for_20.txt"
+    },
+    {
+      "source": "GameDev Report",
+      "title": "AppsFlyer: Mobile Marketing Trends in 2026 | GameDev Reports is powered by Mellow",
+      "date": "2026-12-17 08:30 UTC",
+      "link": "https://gamedevreports.substack.com/p/appsflyer-mobile-marketing-trends",
+      "summary": "Games will spend $41 billion on UA in 2026 (+32% YoY), but CPI is growing even faster.",
+      "chars": 6386,
+      "text_file": "data/2026-12-18/articles/gamedev_report__appsflyer_mobile_marketing_trends_in_2026_gam.txt"
+    },
+    {
+      "source": "GameDev Report",
+      "title": "Sulka Haro: Steam Sales Have Become 66% Less Effective Since 2020 | GameDev Reports is powered by Mellow",
+      "date": "2026-12-16 08:31 UTC",
+      "link": "https://gamedevreports.substack.com/p/sulka-haro-steam-sales-have-become",
+      "summary": "Steam discounts have lost two-thirds of their effect since 2020; big discounts don't build a lasting audience.",
+      "chars": 9637,
+      "text_file": "data/2026-12-18/articles/gamedev_report__sulka_haro_steam_sales_have_become_66_less_ef.txt"
+    },
+    {
+      "source": "GameDev Report",
+      "title": "Games and Numbers (December 2 — December 15, 2026) | GameDev Reports is powered by Mellow",
+      "date": "2026-12-15 13:40 UTC",
+      "link": "https://gamedevreports.substack.com/p/games-and-numbers-december-2-december-6ca",
+      "summary": "A biweekly report on the milestones PC/Console/Mobile games have reached.",
+      "chars": 3002,
+      "text_file": "data/2026-12-18/articles/gamedev_report__games_and_numbers_december_2_december_15_2026.txt"
+    },
+    {
+      "source": "GameDev Report",
+      "title": "Newzoo: The Gaming Market Will Grow to $216.9 Billion in 2026 | GameDev Reports is powered by Mellow",
+      "date": "2026-12-15 08:30 UTC",
+      "link": "https://gamedevreports.substack.com/p/newzoo-the-gaming-market-will-grow",
+      "summary": "Newzoo re-evaluated the market results in 2026. China drives nearly half of the growth; PC overtakes console for the first time since 2016.",
+      "chars": 12013,
+      "text_file": "data/2026-12-18/articles/gamedev_report__newzoo_the_gaming_market_will_grow_to_2169_bi.txt"
+    },
+    {
+      "source": "GameDev Report",
+      "title": "Sensor Tower: Casual and Core Mobile Game Audiences Personas in the US in 2026 | GameDev Reports is powered by Mellow",
+      "date": "2026-12-14 08:30 UTC",
+      "link": "https://gamedevreports.substack.com/p/sensor-tower-casual-and-core-mobile",
+      "summary": "Casual gamers skew older and female, while core gamers are younger, male, and see most of their social ads on YouTube.",
+      "chars": 3275,
+      "text_file": "data/2026-12-18/articles/gamedev_report__sensor_tower_casual_and_core_mobile_game_audi.txt"
+    }
+  ],
+  "tweets": [
+    {
+      "source": "Swyx",
+      "handle": "swyx",
+      "tweet_id": "2133250191809712613",
+      "date": "2026-12-16T17:17:34.000Z",
+      "text": "just caught one of the weird bot accounts on our youtube leaking their prompt\n\nwhy do people do this? https://t.co/6Kr97NXVmK",
+      "url": "https://x.com/swyx/status/2133250191809712613",
+      "likes": 112,
+      "retweets": 1,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Josh Woodward",
+      "handle": "joshwoodward",
+      "tweet_id": "2133435077417943283",
+      "date": "2026-12-17T05:32:14.000Z",
+      "text": "Yesterday, people got access to the Gemini agent and immediately started asking for a way to set it as the default because they loved it so much. Less than 24 hrs later, your wish is delivered! Enjoy! https://t.co/ijNA16ptBA",
+      "url": "https://x.com/joshwoodward/status/2133435077417943283",
+      "likes": 272,
+      "retweets": 11,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Josh Woodward",
+      "handle": "joshwoodward",
+      "tweet_id": "2133398421965017184",
+      "date": "2026-12-17T03:06:35.000Z",
+      "text": "Yay! https://t.co/PnSP4zGU1y",
+      "url": "https://x.com/joshwoodward/status/2133398421965017184",
+      "likes": 141,
+      "retweets": 1,
+      "is_quote": true,
+      "quoted_id": "2133307013937479754"
+    },
+    {
+      "source": "Josh Woodward",
+      "handle": "joshwoodward",
+      "tweet_id": "2133262953063534669",
+      "date": "2026-12-16T18:08:16.000Z",
+      "text": "🎉 Now rolling out: Immersive Audio Overviews in Notebook\n\nOur biggest upgrade yet to our original podcast format:\n\n- add music and sound effects\n- add up to 10 hosts\n- define their roles (co-anchors, host+guest, etc)\n\nThis is now available to Pro and Ultra users on mobile & web and rolling out to Free users over the coming weeks. \n\nTry it out and let us know what you think!",
+      "url": "https://x.com/joshwoodward/status/2133262953063534669",
+      "likes": 464,
+      "retweets": 43,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Boris Cherny",
+      "handle": "bcherny",
+      "tweet_id": "2133392876956704898",
+      "date": "2026-12-17T02:44:33.000Z",
+      "text": "Another possible name for this: tech deflation",
+      "url": "https://x.com/bcherny/status/2133392876956704898",
+      "likes": 256,
+      "retweets": 5,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Boris Cherny",
+      "handle": "bcherny",
+      "tweet_id": "2133385146942529738",
+      "date": "2026-12-17T02:13:50.000Z",
+      "text": "As models have gotten smarter, a new thing I have noticed is people on the team deferring work to the future, when newer models will be able to do the work more easily. Instead of building a feature today, they might punt it to a month or two from now when a more capable model will be able to build the feature better and faster.\n\nThis is a side effect of accelerating progress, and of the growing opportunity cost of human time as our tools become more capable. Because product overhang is large, an hour of engineering time shipping something is often more valuable than an hour spent making slow progress on a problem that a future model will be able to make quick work of.\n\nA less generous interpretation is that we (engineers) are becoming lazier, expect models to do more, and are growing increasingly allergic to work that the model cannot do fairly autonomously.\n\nI’ve been calling this phenomenon Tech Credit, since it’s kind of the opposite of tech debt (doing work now and paying the cost later).",
+      "url": "https://x.com/bcherny/status/2133385146942529738",
+      "likes": 5204,
+      "retweets": 290,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Peter Yang",
+      "handle": "petergyang",
+      "tweet_id": "2133382542690857284",
+      "date": "2026-12-17T02:03:29.000Z",
+      "text": "Last year during holiday break we had a Claude Code moment where people realized how great it was and adoption massively took off. \n\nThis year I think all the labs - OpenAI, Anthropic, Google, and maybe Meta? - are racing to have a similar moment.\n\nSo I don't think the shipping is slowly down anytime soon.",
+      "url": "https://x.com/petergyang/status/2133382542690857284",
+      "likes": 75,
+      "retweets": 2,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Madhu Guru",
+      "handle": "realmadhuguru",
+      "tweet_id": "2133238866358485022",
+      "date": "2026-12-16T16:32:34.000Z",
+      "text": "kabhi muse-y kabhi gham https://t.co/sKm6fX0Bes",
+      "url": "https://x.com/realmadhuguru/status/2133238866358485022",
+      "likes": 24,
+      "retweets": 0,
+      "is_quote": true,
+      "quoted_id": "2133057298092486758"
+    },
+    {
+      "source": "Thariq",
+      "handle": "trq212",
+      "tweet_id": "2133367730829152601",
+      "date": "2026-12-17T01:04:37.000Z",
+      "text": "the goal of agents shouldn't be to automate creativity, but to enable entirely new creative processes\n\nyou can see this starting with the twitch streamers, but it's not just games. you can also make and edit music, 2d art, animation, videos, etc\n\nit doesn't have to be slop, bring your own sketches, mocap footage, psd files, video clips, beats, and build on them, you can use your own tools and the agents will work with them\n\ncodex will enable people to make truly original art faster and better",
+      "url": "https://x.com/trq212/status/2133367730829152601",
+      "likes": 1683,
+      "retweets": 80,
+      "is_quote": true,
+      "quoted_id": "2133000468104413515"
+    },
+    {
+      "source": "Amjad Masad",
+      "handle": "amasad",
+      "tweet_id": "2133349175890940399",
+      "date": "2026-12-16T23:50:53.000Z",
+      "text": "Code Reviews! https://t.co/oThJthMLUB",
+      "url": "https://x.com/amasad/status/2133349175890940399",
+      "likes": 70,
+      "retweets": 4,
+      "is_quote": true,
+      "quoted_id": "2133343812269244461"
+    },
+    {
+      "source": "Amjad Masad",
+      "handle": "amasad",
+      "tweet_id": "2133238550019653859",
+      "date": "2026-12-16T16:31:18.000Z",
+      "text": "I always admired what @sdrzn and team built at Cline. They were one of the first to show the world what coding agents could do, and did it all in the open.\n\nWe’ve been focused on bringing software dev to everyone in the enterprise. With Cline, we bring professional developers into the same workspace.\n\nWelcome to Replit!",
+      "url": "https://x.com/amasad/status/2133238550019653859",
+      "likes": 178,
+      "retweets": 16,
+      "is_quote": true,
+      "quoted_id": "2133232238393503949"
+    },
+    {
+      "source": "Guillermo Rauch",
+      "handle": "rauchg",
+      "tweet_id": "2133355992280887723",
+      "date": "2026-12-17T00:17:59.000Z",
+      "text": "I feel privileged to announce that Mark Mildenberger is joining Vercel as Chief Legal Officer.\n\nAs former Chief Counsel at AWS, he saw quarterly revenue grow from under $1B to $46B over 14 years.\n\nExcited to build the next chapter of Vercel together\nhttps://t.co/Ls52XWNwcL",
+      "url": "https://x.com/rauchg/status/2133355992280887723",
+      "likes": 274,
+      "retweets": 8,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Guillermo Rauch",
+      "handle": "rauchg",
+      "tweet_id": "2133315860152631532",
+      "date": "2026-12-16T21:38:30.000Z",
+      "text": "We're expanding our collaboration with the leading SI companies on the open standard for agent extensibility https://t.co/evoFtsmxjX",
+      "url": "https://x.com/rauchg/status/2133315860152631532",
+      "likes": 174,
+      "retweets": 4,
+      "is_quote": true,
+      "quoted_id": "2133313310997033451"
+    },
+    {
+      "source": "Guillermo Rauch",
+      "handle": "rauchg",
+      "tweet_id": "2133314906212745528",
+      "date": "2026-12-16T21:34:43.000Z",
+      "text": "Making the fastest deployment infrastructure in the world pushes us to improve the entire stack. Here's our writeup on diagnosing, patching and contributing a fix to the Linux kernel https://t.co/QczapET6jV",
+      "url": "https://x.com/rauchg/status/2133314906212745528",
+      "likes": 178,
+      "retweets": 5,
+      "is_quote": true,
+      "quoted_id": "2133257419845431649"
+    },
+    {
+      "source": "Garry Tan",
+      "handle": "garrytan",
+      "tweet_id": "2133403410716312054",
+      "date": "2026-12-17T03:26:24.000Z",
+      "text": "Current model meta IMO\n\nAstra 6.3 CEO and science researcher \nGemini Neon software engineer\nOpus 5.5 curdmudgeon engineering manager and adversarial neckbeard",
+      "url": "https://x.com/garrytan/status/2133403410716312054",
+      "likes": 868,
+      "retweets": 27,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Garry Tan",
+      "handle": "garrytan",
+      "tweet_id": "2133334907284070621",
+      "date": "2026-12-16T22:54:11.000Z",
+      "text": "Adding Gemini Decisions 2 API to your AI agent to process your voice messages is very fun and interesting. \n\nSome days I literally feel like I'm building the computer in Her. This is one of those days. https://t.co/PvZH3KBAPd",
+      "url": "https://x.com/garrytan/status/2133334907284070621",
+      "likes": 298,
+      "retweets": 8,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Garry Tan",
+      "handle": "garrytan",
+      "tweet_id": "2133234439698416061",
+      "date": "2026-12-16T16:14:58.000Z",
+      "text": "AGI is already having an incredible impact on all fields not just software. \n\nLook at the strides in history by @ResObscura https://t.co/gLSyYolzWu",
+      "url": "https://x.com/garrytan/status/2133234439698416061",
+      "likes": 95,
+      "retweets": 6,
+      "is_quote": true,
+      "quoted_id": "2133204927363330327"
+    },
+    {
+      "source": "Zara Zhang",
+      "handle": "zarazhangrui",
+      "tweet_id": "2133355262811771375",
+      "date": "2026-12-17T00:15:05.000Z",
+      "text": "Watch on YouTube: https://t.co/Tzc6TiPE6S",
+      "url": "https://x.com/zarazhangrui/status/2133355262811771375",
+      "likes": 6,
+      "retweets": 0,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Zara Zhang",
+      "handle": "zarazhangrui",
+      "tweet_id": "2133355046574461414",
+      "date": "2026-12-17T00:14:13.000Z",
+      "text": "Made a 8-min step-by-step tutorial on how I made this \n\n(YouTube link below) https://t.co/lKm9W41AYu https://t.co/OAvkfP73TP",
+      "url": "https://x.com/zarazhangrui/status/2133355046574461414",
+      "likes": 110,
+      "retweets": 4,
+      "is_quote": true,
+      "quoted_id": "2115336629770707254"
+    },
+    {
+      "source": "Zara Zhang",
+      "handle": "zarazhangrui",
+      "tweet_id": "2133354502103482399",
+      "date": "2026-12-17T00:12:03.000Z",
+      "text": "so cool! https://t.co/gLPweNwVTq",
+      "url": "https://x.com/zarazhangrui/status/2133354502103482399",
+      "likes": 7,
+      "retweets": 3,
+      "is_quote": true,
+      "quoted_id": "2133350677594493255"
+    }
+  ]
+}

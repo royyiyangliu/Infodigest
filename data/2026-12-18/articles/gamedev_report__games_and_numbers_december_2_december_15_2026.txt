@@ -1,0 +1,41 @@
+Source  : GameDev Report
+Title   : Games and Numbers (December 2 — December 15, 2026) | GameDev Reports is powered by Mellow
+Date    : 2026-12-15 13:40 UTC
+Link    : https://gamedevreports.substack.com/p/games-and-numbers-december-2-december-6ca
+────────────────────────────────────────────────────────────
+
+GTA VI
+According to Alinea Analytics, Rockstar Games' GTA VI sold 60 million copies in 21 days
+. GTA V took 869 days to reach this milestone. Rockstar hasn't updated its official figures since the first day of sales.
+A word from our sponsor
+The right artist for your game rarely lives down the street. Mellow takes distance out of the equation: contracts with IP and NDA clauses, cross-border compliance, and payments, all in one flow. Hire for talent, not for location.
+See how it works →
+According to Circana, GTA VI has become the best-selling physical game of 2026 in the US
+. It took just three days. This is the country's biggest physical launch since The Legend of Zelda: Tears of the Kingdom in 2023, both in copies and in revenue. And there's no disc in the box, only a download code.
+According to Sensor Tower, the daily audience of all other games fell by 38% on PlayStation and by 25% on Xbox in the 11 days after GTA VI's release
+. Call of Duty lost 56% of its players on PlayStation and 48% on Xbox.
+PC/Console games
+HITMAN World of Assassination by IO Interactive has surpassed 28 million copies sold and reached 88 million players
+. The studio's next goal is 100 million players.
+Capcom's Street Fighter 6 has sold over 8 million copies
+. The game came out in June 2023, and the latest million copies took about half a year to sell.
+Crimson Desert by Pearl Abyss has surpassed 7 million copies sold
+. The game came out in March 2026, and 2 million copies were sold in the first 24 hours.
+Drunken Goddess Reflux by Alliance Arts and WHO YOU sold over 2 million copies in four days
+. It's Russian roulette with a demoness for $4.99. By release, the game had gathered one million wishlists.
+Onimusha: Way of the Sword by Capcom has been bought over 2 million times
+. The game came out in September 2026. It's the first full-fledged entry in the series in 20 years.
+Professor Layton and the New World of Steam by LEVEL5 sold over 500 thousand copies within a day of release
+.
+Mobile games
+According to Sensor Tower, Candy Crush Saga by King has earned over $15 billion from in-app purchases
+. It took a little over 14 years. Among games, only Honor of Kings had passed this mark before.
+According to AppMagic, Infinity Nikki by Infold Games generated $67.9 million in net mobile revenue over two years
+. China accounted for 61% of it. The estimate does not include the PC and PS5 versions or the web shop.
+Tools and platforms
+According to COREBLAZER, over 50 million people in China use Steam every month
+. During major holidays, the audience approaches 100 million. COREBLAZER is Hypergryph's investment arm.
+Events
+Drake's concert in Fortnite drew over 19 million concurrent players
+. Epic Games calls it the biggest event in the game's history. The previous record was 15.3 million at the Galactus event in 2020.
+To receive new posts and support my work, consider becoming a free or paid subscriber. Paid subscribers have access to the GameDev Reports MCP & a set of additional features.

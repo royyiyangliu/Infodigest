@@ -1,0 +1,42 @@
+Source  : GameDev Report
+Title   : Sensor Tower: Gaming Market Predictions for 2027 | GameDev Reports is powered by Mellow
+Date    : 2026-12-17 13:40 UTC
+Link    : https://gamedevreports.substack.com/p/sensor-tower-gaming-market-predictions
+────────────────────────────────────────────────────────────
+
+Sensor Tower released a report with seven predictions for 2027, covering AI, mobile apps, and games. As usual, I’m focusing on games and will only briefly touch on the other segments.
+2026 figures include Sensor Tower’s projection through the end of the year.
+GameDev Reports - powered by Mellow  is a reader-supported publication. To receive new posts and support my work, consider becoming a free or paid subscriber.
+PC and Console
+Data from Video Game Insights (Sensor Tower). Only premium games on Steam, PlayStation, and Xbox are included.
+In November 2026, when GTA VI launched, premium games on consoles earned $5.77 billion, 289% more than in October. PlayStation accounted for $4.36 billion, and Xbox for $1.41 billion.
+A word from our sponsor
+The right artist for your game rarely lives down the street. Mellow takes distance out of the equation: contracts with IP and NDA clauses, cross-border compliance, and payments, all in one flow. Hire for talent, not for location.
+See how it works →
+Premium games on Steam earned $915 million in November, down from $1.08 billion in October. But GTA VI isn’t available on Steam.
+Steam’s share of premium game revenue will fall to 41% in 2026 (from 46.1% in 2025). Sensor Tower expects GTA VI console sales to decline in 2027, bringing Steam’s share up to 48%.
+By units sold, Steam’s share grew to 62% in 2026 from 57.9% a year earlier. The forecast for 2027 is 65%.
+❗️It seems that Steam’s revenue share was calculated without Xbox, even though the chart lists all three platforms. Based on the monthly revenue in the same report, Steam had 43% in Q2’26, while the chart shows 53.3%. That number is valid only by comparing Steam with PlayStation.
+Mobile Game Web Shops
+Sensor Tower tracks 343 mobile game web shops in the US. All revenue below is monthly and comes only from US web shops. Web shop revenue data is based on the company’s own methodology.
+Sensor Tower estimates that 124 mobile games earned between $100,000 and $1 million through web shops in October 2026. In January 2024, 45 games earned that amount.
+Another 44 games earned between $1 million and $5 million, and 15 games earned more than $5 million. In January 2024, there were 10 and 3 such games, respectively.
+By December 2027, 228 games are forecast to earn more than $100,000 a month through web shops (+20% YoY). Growth will slow down: in 2026, the number of such games will grow 56%, from 122 to 190.
+Most of the growth will come from the middle segment. The number of games earning between $100,000 and $1 million will reach 158, up 29 from December 2026. The number of games earning more than $1 million will grow by 9.
+More than a third of the games earning over $1 million a month through web shops are casino games. There were 22 of them in October 2026, up from 11 a year earlier.
+RPG and Puzzle follow (8 games each), and Strategy is third (7 games). In early 2024, none of them were puzzle games.
+Mobile Game and App Releases
+In 2026, 3.55 million new apps and games will be released on the App Store and Google Play, 2.5 times as many as in 2025 (1.43 million). In 2027, Sensor Tower expects 6.75 million releases (+90% YoY).
+Looking back to 2012, the previous record was set in 2017, with 2.72 million releases. AI is the main driver of growth in the number of apps.
+In 2026, ~674,000 games will be released, more than three times as many as in 2025 (~205,000). The forecast for 2027 is ~1.6 million.
+Games are the largest category by release count on both stores. On Google Play, game releases will grow 261% in 2026, the fastest growth among the top 15 categories. On iOS, it will grow 215%.
+❗️That hasn’t led to more downloads, though. According to Sensor Tower data, mobile games were downloaded 40.6 billion times in January–November 2026 (-9.7% YoY). And the number of new games with more than 1 million downloads is almost the same as a year ago: 870 vs. 875.
+Beyond Games
+People will spend 99.5 billion hours in generative AI mobile apps in 2026, twice as many as in 2025 (47.7 billion hours). Growth is forecast to continue in 2027, reaching 168 billion hours (+69% YoY).
+By the end of 2027, generative AI apps will account for 3.3% of all time spent in non-gaming apps. Only social networks and utilities will have a larger share. Social networks’ share, meanwhile, will fall below 70%.
+Gaming companies don’t advertise much on ChatGPT yet. In 2026, they account for 1.3% of ad spend on the service in the US. For comparison, games account for 6% of all digital ad spend in the country. Sensor Tower expects their ChatGPT share to grow to 2.1% in 2027.
+In October 2026, prediction market apps (Kalshi, Polymarket) were opened 432 million times in the US, almost 8 times as many as a year earlier. The forecast for 2027 is more than 8 billion sessions. That is about a third of all sportsbook and prediction market sessions, up from 15.9% in 2026.
+However, sportsbook apps are opened less often: 1.83 billion sessions in October 2026 vs. 2.47 billion a year earlier.
+By US downloads, Kalshi and Polymarket overtook all sportsbook apps in 2026. According to Sensor Tower data, Kalshi was downloaded 18.6 million times in January–October, Polymarket 8 million times, and DraftKings 5.2 million times.
+Source
+To receive new posts and support my work, consider becoming a free or paid subscriber. Paid subscribers have access to the GameDev Reports MCP & a set of additional features.

@@ -1,0 +1,58 @@
+Source  : GameDev Report
+Title   : AppsFlyer: Mobile Marketing Trends in 2026 | GameDev Reports is powered by Mellow
+Date    : 2026-12-17 08:30 UTC
+Link    : https://gamedevreports.substack.com/p/appsflyer-mobile-marketing-trends
+────────────────────────────────────────────────────────────
+
+AppsFlyer analyzed 67 billion paid installs (January–October 2025 and January–October 2026), 108 billion retargeting conversions, and 45,000 apps.
+2026 spend is a projection: actual data from January 1 to November 20, plus an estimate for the rest of the year based on the same days in 2025. AppsFlyer calculates the total market size based on its market share (using Sensor Tower data).
+User Acquisition Spend
+UA spend across all mobile apps will reach $102 billion in 2026 (+20% YoY). iOS will account for $51.5 billion, and Android for $50.6 billion.
+A word from our sponsor
+You found the right contractor, and they said yes. Now there’s a contract to draft, an NDA to sign, and a cross-border payment to set up. Mellow handles all of it in one flow — contracts with IP and NDA clauses, compliant payments, and every document in one place.
+See how it works →
+Games will spend $41 billion on user acquisition (+32% YoY), and non-gaming apps will spend $61.1 billion (+12% YoY).
+❗️In its
+January report
+, AppsFlyer estimated games’ UA spend in 2025 at $25 billion. The company now uses a new methodology, which puts 2025 at ~$31 billion. So the numbers from the two reports can’t be compared directly.
+Games’ ad spend is growing at nearly the same rate on both platforms. In 2026, it will reach $22.6 billion on iOS (+31.5% YoY) and $18.36 billion on Android (+32.49% YoY).
+Lifestyle & Puzzle (+46% YoY) and Casino (+37% YoY) drove the growth in games. However, Action & Strategy marketing budgets fell 4% YoY.
+One of the main reasons for the growth in spend is more expensive traffic. On a like-for-like basis, CPI grew 37% YoY in games and just 4% in non-gaming apps. Average CPI across all apps rose from $1.12 to $1.41 (+26% YoY).
+CPI in games is growing faster than marketing spend. Most likely, games will get no more paid installs for this money than last year. For comparison,
+Adjust
+reports that CPI in games had already grown 30% in 2025.
+❗️Meanwhile, games’ store revenue is declining. According to
+Sensor Tower
+estimates, mobile games’ IAP revenue fell 6.9% YoY in Q3’26, and downloads fell 8% YoY. However, Sensor Tower doesn’t count D2C payments or ad revenue.
+AppsFlyer also links the growth in UA spend to AI: apps have become easier to make, and competition for users has intensified. Sensor Tower estimates that ~560,000 new apps were released on the App Store in H1’26, twice as many as a year earlier. Downloads grew just 2% over the same period.
+❗️The country numbers cover all apps, not just games.
+Among the 15 countries in the report, companies spend the most on UA in the US: $41.4 billion. Japan is second ($6.1 billion), and Germany is third ($4.27 billion).
+Spend is growing fastest in Mexico (+91.37% YoY on iOS and +41.63% YoY on Android) and Brazil (+83.75% YoY and +41.53% YoY, respectively). In the US, spend grew 39.26% YoY on iOS and 12.39% YoY on Android.
+On iOS, Canada saw the biggest drop (-29.39% YoY). On Android, spend fell in India (-12.79% YoY), the Philippines (-12.54% YoY), and Vietnam (-10.83% YoY).
+AppsFlyer expects UA spend to keep growing in 2027, but more slowly than in 2026.
+Retargeting
+Retargeting spend across all apps will reach $40.3 billion in 2026 (+51% YoY). Shopping apps account for about half of it ($20.4 billion). AppsFlyer notes that Meta drove most of the growth.
+Games will spend $2.4 billion on retargeting in 2026 (+83% YoY): $1.27 billion on iOS (+122.57% YoY) and $1.14 billion on Android (+52.31% YoY).
+Despite the rapid growth, retargeting accounts for less than 6% of games’ total marketing spend. For non-gaming apps, it’s ~38%.
+ChatGPT Ads
+ChatGPT ads opened to advertisers in February 2026. AppsFlyer has been collecting data on them since July.
+Installs from ChatGPT ads grew 182% in October vs. September and 2,095% vs. August. But this growth comes from a very low base. Ads account for only ~9% of ChatGPT installs; the remaining ~91% are organic.
+Software accounts for 42.2% of installs from ChatGPT ads (I’m not quite sure what AppsFlyer includes in this category). Jobs & Education (9.8%) and Finance (9.8%) apps follow.
+Games account for only 1.1% of installs, the lowest share among the categories in the report. AppsFlyer suggests that ad formats are the reason. Games buy traffic mostly through video and playables, and ChatGPT doesn’t offer them yet.
+By country, the US (27.2%), India (24.2%), and Brazil (10.1%) lead.
+Cross-Platform Players and Web
+AppsFlyer defines cross-platform users as those active on more than one platform: mobile apps, web, CTV, PC, or console.
+In games, cross-platform users make up 9.2% of the audience but generate 32.2% of revenue. In non-gaming apps, they make up 6.9% of users and generate 18.5% of revenue.
+APAC has the highest share of cross-platform players (11.4%) who generate 37.7% of revenue. In North America, 6% of players generate 25.7% of revenue; in EMEA, 6.5% of players generate 25.6%. The report has no gaming data for LATAM.
+❗️The most engaged users are more likely to play on several platforms. They might have paid more than others anyway.
+The conversion data below covers October 6 to November 4, 2026.
+In mobile games, 59% of conversions are new users from paid traffic, and 36% are new users from organic. Retargeting accounts for just 4.9%.
+On the web, however, retargeting accounts for 58.2% of games’ conversions. Organic brings in 27.8%, and paid traffic 14%. The picture is the same in APAC, North America, and EMEA.
+AppsFlyer suggests that existing players return on the web through web shops, CRM campaigns, and login links. Mobile devices bring in most of the new users.
+AI Agents
+AppsFlyer looked at which AI agents users create in its Agent Hub service.
+Marketers most often create agents for retention and funnel analysis (18.4%), executive reports (15.8%), geo and market analysis (13.2%), and anomaly detection (13.2%).
+~32% of agents monitor metrics and send an alert if something goes wrong. Another ~12% recommend which channels to scale and which to cut.
+AppsFlyer expects agents to start changing bids and campaign settings on their own in 2027. eMarketer forecasts that ad buying through AI agents in the US will exceed $5 billion in 2027.
+Source
+To receive new posts and support my work, consider becoming a free or paid subscriber. Paid subscribers have access to the GameDev Reports MCP & a set of additional features.

@@ -1,0 +1,89 @@
+Source  : GameDev Report
+Title   : Newzoo: The Gaming Market Will Grow to $216.9 Billion in 2026 | GameDev Reports is powered by Mellow
+Date    : 2026-12-15 08:30 UTC
+Link    : https://gamedevreports.substack.com/p/newzoo-the-gaming-market-will-grow
+────────────────────────────────────────────────────────────
+
+Newzoo counts player spending on games, in-game purchases, and subscriptions before taxes. Hardware and advertising are excluded. Market forecasts come from the November update of the Global Games Market Report. Revenue for individual games covers only digital sales in the US, the UK, Germany, France, Spain, and Italy. Engagement covers PC, PlayStation, and Xbox across 37 markets (excluding China and India).
+The Market
+Newzoo forecasts that the gaming market will earn $216.9 billion in 2026 (+7.6% YoY). By 2029, it should grow to $247.4 billion, a 4.5% CAGR for 2026-2029.
+That is $2.9 billion more than the company expected in the summer.
+In August and September
+, the forecast for 2026 was $213.9 billion (+6.1% YoY), and $242.8 billion for 2029.
+A word from our sponsor
+You found the right contractor, and they said yes. Now there’s a contract to draft, an NDA to sign, and a cross-border payment to set up. Mellow handles all of it in one flow — contracts with IP and NDA clauses, compliant payments, and every document in one place.
+See how it works →
+The forecast was raised mainly because of China. Chinese publishers’ first-half results came in well ahead of expectations, and the RMB strengthened against the dollar. Expected growth for the Chinese market in 2026 rose from 6.3% to 12.6% (+$3.4 billion).
+The forecast for Europe, North America, and the rest of the world was raised slightly. Japan (weaker yen and a mobile decline) and South Korea, by contrast, were downgraded.
+The number of spenders will reach 1.65 billion by the end of 2026 (+4.7% YoY), and ARPPU will grow 2.8% to $131. In September, Newzoo expected ARPPU to grow only 1.4%, to $129.6.
+PC will earn $47.4 billion in 2026 (+8.8% YoY), and console $47.3 billion (+6.0% YoY). PC will overtake console in revenue for the first time since 2016, if only by a little.
+PC got the biggest upgrade: in August, Newzoo expected $45.9 billion in revenue (+5.3% YoY). Console expectations rose from $46.9 billion to $47.3 billion. In the new iteration, mobile games will earn $122.1 billion (+7.7% YoY), against $121.1 billion in the August forecast.
+According to Newzoo, the Chinese market will grow 12.6% to $61.5 billion, adding $6.9 billion. China accounts for about 45% of all global market growth.
+Nearly half of that growth comes from the RMB exchange rate (+5.7 percentage points). But even without it, the Chinese market would grow by $3.8 billion, more than any other country.
+❗️Analysts’ estimates for China differ sharply.
+In September, Niko Partners
+expected the market to grow 4% in 2026, to $53.9 billion.
+CADPA
+, meanwhile, counted 12.17% growth in yuan in H1’26 based on official data. The difference may come down to methodology: Newzoo and Niko Partners model player spending, while CADPA relies on Chinese platforms’ and developers' revenue.
+The European market will grow 7.5%, and the North American market 5.8%.
+The Japanese (-1.9%) and South Korean (-0.3%) markets will decline slightly in dollar terms, mostly because of weaker local currencies. At constant currency, Japan grows 4.3%, and Korea 1.3%.
+Mobile is the weak spot in both markets. In Japan, revenue is falling at The Pokémon Company and Aniplex; in Korea, 4X strategy games aren’t doing as well as they have recently. On PC in Korea, Dungeon & Fighter declined.
+Newzoo now expects the next generation of PlayStation and Xbox in late 2028, because of rising memory and component prices. In September, the company modeled their launch in late 2027.
+In 2027, console growth is forecast to slow to 3.3%, because GTA VI raises the base sharply in 2026. Through 2029, PC will grow fastest of all segments (5.7% a year, against 5.2% in the September forecast), and console will grow slowest (2.6% a year).
+PC and Console
+On PC, Chinese publishers drove most of the growth. NetEase and Tencent grew in the first half on Where Winds Meet, Delta Force, and Valorant.
+In the US and Europe, overhauled live-service games came back. From January to September, Overwatch’s PC revenue grew 107% after its February relaunch, and Diablo IV’s rose 151% on the Lord of Hatred expansion.
+The recovery is narrow, though. Of the 239 live-service titles Newzoo tracks, only 80 grew on PC from January to September, down from 95 in 2025.
+Console growth rests on full-game sales. GTA VI will lift that revenue by 24% (in August, Newzoo expected +17.5%). Nintendo’s game revenue grew 36% in the first half, driven by first-party releases.
+Console in-game revenue (microtransactions, DLC, and in-game subscriptions), however, will fall 15.4%. Fortnite, Call of Duty, and annual sports titles are declining. In the US and Europe, from January to September, Fortnite’s revenue fell 16% across PC and console; Call of Duty’s fell 10.6% on PC and 11.8% on console.
+Console microtransactions will fall 17% in 2026 and, per the forecast, return to growth in 2027 (+5.6%). Newzoo assumes GTA VI’s online mode will launch that year, and expectations for it are high. For scale, GTA V still had 14.9 million MAU on PlayStation and Xbox across 37 markets in September 2026.
+GTA VI
+GTA VI pre-orders opened on June 25 and brought in about $180 million in digital sales across six Western markets in the first week. That is the strongest pre-order start Newzoo has ever tracked.
+In July, Newzoo projected that the game would earn $3.25 billion to $5.2 billion by the end of launch week (
+digest
+). Take-Two later reported $3.79 billion in day-one retail sales and 32.5 million copies sold before release. So the game landed within Newzoo’s range in a single day.
+GTA VI reshaped the release calendar. Only two AAA titles launched on PlayStation or Xbox in the six weeks before its release, against 10 in the same window in 2025 and 8 in 2024.
+By age, the pre-order audience matches premium game buyers overall. Women, however, make up less than 15% of it, compared with 27% of all premium game buyers.
+84% of pre-order buyers had bought another premium game in the previous year. The other 16% had not, which is one reason Newzoo expects GTA VI to help grow the market rather than simply redistribute player spending.
+The Mobile Market
+Mobile games will grow 7.7% to $122.1 billion. China will account for 56% of that growth, or $4.9 billion in absolute terms.
+Outside China, puzzle games drive most of the growth, led by titles released since 2024.
+Growth markets (Latin America, the Middle East and Africa, and Central, Southern, and Southeast Asia) bring in 81% of new mobile spenders, but only 20% of revenue growth.
+In Q3’26, D2C revenue grew 31-58% YoY at four of the five publishers Newzoo tracks, while store revenue fell at all five. In September, Newzoo wrote that by Q1’26, D2C brought in at least 39% of gaming revenue at four of the five tracked publishers.
+Store rules are loosening too. Eight markets changed them between May 2025 and October 2026, several adding new payment options. More changes are scheduled through 2027.
+Acquiring new players is getting more expensive. According to AppsFlyer, the average cost per install for Android games rose from $0.45 in Q1’25 to $0.77 in Q3’26. Both paid and organic installs are falling.
+Playtime
+In H1’26, premium live-service games logged 13.3 billion hours on PC and console (+13% YoY), even as total playtime fell 4%.
+On PC, people played these games 31% more, and on console 5% more. That is despite total console playtime falling 10%.
+In 2025, premium live-service games accounted for 24.1% of all time spent on PC, PlayStation, and Xbox (25.6 billion hours). It is one of three categories that have gained share since 2021, along with Roblox and other premium games.
+That growth comes from sequels, not new IP. Six franchises added 4.1 billion hours in 2021-2025, and only one of them, ARC Raiders, is a new IP. PvE and extraction games accounted for more than 90% of the premium live-service category’s net growth.
+A year after launch, premium live-service games keep about twice the audience of other premium games and three times that of F2P titles. At the end of its first year, the median title still holds 35% of its launch-window peak audience.
+Roblox
+Roblox was the most-played game on PC and console by hours from January to October 2026: 7.38 billion hours (+7.1% YoY) across 37 markets, excluding China and India.
+In H1’26, growth was +15% YoY (
+Newzoo’s Roblox report recap
+). So from July to October, people played Roblox on PC and console about as much as a year earlier.
+Trends on the platform get picked up very quickly. According to Kotaku and RoWatcher, 26 clones of Meccha Chameleon appeared on Roblox within three weeks of its June release.
+A certain segment of Roblox players spends money on games more often. 80% of Roblox players aged 16 and over spent money on games in the past six months, compared with 59% of those who don’t play Roblox.
+Players and Prices
+According to the Global Gamer Study 2026 (36 markets), 80.6% of the online population aged 10-65 plays games. Only 48.3% of players call themselves gamers, though.
+48.2% of players are women. 76.9% of players play on mobile, 45.4% on PC, and 45.3% on console. 45.6% of respondents watched gaming live streams in the past year.
+A word from our sponsor
+You found the right contractor, and they said yes. Now there’s a contract to draft, an NDA to sign, and a cross-border payment to set up. Mellow handles all of it in one flow — contracts with IP and NDA clauses, compliant payments, and every document in one place.
+See how it works →
+The most-played genres are adventure (44.2%), puzzle (38.6%), and shooter (37.1%).
+Most often, premium PC and console games are bought after waiting for a good offer or discount: 38% of buyers do this. 31% buy a bundle at launch, and 28% pre-order.
+New Releases and Friendslop
+From January to September, games released in 2026 accounted for 30.4% of digital PC and console revenue across six Western markets. A year earlier, the new-release share for the same period was lower, at 27.0%. Total revenue was nearly flat over the period (+1.0%), and GTA VI pre-orders drove part of the growth.
+Revenue spread across more games. The top 20 titles’ share fell from 43.1% to 38.1%.
+Tomodachi Life: Living the Dream was the top-earning new release of H1’26. It’s important to note, though, that the sales data covers only six markets.
+On PC, Forza Horizon 6, Subnautica 2, and Crimson Desert led new releases from January to September. In September, its launch month, Wardogs narrowly beat Fortnite to become the month's highest-earning PC game.
+181 new PC releases earned more than $1 million from January to September, up from 156 a year earlier, despite fewer launches this year.
+❗️Newzoo defines friendslop as low-cost, PC-first co-op games built to play with friends: Lethal Company, R.E.P.O., PEAK, Schedule I, and Meccha Chameleon. There is no industry definition, so the company tracks a basket of 24 titles.
+From January 2024 to October 2026, these games earned about $690 million in digital revenue across six Western markets.
+In 2025, friendslop games earned $339 million with an average MAU of 9.5 million. In the first ten months of 2026, they earned $237 million, still well below last year’s full-year total. Average MAU, meanwhile, grew to 10.6 million, with a record 19.6 million in August.
+Nine of the 24 titles Newzoo tracks launched in 2026. Schedule I, R.E.P.O., and PEAK account for nearly half of the revenue.
+A typical title earns about 60% of its total revenue in its first three months.
+According to Newzoo, people play friendslop games with the same group of friends. As of August 2026, 58% of PEAK players on Steam had also played R.E.P.O., and about half the players of PEAK, R.E.P.O., Schedule I, and Chained Together had played Lethal Company. Normally, popular PC games share 8.5% of their audience.
+Source
+To receive new posts and support my work, consider becoming a free or paid subscriber. Paid subscribers have access to the GameDev Reports MCP & a set of additional features.

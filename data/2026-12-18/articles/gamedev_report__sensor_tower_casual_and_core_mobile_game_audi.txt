@@ -1,0 +1,24 @@
+Source  : GameDev Report
+Title   : Sensor Tower: Casual and Core Mobile Game Audiences Personas in the US in 2026 | GameDev Reports is powered by Mellow
+Date    : 2026-12-14 08:30 UTC
+Link    : https://gamedevreports.substack.com/p/sensor-tower-casual-and-core-mobile
+────────────────────────────────────────────────────────────
+
+Sensor Tower released its Persona Showdown 2026 report based on Audience Insights data. The product combines mobile app data with digital advertising data. The report compares four pairs of closely related audiences; I will focus only on the gaming part.
+In Audience Insights, a Persona represents the most engaged users (by time spent) of apps in the relevant category. Under this methodology, casual gamers play mobile games with easy-to-grasp mechanics (Candy Crush Saga, Among Us, Project Makeover), while core gamers play strategy and action games (Call of Duty: Mobile, Clash of Clans, Marvel Contest of Champions).
+The data covers January–October 2026, US only.
+58% of casual gamers in the US are women. Among core gamers, however, 62% are men.
+A word from our sponsor
+If a contractor drew it, the answer depends on the contract — and without one, it might not be you. Mellow contracts cover IP rights and NDAs from day one, so every asset belongs to your studio and your project stays confidential. Payments and compliance run in the same flow.
+See how it works →
+The casual audience is older: 44% of these players are 45+, and the largest age group is 55+ (27%). More than half of core gamers (52%) are under 35, and the largest group is 25-34 (30%).
+❗️Individual games show a much stronger gender skew. According to Sensor Tower estimates for January–October 2026, women make up 70% of Candy Crush Saga’s US audience, 67% of Royal Match’s, and 90% of Project Makeover’s. Call of Duty: Mobile’s audience, meanwhile, is 73% male, and Clash of Clans’ is 87% male.
+Core gamers earn more on average. 36% of core players fall into the top two income tiers, compared with 25% of casual players. More than a third of casual gamers (36%) are in the bottom 20% by income.
+❗️This covers all social ad impressions the audience sees, not just game ads.
+Facebook accounts for 27% of all social ad impressions that casual gamers see. That is nearly 3x the share for core gamers (10%). Another 22% of casual gamers’ impressions come from Instagram.
+Core gamers see social ads mostly on YouTube (33% of impressions vs. 19% for casual gamers). Instagram is second (17%), and TikTok is third (15% vs. 7% for the casual audience).
+Sensor Tower also looked at which other (non-gaming) personas these players are more likely to belong to. An affinity score above 1.00x means the audience is more likely than the general population to belong to that group. For example, casual gamers are 1.9x more likely than average to use telehealth services (Telehealth Patients) and 1.85x more likely to use mental health apps (Mental Health Enthusiasts).
+Core gamers are more into games. Their top overlaps are Console Gamers (1.82x) and PC Gamers (1.64x), followed by manga and anime fans (1.61x). Interestingly, both audiences are also more likely than average to play hypercasual games (1.85x for Casual Gamers and 1.84x for Core Gamers).
+Sensor Tower suggests casual game developers try health and lifestyle themes in their creatives, while core game publishers could work with console, PC, and anime communities.
+Source
+To receive new posts and support my work, consider becoming a free or paid subscriber. Paid subscribers have access to the GameDev Reports MCP & a set of additional features.
