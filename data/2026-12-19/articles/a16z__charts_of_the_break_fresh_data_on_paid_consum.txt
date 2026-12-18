@@ -1,0 +1,122 @@
+Source  : a16z
+Title   : Charts of the Break: Fresh Data On Paid Consumer AI
+Date    : 2026-12-18 15:20 UTC
+Link    : https://www.a16z.news/p/charts-of-the-break-peering-into
+────────────────────────────────────────────────────────────
+
+Please enjoy our last Charts of the Week of 2026. Happy holidays and see everyone in the 2027!
+Fresh New Data On Paid Consumer AI Adoption
+Charts has variously riffed on the possibility of agents as the killer AI consumer app, whether
+shopping agents
+,
+furry friend agents
+,
+mobile game agents
+, or some other kind of agents.
+That said, it’s easy to overlook the more obvious possibilities for the killer consumer app, which are the models (and their chat/code interfaces), themselves. Fortunately, courtesy of some excellent fresh data from the PNC Economics team, we’ve got an updated look on actual consumer spending for AI. It turns out that growth is accelerating, but that there is still plenty of runway left to go.
+Adoption is accelerating
+As of the end of November, 6.1% of US households (in PNC’s sample) were paying for AI. That’s small in the big scheme of things, but it’s also more than 2x what it was at the beginning of the year:
+The amount each paying household spends per month (on average) has leveled off (for now) at around $30/month, so while the number of paying households is growing, the average amount they are paying is not.
+A good single blended metric to track paid adoption across the entire sample is simply “avg. $/100 households” (i.e. the orange line on the chart above)—it’s sort of like “AI spend per capita.” That accounts for both the share of households paying and the amount that they pay. On that basis, the average payment per 100 households (paying or not), is just under $180/m, or roughly 2.5x what it was at the beginning of the year.
+What should be clear is that the paid consumer market is growing and that increased penetration—which really took off over the summer—has been driving growth, far more than higher prices:
+Household penetration was roughly doubling yoy from July ‘25 to March ‘26, after which growth slowed down a bit to a still sizable 82.5% yoy . . . but then in July, growth once again began accelerating, and hasn’t stopped accelerating, since (at least through the end of November, when the data ends). By contrast, spend/payer growth peaked at close to 30% yoy, but has since decelerated to ~18% in the latest read.
+Again, increased penetration is the story, here.  While it’s still definitely very early—6% of households leaves 94% of households left to go, if I’m doing the math correctly—it’s not often that one sees a reacceleration in paid adoption (like AI experienced over the summer) after the first early adoption wave.
+Which models do the adopters choose?
+In terms of who is capturing share, ChatGPT clearly stands apart, accounting for over two-thirds of paying households (and a lot of the recent acceleration in growth):
+All
+of Claude, Gemini and Grok have increased penetration YTD—which is notable in its own right—but ChatGPT had the most substantial acceleration in July, going from ~2.5% to 4.4% in just a few months. July also happens to be when ChatGPT Work was launched, which may indicate that consumers are ready and willing to pay for better capabilities, but it’s hard to know for sure.
+In terms of where the incremental spend went, that too is largely a ChatGPT story:
+On a monthly basis, Claude captured the lion’s share of incremental new spending from January to May, but then growth flipped in favor of ChatGPT. Over the last 12 months, slightly more than half of new consumer spending has gone to ChatGPT.
+Now, if you’re quick with maths, you might have noticed that penetration share and spending share don’t entirely line up, e.g. Grok has a bare 0.2% of paying households, but still 8.5% of net-new spending. The obvious implication is that different vendors are charging different rates, and the data most definitely bears that out:
+Mean monthly spending per paying household is much higher—more than double—for Grok and Claude than it is for ChatGPT and Gemini. In other words, unlike the broader trend, Grok, and to a lesser extent, Claude, have driven growth with price more so than penetration (although Claude’s $/household has declined considerably since the peak earlier in the year).
+The rise and fall of Claude $/payer seems to track the launch of Cowork (with early adopters driving monthly payments up) and eventually the May compute deal with SpaceX, whereby Claude doubled the 5-hour usage limits (helping increase penetration, but decrease $/payer).
+For Grok, the big July jump in monthly payments aligns with the rollout of the higher priced SuperGrok Plus and Heavy tiers, which is why total spending on Grok increased over 80% mom, with just a ~25% increase in paying households.
+Both of those stand in contrast to ChatGPT, which has held $/payer pretty steady, while maintaining the biggest gains in overall adoption. In all events, it’s a pretty good look at the growth/price tradeoffs that the different labs are grappling with (differently).
+The other neat thing, however, is that consumer AI is looking less and less like a zero-sum competition. The share of households paying for more than one AI vendor has grown pretty steadily since the beginning of 2025, notwithstanding the recent wiggles:
+Again, in the big scheme of things, this is small—10.4% of 6.1% means that just ~0.6% of households are paying for more than one AI vendor—but the share is growing, and has been for almost two full years.
+As another fun reminder of just how early everything still is, there was in fact an
+original
+killer consumer AI app, that has since lost its crown:
+Midjourney, the discord bot and forum that did fun but unpredictable text-to-image generation, used to capture ~60% of all consumer AI spending (in PNC’s data, at least) way back in ‘22-’23. Now it accounts for just a tiny fraction (0.4%).
+Obviously, that 60% was a much larger slice of a much smaller pie (and no disrespect to Midjourney, which deserves credit as an early accelerant and to this day is still doing its thing)—the real point is that things can and do change very quickly, and they probably will change again, still.
+Which households are paying for AI?
+Back to the story at hand, however, Charts was also curious to see who in particular was paying for consumer AI. PNC has data on that too.
+In terms of which households are deciding to pay for AI, it’s predominantly higher-income households, but lower- and middle-income households are catching up:
+Keeping in mind that more than a quarter of households have an unknown income status:
+higher-income households account for ~46% of spend, with both higher penetration, and higher monthly payment amounts.
+That being said, growth rates for middle-income households, and more recently, lower-income households, have both pulled ahead (off admittedly lower bases).
+One obvious interpretation is that it’s not just higher-income service workers finding value in more powerful AI capabilities, which is very much a welcome trend.
+In any event, with thanks to PNC for sharing their data, the bigger picture is pretty clear: paid consumer AI adoption is relatively small, but growing very rapidly. It’s not exactly a crowded field, per se, but the landscape does evolve both quickly and bigly, so there’s a decent chance the next six months won’t look like the previous six months. And of course, it’s all just so early.
+Forecasting The Future Is Hard
+It’s the end of the year, which is always a fun time to look back at predictions, and it just so happens that researchers at the St. Louis Fed did exactly that: they looked back at aggregated Blue Chip 2026 forecasts for big macro indicators (collected at the end of 2025) to see how they did.
+Well, it turns out that predicting the future is pretty hard:
+Blue Chip forecasts missed on all of CPI inflation, Unemployment, and the 10-year yield, while only GDP growth was barely in range (and the year is technically not over yet)—to be clear, “actual” in this case refers to the Blue Chip forecast for year-end as of the
+December 2026
+survey, so the margin for error is much smaller, but we don’t yet know the actual actual, if that makes sense.
+Still, it’s pretty clear the Blue Chips missed. OK, fine, but in their defense, this was a wild and crazy year. We had tariffs. We had Hormuz. We had Ukraine. Who could have predicted all of that?
+Fair enough. It turns out, though, that historically, Blue Chippers missing the actuals is more likely than not:
+Using forecasts from as far back as 1993, CPI has been the only indicator within range of more than half of the forecasts—for everything else, actuals fall outside of the forecasted range more than 50% of the time. Blue Chips are basically no better than a coin flip.
+Again, it turns out that predicting the future is awfully hard.
+Charts was curious though, to see what prediction markets anticipated for 2026, and although it’s not a perfect proxy, it does appear like Kalshi markets (from January) performed a bit better than Blue Chips:
+The weight of the Kalshi odds for GDP strongly favored 2%+ and assigned a 75% chance of 2.5%+, both closer to actual than the consensus Blue Chip of 1.9%.
+Likewise, for unemployment, Kalshi odds favored 4.3%+, which is still higher than actual, but missed by less than the Blue Chip consensus 4.5%.
+Only on inflation did the Blue Chip consensus get closer to actual, where Kalshi was pricing something closer to 2.3%, Blue Chip consensus was 2.9%, and actual CPI turned out to be higher than both at ~3.5%.
+Again, this is a very unscientific approach to comparing prediction markets to professional forecasters, so take it for what you will, but there’s been
+other research that indicates prediction markets have done a relatively good job
+of pricing macro indicators, so take
+that
+for what you will, as well.
+DoorDash Says The SF Office Lunch Is So Back
+DoorDash published
+some fresh data
+on the changing shape of the delivery market, and this is just a slice. It’s interesting because food-spending habits can certainly reflect underlying behavioral shifts and trends that sometimes reflect bigger structural changes, but sometimes they’re also just fun to observe.
+The first observation is that downtown lunch in SF is more than just back, it’s more popular than ever:
+Downtown SF’s share of lunch orders tracked roughly in-line with Chicago’s (and to a lesser extent Denver’s) post-pandemic recovery, but as of 2024, something big changed. While downtown Chicago’s share of lunch orders has just recently barely recovered its pre-pandemic baseline, Downtown SF’s share has skyrocketed to ~60% higher than it was before.
+Did something big happen around 2024 that would bring people back to the office in downtown SF? Who knows. Someone should look into that.
+In terms of which neighborhoods specifically are driving the change, there too there are some clear outliers:
+The Financial District has increased its share of DoorDash lunch orders by nearly 15pp, which is so much higher than any other neighborhood, it breaks the scale. Elsewhere, only Chinatown, The Presidio, and North Beach, have seen any increase in share.
+In other words, it’s pretty clear where the relative uptick in lunchtime action has been.
+Nationwide, if you use lunch-ordering as a proxy, there have been some fairly broad-based gains for return-to-office, but the distribution varies a lot:
+The share of lunch orders going to an office address grew 1.2% yoy on average, with some clear outliers in SF, NY, and Laredo, TX (which is more likely a DoorDash penetration story, than a return-to-office one, since very few people in Laredo work from home).
+Elsewhere, some notable markets saw declines, including Seattle and Denver, where the ordered-to-office share dipped ~1.5%. Virginia also experienced some sizable declines, for reasons unknown.
+Another fun observation that DoorDash makes revolves around where people get more or less bang-for-the-buck when it comes to ordering out.
+By comparing DoorDash’s own Restaurant Price Index to local wage gains, there are some cities where wages grew a lot more quickly than prices (and some cities where the opposite happened):
+Note that this is a ‘25 v. ‘24 comparison, and it uses the BLS OEWS composite 3-year survey data for its wage benchmarks—that matters because (a) the ‘26 data hasn’t been published yet; and (b) because it’s a 3-year survey, it tends to offer a different view of wage changes than other data sets.
+Still, in 2025 (according to this data at least), diners in Austin, Chicago and Seattle experienced big gains in affordability, while diners in NY, Miami, and SF discovered that the price of dining grew more quickly than their incomes. Good for Austin. Not so good for SF.
+Fortunately, though, ‘26 appears to tell a different story. In this case, by comparing the Doordash RPI to ADP pay growth data for ‘26 (again, since the BLS series hasn’t been published yet), it seems like ordering out got
+more
+affordable in most cities (and especially large cities):
+In all of Austin, NY, SF, Miami, Seattle, Chicago, and Boston, wages grew more quickly than prices. For very large cities, where the opposite happened, really only LA stands out for being a laggard.
+Anyways, the whole report is a fun read. The takeaways for Charts is that return-to-office is definitely happening to some extent, but the distribution is very uneven. In SF especially, downtown lunchtime ordering has surged, but it’s happened in NY and elsewhere, too. And fortunately, for most people, lunch may be a tad more affordable, as well.
+He who dies with the most toys, wins
+Since Charts is on a consumer-kick today, let’s stick with the theme. We started with Consumer AI, and we’re going to end with a consumer trend that’s basically the opposite of that: Toys (and Collectibles). This little vignette was inspired by a post from
+Jason Thomas of Carlyle
+, but Charts is going to take it in a slightly different direction.
+It turns out that people are spending a lot more on toys, and the upward inflection has happened fairly recently:
+Retail sales at toy stores have jumped ~23% yoy, which outside of the dramatic pandemic swings, is an unprecedented leap for the category. This is an industry that averaged just a few percentage points of annual growth for decades, with its best recent years hitting ~5%. You have to go all the way back to the 90s for double-digit yoy sales growth, and even then, growth is half of what it’s been this year.
+So demand for toys, knick-knacks, collectibles and the like is through the roof. Why that is, is anyone’s guess. Nostalgia? Peter-Panism? An indoor kid version of touching grass? Who knows. Charts will let someone else offer the socio-cultural explanation, however, and focus on something else: this big surge in toy spending reflects something of a big industry change beneath the surface.
+For decades, toymakers and sellers more or less grew on volume, and competed on price. Through combinations of manufacturing efficiency and outsourcing, toys got progressively cheaper over the years, and companies focused on selling as many of them as they could. Recently, though, the industry has completely flipped its approach. Whether it was a post-pandemic realization or something else, the Toys etc. industry has apparently discovered that people are very willing to pay higher prices (and so charging higher prices is precisely what the toy industry has done).
+For the toys etc. category, spending has increased double-digits, but beneath the surface, you can see that
+this time
+the increase is driven mostly by price rather than volume:
+For years, volume was the prime mover and pricing was generally a negative drag on sales growth—that was true even during the pandemic reopening supply-chain snagglepuss surge, when sales skyrocketed, but prices barely moved. Since the beginning of the year, however, it’s pricing that’s increasingly been doing the vast majority of the growth work, and that’s unprecedented for the industry.
+Sure, Charts, but that’s just inflation, right?
+Well, no, not necessarily. Toys were hit with some pretty stiff tariffs early on and toy prices did rise . . . but not at first, and probably not because of tariffs:
+Toy prices didn’t actually rise all that much with tariffs. Quite the opposite really—prices began to rise substantially
+after
+the Supreme Court’s ruling against tariffs, and after the tariff refunds started to hit the wires. Is it possible that higher prices were a delayed pass through? Sure, it’s possible, but it seems more likely that toymakers raised prices for other reasons, the simplest of which is that toymakers realized that demand would support substantially higher prices than they thought possible.
+Another way to see that this is a demand, not a COGS, price story is in margins. Leading toymakers have experienced a dramatic rise in gross margins since before the pandemic, with a lot of those gains coming quite recently:
+These assorted toymakers, who run the full gamut from classic toys, table top games, collectibles, and in Hasbro’s case, Magic: The Gathering, have seen margin growth from 10%-28%. And again, these are historically, not high margin businesses.
+It appears that after years of assuming that people would only buy more toys if toys got cheaper, the industry has happily discovered that actually, people are very willing to pay higher prices, and still drive more sales.
+Again, why that is, Charts can only speculate, but it is reminiscent of a fun chart (refreshed) from State of Markets II:
+According to PriceCharting, a Pokemon base set has been a better investment than the QQQ.
+Collectibles keep cooking. Go figure.
+It’s also likely that for similar reasons, the run on collectibles has led to a much bigger jump in sales for specialty toy stores, more so than the toy category as a whole:
+Specialty stores have experienced roughly 2x the yoy growth of the toy category.
+It’s hard to explain why exactly specialty stores sales growth has outrun the category of toys, but one very plausible explanation is that specialty stores have the particular sorts of toys, collectibles, and games that people seem to really want . . . and consistent with the price of Pokemon, it would appear that people seem to really, really want collectibles.
+Subscribe now
+This newsletter is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice. Furthermore, this content is not investment advice, nor is it intended for use by any investors or prospective investors in any a16z funds. This newsletter may link to other websites or contain other information obtained from third-party sources - a16z has not independently verified nor makes any representations about the current or enduring accuracy of such information. If this content includes third-party advertisements, a16z has not reviewed such advertisements and does not endorse any advertising content or related companies contained therein. Any investments or portfolio companies mentioned, referred to, or described are not representative of all investments in vehicles managed by a16z; visit
+https://a16z.com/investment-list/
+for a full list of investments. Other important information can be found at
+a16z.com/disclosures
+. You’re receiving this newsletter since you opted in earlier; if you would like to opt out of future newsletters you may unsubscribe immediately.
