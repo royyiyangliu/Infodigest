@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-19T23:32:30.632443+00:00",
+  "stats": {
+    "tweets": 5,
+    "podcasts": 1,
+    "articles": 0
+  },
+  "tweets": [
+    {
+      "author": "Swyx",
+      "handle": "swyx",
+      "summary_zh": "Latent Space 播客主理人、AI Engineer 大会创始人 Swyx（@swyx）专访 Atlassian CEO Mike Cannon-Brookes：他回顾自己在 2015 年 $TEAM IPO 时（营收约 **3 亿美元**）就写过看多报告，如今 Atlassian ARR 已逼近 **78 亿美元**，其 AI 叙事是“上下文为王、协作仍是答案、人与 Agent 的团队协作”。产品层面，Jira 已能把需求文档与团队决策连接到 Claude Code/Codex/Cursor 并追踪每次会话，Teamwork Graph 提供上下文使输出质量提升 **44%**、token 消耗减少 **48%**，Rovo agents 将上下文转化为全平台搜索与对话。他还提到 Atlassian 内部深度践行 AI 原生工程，甚至用 AI “vibe 克隆”了一个完整的 Loom 仅用于演示。"
+    },
+    {
+      "author": "Josh Woodward",
+      "handle": "joshwoodward",
+      "summary_zh": "Google 副总裁、Gemini 应用与 Google Labs 负责人 Josh Woodward（@joshwoodward）宣布 Gemini 上线新模型 **Gemini Helium**，称其在多步骤、多轮任务上速度快且准确。此外 Gemini 在 Android 与 iOS 上新增语速调节功能，可在 **0.75x 至 2x** 之间设置，适用于 Gemini Live 及所有朗读内容。"
+    },
+    {
+      "author": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "summary_zh": "OpenAI Codex 负责人 Thibault Sottiaux（@thsottiaux）宣布 ChatGPT 实时视频与音频功能正向所有付费套餐推出，语音质量与智能水平均有大幅升级。他还在回应用户呼声时表示“重置”将于明天太平洋时间下午 **4 点**前上线，并以“Merry GPT-6.3 Astra”作节日调侃。"
+    },
+    {
+      "author": "Peter Yang",
+      "handle": "petergyang",
+      "summary_zh": "产品经理、AI 内容创作者 Peter Yang（@petergyang）做出大胆预测：**2027 年**全球白领将面临真实的大规模岗位替代，多数公司的大部分白领工作 AI 可端到端完成，或只需原先 **1/10** 的人手。他认为即便 AI 推动科学等领域快速突破，习惯于按部就班“爬公司阶梯”的知识工作者也很难转向需要自主探索的高能动性模式，短期阵痛难免，长期则可能带来更有意义的工作。"
+    },
+    {
+      "author": "Guillermo Rauch",
+      "handle": "rauchg",
+      "summary_zh": "Vercel 首席执行官 Guillermo Rauch（@rauchg）披露，Vercel Security Review 上线前 **6 周**已修复 **11 万+** 个漏洞，其中 **2.7 万**个为严重或高危，最大价值在于从源头阻止漏洞被发布。同时 Vercel 推出期待已久的 **5 美元**套餐。"
+    }
+  ],
+  "podcasts": [
+    {
+      "source": "Latent Space",
+      "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+      "date": "2026-12-18 15:00 UTC",
+      "duration": "",
+      "link": "https://www.youtube.com/@LatentSpacePod",
+      "summary_zh": "Latent Space 专访 Atlassian（TEAM）CEO Mike Cannon-Brookes。核心观点：“黑灯工厂（dark factory）让 AI 自己造软件”是“彻头彻尾的扯淡”，人机协作仍是主线，问题不在“要不要审查”，而在“哪些需要审查”。\n\n**公司定位**：平台服务数十万家公司、数千万用户，覆盖约 **85%-90%** 的财富 500 强；软件团队约占用户 **30%**，其余是业务、服务、运营等团队。上市已 **10 年**（约 **42** 次财报电话会），IPO 前一直自筹资金；R&D 投入在纳斯达克长期排第一，销售与市场费用占比最低。内部约 **3 万**员工，R&D 近 **1 万**人，正在推动全员从 AI “新手到原生”（novice to native）。\n\n**AI 产品与护城河**：\n- 发布“智能体多人协作协议” AMP，把人机协作分成结对、委派、来回协作、自主智能体等几种模式，嵌在 Jira、Confluence、Trello、Loom 等人用的界面里，不认为大家会一直待在终端里工作。\n- 上下文层 Teamwork Graph 8 年前就开始建，已超 **2,500 亿**个对象和连接，单个客户可超 **1 亿**；团队从 **5-10 人**扩到约 **1,000 人**。它是强类型图谱（能统一识别 GitHub/GitLab/Bitbucket 的 PR、Google Sheets、SharePoint 的文档），同等任务可省 **20%-40%+** 的 token。新增 agent session 入图并转成记忆；他更推荐 CLI（比 MCP 更省 token）。\n- 内部“故事工厂”：自动把 PR 和代码变成 4K 营销视频，可切换暗色模式、做多语言和本地化改编，用来解决“软件造得多、用户感知不到”的问题。\n\n**DX 与 SDLC 指数**：覆盖 **30 万+** 工程师、数百家公司（同一类别满 **10** 家以上才开放匿名对比）。趋势：token 支出在**下降**，“刷 token 的夏天”过去，企业开始重视 ROI；AI 代码的存活率在 **10 月**明显变化，可能说明垃圾代码变少，但他提醒一个月不算趋势。主要瓶颈是 CI 等待、PR 审查和开发环境维护。\n\n**其他判断**：顶尖开发者和普通开发者的差距短期会拉大，但最佳实践会扩散（“巫师走出高塔”），长期差距会收窄；按外包方自己估的故事点付费有“通胀”风险。他本人曾因夜里跑任务一晚烧掉几千美元 token。收购的 Browser Company 旗下 Dia 已上线 Windows 版，称未来 **1-2 个月**有重大发布。"
+    }
+  ],
+  "articles": []
+}
