@@ -1,0 +1,73 @@
+Source  : Citrini
+Title   : 27 Trades for 2027
+Date    : 2026-12-20 19:22 UTC
+Link    : https://www.citriniresearch.com/p/27-trades-for-2027
+────────────────────────────────────────────────────────────
+
+Introduction
+Welcome to our fourth
+annual installment of our year-end trades. Every year it gets predictably longer. Linear growth is nice for a change.
+One of the biggest challenges in writing investment research is the question of duration. Many of the “biggest risks” often don’t matter today. Our sun, eventually, will explode –
+but what’s the trade?
+We try to suspend multiple timeframes in parallel in our minds, even when they lead to diverging implications – treading a tightrope of random walks and long arcs. How well we actually
+achieve
+this balance is a harder question. When the scorecard is tallied daily, the market’s loss-minimization function tends to optimize for the next token rather than the tome.
+When Citrini Research is at its best, it identifies the moment these two perspectives align and compound:
+coherence
+. When we err, it’s often because the two are out of step:
+dissonance
+. Getting caught by perky price action and a story two years too early.
+Part of this is trying to recognize cycles. If you look back at our early writings on the AI infra boom, we saw an extraordinary technology in its infancy
+and
+the potential for an overshoot in investment and market expectations – fiber, railroads and all that. Still, when you see a party forming, you should head for the punchbowl. Our first major call and source of outperformance was a concentrated bet on the AI infrastructure cycle beginning at our index’s inception mid-2023.
+Since 2023, our stance has remained pretty bullish and optimistic at its core, even as the exact expression has shifted.
+It is ironic that our thought-piece
+2028 Global Intelligence Crisis
+earned us headlines as AI doomers. In reality, we’ve made our reputation as AI bulls.
+For roughly three years, this was a “rising tide lifts all boats” trade…but it feels like something changed.
+Early this year we grew more and more wary of excess enthusiasm and began to shift exposure. We cut exposure to things like memory and semiconductors (too) early, then began shifting from semiconductors and supply chains to infrastructure software and
+Agentic Utilities
+in March.
+Of course we’re far from perfect – we’ve both stepped in bear traps and gotten burned on momentum turns. Despite our reallocation, we remained heavily exposed to the “AI factor,” leading to underperformance vs. the index from June to September.
+In our November
+State of the Themes
+, we made some waves calling for
+“The End of the Trade (as we know it)”.
+The TLDR was that the market likely passed peak growth expectations for AI infrastructure but the broader economy was showing expansionary, potentially late-cycle dynamics. Under the market’s hood, the breakdown in momentum and beta seemed to be more than a flash in the pan, and our portfolio response was to effectively short beta in the AI complex and rotate into some low-vol and lower valuation names as well as into new hardware expressions with stronger tailwinds, like the PQC hardware refresh cycle.
+At a very minimum, this approach shielded us from the November volatility. Still, there’s a long way to go to sort this all out, and there’s a possibility that we might have dodged a bullet (last month’s wipeout) by stepping in front of a bullet train (next month’s ripper).
+The next coding-esque token incinerator could drop tomorrow and lead to another step-change surge in lab revenue –
+Cyber
+?
+Biotech
+?
+Archaeology
+? Who knows.
+The market has a way of gradually ignoring fundamentals before rapidly repricing them – we just witnessed a textbook case.
+Today’s environment demands a healthy dose of humility and dynamism. Humility in understanding that today’s unrealized gains can be ruthlessly clawed back tomorrow. Dynamism in recognizing that the novel narratives of a month ago are now consensus. No one is immune to reflexivity.
+From our view, the “AI buildout” question remains a real risk, even after the repricing that’s already occurred. In the year ahead, the uncertain path of this investment cycle will go beyond first-order players, and reach into debt markets, labor markets, the broader economy, and policy.
+At the same time, “rotation” feels long in the tooth, and “defensives” may have the most risk going forward. We will continue to refine the Citrindex. But that’s not our goal today.
+The purpose of 27 Trades for 2027 is to suppress immediate gratification and market noise.
+We want to expand our creativity and explore the art of the possible in the year ahead. What does AI diffusion really mean? What cyclical inflections are on the horizon?
+Should I be buying real estate in Stockholm?
+These are the important questions that 27 Trades for 2027 answers.
+A Lookback at 2026
+To give you a sense of how this process works, here’s how our 26 Trades
+(actually 33)
+for 2026 have played out since we
+published last year
+.
+There’s a wide range of outcomes – fortunately most have landed in positive territory with the median result handily exceeding the index. Equally interesting is to look at
+when different baskets performed
+.
+Relative performance between baskets also shows us how the markets can shift preference and narratives. The clearest example is in two AI expressions: buildout (physical materials that go into chips) and efficiency (companies cutting headcounts). For the first half of the year, the market rewarded those building AI and punished the perceived “losers” – this dynamic reversed starkly in June.
+Our two baskets for major “event driven” trades hinging on the
+World Cup
+and
+GOP Loses House
+(on 2026 Midterms) peaked right as those events occurred.
+The World Cup
+basket hasn’t been that great a basket, but it
+was
+a good basket in the months leading up to the event. That is still useful.
+Think of this as a menu for the year ahead.
+Read more

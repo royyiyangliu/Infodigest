@@ -1,0 +1,989 @@
+Source  : Unsupervised Learning
+Title   : Ep 100: The State of Compute With Sail CEO Neil Movva
+Date    : 2026-12-17 13:55 UTC
+Link    : https://www.youtube.com/@RedpointAI
+────────────────────────────────────────────────────────────
+
+Speaker 1 | 00:00 - 00:25
+This is where you had to credit NVIDIA's role in the ecosystem. NVIDIA knows that economies of scale that go to cloud compute would generally favor the hyperscalers and their associates as an anthropic of an AI, just sucking up all the supply in the world. They would, given the chance. NVIDIA wants a healthy, diverse ecosystem of people who can buy their chips. Because they play the five or ten year game as opposed to the one year game, they have explicitly allocated more and more computes to the long tail.
+
+Speaker 1 | 00:25 - 00:32
+Maybe only half of the compute goes to the large concentrated players, and that's why you have all these small neo clouds popping up with a thousand chips here and there.
+
+Speaker 2 | 00:36 - 01:05
+Neil from Sale Research is one of my favorite Redpoint founders to ask literally any question I have about what's happening in AI. Today on unsupervised learning, I was joined by my colleague Renee Shah to give Neil a laundry list of the top questions in the landscape today. We hit on what's happening in the compute markets post the election and NVIDIA scandal. We talked about his take on Leopold's letter, and and that NVIDIA is challenged by a lot of these better AI chip design models. We talked about how the neocloud market actually evolved and where Neil thinks it's headed over time.
+
+Speaker 2 | 01:05 - 01:20
+And we hit on a bunch of anything else that was really, top of mind. I I hope you guys have as much fun as I did hearing from Neil on all these topics. I think you'll really enjoy the conversation. Without further ado, curious. So, Neil, I've been excited to have you on unsupervised learning for a while.
+
+Speaker 2 | 01:20 - 01:47
+I mean, addition to obviously being a a Redpoint portfolio company, you are, like, one of the smartest thinkers, I think, out there on the inference market, on everything happening in the hardware world, on just, like, where this whole ecosystem's going. I feel like things have been especially volatile these these past weeks and months. And so as I was thinking about where to start, I figured... I I think our listeners would just love to get your kind of, like, state of the union today with the midterm elections and a lot of fears around what that means. And then, you know, these rumors that like, wait.
+
+Speaker 2 | 01:47 - 01:50
+Is... Our compute prices starting to go down? So what is happening in compute today?
+
+Speaker 1 | 01:50 - 01:57
+Wonderful way to start. Well, delight to be here. Thank you for having me. Yeah. Let's start with the the midterms and what they mean for data centers.
+
+Speaker 1 | 01:57 - 02:19
+So data centers are changing for sure. It is very unpopular to build a large hulking facility in the middle of a population center. It's gonna be very difficult to get new approvals on that. So a lot of the designs we've had or people have basically gotten approval for in 2027 are gonna proceed as planned. But any net new supply looking a little bit dicey, especially for the larger sizes.
+
+Speaker 1 | 02:19 - 02:50
+And I think the industry has reacted by trying to become less obtrusive with the data centers. And so one way we've seen this happen is there's a lot of discussion of modular data centers now. This is something that, you know, we've been excited about for quite some time for other reasons, actually. But modular data centers offer this promise that maybe you can just push the data center out to the fringes of of land and and society that people don't actually wanna live near anyway. And so that's one way that we're seeing industry adapt is like, let's just push the data centers out and and deal with the power challenges and networking challenges.
+
+Speaker 1 | 02:50 - 03:14
+It's easier than getting political approval at this point. Beyond that, I I do think that there is a concern around... Well, all overnight, it seems like 20% of the demand for NVIDIA chips has has gone away. As in we won't be able to sell to a certain class of customers anymore. And so when you take 20% of demand out of a market, well, you get to learn how how strong the supply curve is or how strong the demand curve is underneath that.
+
+Speaker 1 | 03:14 - 03:33
+And I think that's still shaking out. We we don't have clear signals. There are whispers and rumors of like, oh, 10,000 GB300s became available in Malaysia overnight with no buyer. Come in and, you know, try try to do some emergency bidding. I can tell you from our perspective, we haven't seen the asking rate of new data centers that are, you know, contracting for the next three years.
+
+Speaker 1 | 03:33 - 03:44
+We haven't seen that go down. Because in in that sense, those guys are... They already have their cost bases. They already paid for the chips, like, three months ago or or more. Their profitability doesn't change quite a quite a bit yet.
+
+Speaker 1 | 03:44 - 03:58
+I think we will see more distressed supply that's being offloaded from someone who had the chips that wasn't supposed to have the chips, maybe has to find a new buyer. We could see that happening, but generally speaking, we're not seeing a huge downturn in prices yet. Are seeing prices continue to increase.
+
+Speaker 2 | 03:58 - 04:17
+With all this stuff happening or politically in The US, like, we've obviously seen this rise of, like, international neoclouds. Everyone's like, well, stuff's in the stuff in The US is hard, so we should go build this in, you know, in South America where there's power or, you know, Africa, India, all sorts of places. Like, what's your view on on, like, the the international landscape and and the relative appeal of that today?
+
+Speaker 1 | 04:17 - 04:48
+Well, I'm very excited. I I do think there's gonna be a lot of countries that are really, really quick at at kind of finding identifying sites that have abundant power and and abundant, like, I I guess, like, labor to to operate these data centers and and generally more positive views on on what compute can do for a local economy. There will be more countries that are excited to participate here. That said, I think everyone's waiting for more clarity on what's gonna happen with generally export control on GPU. Certainly, there are some friendly geos that are gonna be, I think, well positioned.
+
+Speaker 1 | 04:48 - 05:05
+I think a lot of LatAm is actually really well positioned here or Canada. But then when we talk about APAC, it starts to get really specific country by country. And then Europe is the same way. I think there's gonna be a lot of push for sovereign AI in Europe. We're seeing a lot of excitement there, but that really means that we want European data centers to serve European companies.
+
+Speaker 1 | 05:05 - 05:20
+I'm not so sure about American companies buying from European data centers. It just may not be price competitive. That's roughly what we're seeing right now, but it's too soon to say. I can tell you my personal perspective is that if a deal looks too good to be true, you should be a little careful. We
+
+Speaker 2 | 05:20 - 05:21
+we have we
+
+Speaker 1 | 05:21 - 05:32
+have been offered many interesting deals in APAC, especially in Malaysia that, you know, in retrospect, do seem like they were the mega speed data centers. And I think I'm glad that we didn't take them.
+
+Speaker 2 | 05:32 - 05:42
+I think one thing that, like, our listeners would find fascinating is just like, I feel like you're like this dealmaker. Right? You're like, it feel... And it feels like the compute market is a little bit like the wild west today. Like, maybe at some point, it will standardize a bit more, but I...
+
+Speaker 2 | 05:42 - 05:56
+I'm always surprised at how much this gets done on, like, late night WhatsApps or whatnot. Like, what does it actually look like sitting in your seat, like, figuring out where to get capacity and compute? And, like, how how do these conversations unfold, and how how structured, like, kind of is this market today?
+
+Speaker 1 | 05:56 - 06:08
+It is a shocking amount of WhatsApp conversations late at night. A lot of, like, you know, you gotta go meet the person, look them in the eye, and build that trust directly. Because, basically, nothing is real until you've wired 30,000,000 for it, essentially.
+
+Speaker 2 | 06:09 - 06:09
+That's what we said.
+
+Speaker 1 | 06:09 - 06:13
+Yes. Right. Right. Yeah. Maybe less than we all know.
+
+Speaker 1 | 06:13 - 06:28
+Okay. And so that's really true for compute. You basically... Whenever you're soliciting buyers for a cluster, you have to be farming, like, five or 10 people in parallel. And so from our perspective, when we are offered a cluster, we assume the hit rate on that cluster is gonna be, like, south of 20%.
+
+Speaker 1 | 06:28 - 06:54
+Very low odds that we actually get it because, well, we know there's other buyers, and other buyers may have more or less diligence than we have. And we have a pretty long list of of questions, compliance questions, but mostly performance questions. Like, we need to make sure we know what we're buying. We cannot tolerate the the bills of materials that we're seeing just, like, circulated around around the space, just like, know, a lot of people don't know what they're selling. Like, they don't know how to talk about the CPU, the GPU, the storage.
+
+Speaker 1 | 06:54 - 06:59
+And you... It's pulling teeth, you know, working through brokers, especially. Oh my god. Brokers. We can talk about that for hours.
+
+Speaker 1 | 06:59 - 07:01
+There's a ton of brokers out there.
+
+Speaker 2 | 07:01 - 07:01
+Who are
+
+Speaker 1 | 07:01 - 07:13
+these people? Honestly, enterprising young people who just wanna make, like, 5% spread. And they, you know, they know a guy who knows a guy. And, typically, we've seen up to, like, five layers of brokers in some deals. It's really incredible.
+
+Speaker 1 | 07:13 - 07:30
+The best way to get through that is to basically, like, start asking some technical questions on, you you know, know, InfiniBand. They don't know InfiniBand versus Rocky, you know, big big problem. And then otherwise, like, you really wanna go see photos of the site. Sometimes people on my team, like Alison, she she has a ton of hustle. She just gets out there, gets on a plane, goes and flies to the data center.
+
+Speaker 1 | 07:30 - 07:33
+If they claim they have a thousand chips, I wanna see the boxes. I wanna see the racks.
+
+Speaker 3 | 07:33 - 07:38
+And how often do you actually encounter a real lemon in this market? Is it pretty common?
+
+Speaker 1 | 07:38 - 07:48
+Yeah. Yeah. There are a lot of people who are or basically promising timelines that are unrealistic. That's probably the most common thing is, you know, people saying like, hey. Wire me the money today.
+
+Speaker 1 | 07:48 - 08:01
+I'll have the chips up in three months. That is unrealistic timeline for most unskilled operators, especially. I mean, Corviv is not promising that at not even close. It's typically, like, six month lead time. And so if you're being offered this this deal is too good to be true.
+
+Speaker 1 | 08:01 - 08:23
+I mean, it it probably is. And so generally speaking, we bake in, I don't know, two months, three months of delay into almost all clusters that we look at. And that delivery risk is a big thing that's hard to price right now. I mean, for a new company getting started, if you're banking on your seed check going into this much compute and and then it gets delayed by three months, you are really stressed. This has happened to a few of the larger NeoLabs that have started in the last two years.
+
+Speaker 1 | 08:23 - 08:37
+Their compute was delayed by up to six months or a year in some cases. And then your options are only bad at that point. Once you realize it's delayed, now you have to go to the emergency market. There's one seller of emergency compute that is very large, but they will charge you a huge premium. It's SpaceX.
+
+Speaker 1 | 08:37 - 08:47
+And so you end up paying, like, three or two or three times as much per GPU hour as you expected to, and you can shred your entire seat check pretty quickly if you get stuck with this delayed delivery.
+
+Speaker 3 | 08:48 - 09:00
+And maybe shifting gears a little bit. Like, you've mentioned, you know, getting back to kind of the geopolitics. Like, you've mentioned that you don't think TSMC might have its market power for that long or... Know, tell us a little bit more about that.
+
+Speaker 2 | 09:00 - 09:02
+Yeah. The hot take. Yeah. Yeah. Well, okay.
+
+Speaker 1 | 09:02 - 09:09
+So, yes, there... There's a lot of discussion of, like, what would happen if we lost TSMC or why... Wow. TSMC is such a foundational aspect. And and I do think they are.
+
+Speaker 1 | 09:09 - 09:27
+I mean, their leadership is incredible. They've done amazing work. I think the thing that I take the con on a little bit is it's important to decouple what needs the frontier nodes versus what is actually quite good on the slightly older nodes. So, you know, we talk about process nodes and nanometers. TSMC's had three major nodes in the last, you know, five, six years.
+
+Speaker 1 | 09:27 - 09:35
+We're currently on three nanometer. That's where the Rubens are being made. Five nanometer was for Hopper and Blackwell. Seven nanometer is Ampere. Okay.
+
+Speaker 1 | 09:35 - 10:08
+And so if you just kinda, like, look at that stack and say, well, look at the difference from Ampere back in seven nanometer to Blackwell today or Rubin today. It's like order of magnitude at least, if not two orders of magnitude, according to Jensen math. And it looks like, wow, we would be incomprehensibly far behind if we were stuck on the seven nanometer process from 2020, which, by the way, is roughly where Chinese domestic manufacturing is, you know, kind of understood to be at. But that's actually not the only way to look at it. I don't think it's actually the case that Ampere is a 100 times worse than Rubin because of the process technology.
+
+Speaker 1 | 10:08 - 10:36
+There were other ideas that went into the chip, architectural ideas that are actually totally independent of the process technology. And so, basically, what I'm proposing is there may be some ways to get the benefits of modern designs, what we know about models and what we know about GPU design if we were to backport some of those ideas to older process technologies. For example, the process nodes that we have in The US. That could be a very interesting way to increase aggregate supply. We would take a hit on performance per watt, but it might not matter.
+
+Speaker 1 | 10:36 - 10:55
+If you have abundant supply at the older node and you're only two x worse on performance per watt, maybe you can just find twice the supply and and make it work. And this will be a a common theme for us at SAIL, trying to make a different source of a bottlenecked resource. If you bring it your own resource, well, maybe you're not fighting the same bottleneck.
+
+Speaker 2 | 10:55 - 11:01
+Yes. I guess it all depends, like, what you're bottlenecked on. Right? If you're bottlenecked on watts, then, like, you definitely don't wanna sacrifice on performance per watt.
+
+Speaker 1 | 11:01 - 11:22
+Yes. And that understanding too is, like, a little bit narrow. Like, watts sound like they're fungible, but they're very much not. If you have a watt in a population center that's very expensive and valuable and hard to scale quickly, You need to build a new power plant. If you're thinking about, like, aggregate distributed watts in, you know, farms across the Midwest, well, actually, a lot of the sites, plots of land are gonna have a megawatt here and there.
+
+Speaker 1 | 11:22 - 11:37
+They just won't all show up in one site. It's gonna be very hard to build a single large site which has many megawatts or a gigawatt of capacity. But what if you didn't need concentration of power? What if you were okay with... Instead of a one gigawatt site, if you were okay scattering a thousand one megawatt sites across The United States?
+
+Speaker 1 | 11:38 - 11:57
+I think that's actually quite doable. I think The US has grid has a lot to give, just not all on one site. And so if you can make the watts more abundant, maybe we should move away from this framing that everyone has of, like, how much money does Anthropic make per megawatt of capacity? This is how all macro investors like to look at it is we got megawatts, and we got dollars. So dollars per megawatt.
+
+Speaker 1 | 11:57 - 12:07
+But I take the con on that in the sense that I don't think the megawatts are the same. I am buying different megawatts than Anthropic is. That's really important. I will never be an Anthropic on dollars per megawatt. I don't intend to.
+
+Speaker 1 | 12:08 - 12:20
+I will make a third the dollars per megawatt that they do because if I'm running open source models, let's say. But I can use different supply. I can use different chips. I can use different energy that anthropic does not necessarily see the need to go after.
+
+Speaker 2 | 12:20 - 12:26
+Yeah. I guess in a limit, like, you know, people worry like, why won't Anthropic just take, like, every megawatt available in the world?
+
+Speaker 1 | 12:26 - 12:40
+Let me put it to you this way. Imagine you're working at Anthropic. You you just saw the Riemann hypothesis. You are basically actually trying to build God. And then somebody tells you, like, what if we went and optimized the power supply of our data centers by, like, know, two or three x?
+
+Speaker 1 | 12:40 - 12:51
+Just a mere... Not even order of magnitude. I think it just falls down their priority list. And that's always the the way for startups to win. Like, companies can focus on, like, one, maybe two things at once, and they have tall ambition.
+
+Speaker 1 | 12:51 - 13:05
+I admire them for that ambition, but my my my focus is is singular. It's it's efficiency. It's abundance. I don't think that I have to basically stay on the side forever either. It's if we do our job well enough, why don't we serve everyone's models?
+
+Speaker 1 | 13:05 - 13:18
+Why don't we try to become that that group of motivated, talented individuals who goes out and actually builds the supply of distributed compute, distributed energy that is so useful that when the times are right, we can serve anyone's model. Totally. I mean,
+
+Speaker 2 | 13:18 - 13:41
+one thing I've always felt so interesting about, you know, the way you've articulated things is you're like, I don't wanna play the game of trying to outbid Anthropic who can charge the most per megawatt of of... And, like, that's that's a hard game. You know, I feel like the natural adjacent question to that, I know you've hit on this before, is like, what does happen to folks who may be trying to bid on some of that same stuff? You obviously have kind of cousin companies and, like, Base Ten and Fireworks. Like, play this forward a few years.
+
+Speaker 2 | 13:41 - 13:42
+Like, what do you think happens in this space?
+
+Speaker 4 | 13:43 - 13:56
+Hi. I'm Anne Maris, and I'm the producer of Unsupervised Learning. Thank you so much for listening to the show. And if you've enjoyed the conversation, please subscribe. Subscribing helps us grow, which helps us continue to lock down some amazing guests.
+
+Speaker 4 | 13:57 - 14:00
+Thank you so much for your listenership, and see you next episode.
+
+Speaker 2 | 14:00 - 14:03
+Play this forward a few years. Like, what do you think happens in this space?
+
+Speaker 1 | 14:03 - 14:26
+Well, I think they do a great job today of basically providing a really great service that people are excited about for running open source models at high speeds on NVIDIA chips. I I think what's gonna happen to them, though, is that their cost basis on NVIDIA chips is gonna keep going up. It's gonna be quite difficult to buy b three hundreds going forward because the... That is the same supply and largely in the same data centers that Anthropic is going after. And so if you're making $30...
+
+Speaker 1 | 14:26 - 14:47
+$30,000,000 per megawatt and Anthropic is making a $100,000,000 per megawatt, we kind of see where this goes. It is very difficult to close that gap. I think that Fireworks and Extend will try very hard to build new features that create more stickiness, more enterprise willingness to pay on top of those megawatts. For example, they're both big on fine tuning. They want to build customized models as a service.
+
+Speaker 1 | 14:47 - 15:04
+This is a great idea. Enterprises are gonna be very excited about owning their intelligence. Whether that closes a three x gap that we are currently looking at in terms of revenue per per megawatt, I'm not sure. I don't wanna stick around and find out. I will let them do that hard work, and I will focus on being the token factory for the world.
+
+Speaker 2 | 15:04 - 15:12
+Yeah. Why hasn't that gap... Like, I mean, is is it just that there's a limit in the amount of financing that the foundation model companies can get today to buy the entire market? So even if that gap exists?
+
+Speaker 1 | 15:12 - 15:34
+Well, this is where you had to credit NVIDIA's role in the ecosystem. NVIDIA knows that the power laws of, I guess, like, general returns in in startups and and generally economies of scale that go to cloud compute would generally favor the hyperscalers and and their associates as an Anthropic OpenAI just sucking up all the supply in the world. They would, given the chance. They... Of course, they have cheaper capital than we do.
+
+Speaker 1 | 15:34 - 15:51
+NVIDIA does not want that. NVIDIA wants a healthy, diverse ecosystem of people who can buy their chips. And so because they play the five, ten year... Five or ten year game as opposed to the one year game, they have explicitly allocated more and more computes to the long tail. Maybe only half...
+
+Speaker 1 | 15:51 - 16:09
+The numbers are fuzzy, but, like, maybe only half of the compute goes to the large concentrated players. And that's why you have all these small neo clouds popping up with a thousand chips here and there. It is a very long tail. We call them mom and pop neo clouds. Like, they're very, very small asset classes, and and they're actually quite attractive investments in a lot of cases.
+
+Speaker 1 | 16:09 - 16:32
+If you... If you're along AI and long GPUs, correspondingly, you know, you're looking at a thousand GPU cluster as something like a, you know, 75,000,000 or $100,000,000 ticket that produces something like 25% IRR for the next five years is what it looks like to some of these pools of capital. And so we're seeing more and more... We saw this huge expansion phase of small neo clouds earlier this year. Of course, there's some rockiness in their path going forward.
+
+Speaker 1 | 16:32 - 16:39
+We'll see what happens. But generally speaking, yes, NVIDIA did a good job in diversifying suppliers.
+
+Speaker 2 | 16:39 - 16:52
+But when does this break? Because, obviously, the forces of capitalism would be like, raise prices on these chips. Yeah. And, you know, like, give them to whoever can monetize them more. And then the forces of business logic are like, diversify as many folks that are are purchasers of these chips.
+
+Speaker 2 | 16:52 - 16:58
+Like, it seems like the diversification has won out so far. Like, how how would this start to flip in the market?
+
+Speaker 1 | 16:58 - 17:07
+Yeah. It's a great question. Like, why does NVIDIA just raise prices and and find the clearing price? I think it could be easily be twice what it is today. I think they would sell all their supply at twice the price, and that's partially what we saw with the Chinese companies.
+
+Speaker 1 | 17:07 - 17:49
+The net price for Chinese companies buying NVIDIA supply was not anywhere close to what I'm dropping up and I were paying. Possibly two x, possibly more, given all the friction of moving chips over to that access. And so that signals there are people willing to pay at least twice as much as as what we're currently being charged. In terms of how it breaks, well, as long as you have strong leadership at the chip companies who are not holding to just, like, short term profit maximizing, I think that they have really great terms to dictate this. What could happen is as we see more competition for the frontier frontier chips, you could start to see, like, more accrual, like, maybe some capital owners.
+
+Speaker 1 | 17:49 - 18:11
+Like, for example, you see the hedge funds buying up some of these new chips, like Jane Street buying a ton of Etch. Maybe they are actually able to de fact a corner supply of Etched, who is more dependent on maybe having really strong demand in... For their initial batch of chips. And so maybe the rest of the market sees relatively few of these new chips. That is one way that we could see capital once again accrue power here.
+
+Speaker 1 | 18:11 - 18:16
+But, yes, I think I think NVIDIA did a great job of creating the neoclave market.
+
+Speaker 2 | 18:16 - 18:20
+Because just to be explicit about it, it's like they're basically keeping the price of the chips artificially low
+
+Speaker 1 | 18:20 - 18:20
+Yes.
+
+Speaker 2 | 18:20 - 18:26
+Then giving them to people that could make more IRR selling them to labs, but saying you can't sell them to the labs. You have to sell them to, like, the the rest of the ecosystem.
+
+Speaker 1 | 18:27 - 18:32
+Yeah. Yeah. I think I think it's gonna be... I think you're right. This is a limited limited term thing.
+
+Speaker 1 | 18:32 - 18:52
+I think we will see that pressure once again, like, push more and more supply to the labs. And that's why it's so important to... I think maybe Jensen just bought us enough time so that we could see alternative chips start to become quite viable. Like, we're quite excited about AMD chips, you know, Intel chips, Tranium TPU programs are quite strong these days. All that time had to be bought, though.
+
+Speaker 1 | 18:52 - 19:07
+In 2023, if this is all happening, the other chips were nowhere close. But now maybe we have enough time that, sure, maybe NVIDIA gets end up... Ends up getting bid up to the maximum, but then the other chips are still next in line. And so there's still some time for startups and challengers to go after the alternative chips.
+
+Speaker 3 | 19:08 - 19:10
+Why do you think Cerrebus has struggled in the public markets?
+
+Speaker 1 | 19:11 - 19:29
+Cerrebus has had an incredible, like, ups and downs of history. Like, just just about, like, a year and a half ago, they had an IPO plan that they kinda, like, scrapped. There were some, like, rumors that, like, wait a minute. The chip isn't working or or not. And then there was a lot of exuberance earlier this year as OpenAI said, okay.
+
+Speaker 1 | 19:29 - 19:47
+We're bringing Ultrafast to Cerberus. It's been it's been hard to track. I think that there... People are not well informed actually on, like, what Ruby is actually strong at versus what their weaknesses are. I think to sum up, they indeed have the best way to get massive memory bandwidth on a per token basis.
+
+Speaker 1 | 19:48 - 20:09
+It it is the only way to achieve, like, petabytes per second of memory bandwidth, which seems to be the bottleneck can decode. Great. But if you stop there, you'll miss the the forest for the trees. Essentially, what happened is that models kept getting bigger, And Cerebras, the fundamental trade off of their memory is that they don't have much of it. They have about 50 gigabytes or so of memory per wafer.
+
+Speaker 1 | 20:10 - 20:29
+And so if you wanna fit a 5,000,000,000,000 parameter model, even if it's quantized to the limit, like, let's say four bits, you know, we're talking about 50 wafers at least. And the worst part about this is that it's not a bad thing to combine many chips together. Of course, we see the same thing happening with NVIDIA. We have large scale up domains. We are combining 72 chips in a rack, and they all work together.
+
+Speaker 1 | 20:29 - 20:45
+That's great. But the trick with it that it makes NVIDIA's system work, though, is that they have a scale up network. They're able to actually have the chips all independently processing parts of a token. This is the mixture of experts layer. And they're able to communicate partial results with each other quickly over NVLink.
+
+Speaker 1 | 20:46 - 21:04
+Cerebras has struggled with the ratio of on chip bandwidth to off chip bandwidth. Part of this is a simple geometric explanation. Generally speaking, the part of the chip that can communicate to other chips is on the perimeter, the shoreline of the chip. And so that's like on a two d basis. Your...
+
+Speaker 1 | 21:04 - 21:22
+The size of your chip, you're gonna have a lower ratio of perimeter to surface area as you make the chip small... Larger. And Cerberus has the largest chips in existence. So it is quite difficult historically for them to get high bandwidth off chip. They have great bandwidth on chip, as soon as you leave, it struggles.
+
+Speaker 1 | 21:22 - 21:52
+So what that means is that when they when they serve a large model, and they've said this publicly, they use pipeline parallelism. Pipeline parallelism is not a great way to achieve really high bandwidth because any single token moving through the the processors is only experiencing the bandwidth of one chip at a time, one wafer at a time. And so you have an aggregate bandwidth capacity that seems very large on paper. You could just multiply 20 petabytes per second times 50 wafers and get an exabyte per second. But no token is experiencing an exabyte per second.
+
+Speaker 1 | 21:52 - 22:04
+Contrast this with NVIDIA where you do actually kinda get to multiply. If you have 72 GPUs and each of them has eight terabytes per second of bandwidth, you are gonna get 500 plus terabytes per second of bandwidth.
+
+Speaker 2 | 22:04 - 22:20
+There's been these other, like, fast decode chips that have come out, like Amazon, obviously, most recently. It's like, you know, to some extent, they seem at least to have headline, like, capacity numbers that that seem more impressive. Like, you know, maybe tell us, like, how do they get around the problem? And is it still like, you know, is there still gonna be an issue when these things are actually implemented at rack scale in terms of the speeds you get?
+
+Speaker 1 | 22:20 - 22:37
+Yeah. So, okay, so the trick here, I think, is to really focus on communication between the workhorse chip. Like, we all agree that we're not doing pure SRAM chips anymore. We're gonna do some hybrid of more GPU like or tensor processing unit, and then we're gonna have an SRAM chip possibly for accelerated decode. But how should those two talk to each other?
+
+Speaker 1 | 22:37 - 23:06
+The cerebris way is tricky. We don't have enough bandwidth between the GPU and the cerebris wafer. What we can do on the other hand, though, is if we have smaller chips, for example, the Grok with the Q chip that NVIDIA did buy, that actually probably is a good fit for pairing very tightly with the NVIDIA system. It is still very hard to do this, and I I understand that it may be taking a little bit longer than expected, but there is a way to move data. Like, NVIDIA can add NVLink to the Grok chip, and that's how they're gonna get those two to work well together.
+
+Speaker 1 | 23:07 - 23:14
+High level. I still think... I... I'm kinda bearish on SRAM as a whole. I think what we saw with...
+
+Speaker 1 | 23:14 - 23:28
+NBL 72 is really good, and then OpenAI kind of doubled down on this with Jalapeno. The key idea in Jalapeno that I think people... Again, like, focus on the chip, but it's not about the chip anymore. It's about the rack scale network. Jalapeno's rack scale network is very good.
+
+Speaker 1 | 23:28 - 23:52
+It is, like, on par with NBLink or better, which is really hard to achieve. And that's a triumph of both OpenAI and Broadcom who is quite involved with the design of that chip. Switching or, like, having a really great scale up domain, all to all networking is a very powerful concept for fast inference. And you've seen actually all the companies start to signal that that's where they're going. NVLink, of course, is the first and and best.
+
+Speaker 1 | 23:53 - 24:08
+Jalapeno, Trainium three is talking about this quite a bit more. They have a very interesting scale up architecture. And then Etched also... In fact, it's such an important thing for Etch that they they call it one of their their two core ideas, low voltage inference and cluster scale memory. The second thing is scale up networking.
+
+Speaker 2 | 24:08 - 24:12
+What is kind of your your, you know, temperature on some of these, like, net new chip startups?
+
+Speaker 1 | 24:12 - 24:31
+Okay. So I always think that startups should... Chip startups, especially, you you have to hit a swing for the fences in at least one category because there's gonna be a lot of challenges between the design and, of course, the final tape out. And so if you start with a mere two x improvement over NVIDIA's state of the art, by the time you get it out the door, it's gonna be, like, half the performance of NVIDIA. Like, you're gonna lose a lot.
+
+Speaker 2 | 24:31 - 24:33
+Lord help you if you slip three months or so.
+
+Speaker 1 | 24:33 - 24:39
+Yeah. Exactly. Exactly. So instead, you should do something really radical. You should go swing for the fences, get the 10 x improvement on paper.
+
+Speaker 1 | 24:40 - 24:54
+And then if you're lucky, when you tape out, you'll get two x. You'll end up with two x over whatever NVIDIA has at the time. That's basically the idea. And I think that there have... There was, like, an era of chip companies that I think were not frankly ambitious enough.
+
+Speaker 1 | 24:54 - 25:11
+Like, they did not do enough beyond NVIDIA to even if they succeeded beyond... At their wildest dreams, like, it wouldn't really matter. I would still use NVIDIA. Like, there's a premium for the tried and true. But then we have these new companies such as Fractile who are going after essentially a very different memory architecture that seems to sidestep the issues we have with SRAM.
+
+Speaker 1 | 25:12 - 25:37
+Maybe something I didn't mention before, why I'm embarrassed on SRAM chips is that SRAM is not scaling. This is widely discussed. New process nodes go from TSMC three nanometer to 1.8 nanometer, and it it doesn't actually dramatically increase SRAM density. We should basically stop feeling that there's a free lunch there. So instead, we had to go back to DRAM, the, you know, transistor and capacitor based high density DRAM cells, and we should find some other way to integrate them with the chip.
+
+Speaker 1 | 25:37 - 25:52
+And so this idea of stacking has come out as a promising way to increase bandwidth substantially. Once again, geometric argument. You now get to scale with the surface area of the chip as opposed to the perimeter of the chip alone. And so it sounds like a pretty amazing idea. I don't know how hard it is.
+
+Speaker 1 | 25:52 - 26:01
+I'm not that low level on the physical side. But if they can pull it off, it makes perfect sense. They would have a dramatically improved bandwidth position versus NVIDIA or any other traditional chip.
+
+Speaker 2 | 26:01 - 26:22
+And I guess with, you know, obviously, so much a part of the piece of your business is dealing with these other chips. And I and I think that, like, you know, it's become very clear from, you know, talking about NVIDIA is, like, a lot of their mode is not just the performance of the chips. It's the supply chain that they've locked down. It's, like, the financing ecosystem that they built up around these chips. And, obviously, some of the vendors you mentioned have also have strong balance sheets and can do this.
+
+Speaker 2 | 26:22 - 26:40
+But I imagine, like, part of the things you guys have to think through is, like, how do we create similar financing markets for, you know, whatever these other chips are? And maybe just talk a little bit about, like, beyond just the performance of the chip. Yeah. What goes into, you know, saying, okay. Sales gonna work with, like, x, you know, net new chip that maybe is not as popular as the other ones.
+
+Speaker 1 | 26:40 - 26:51
+Yeah. Yeah. So on the financing piece first, that's actually what Jensen's first comment was when he was asked about, okay, what's happening with Jalapeno? Jalapeno seems to have taken a lot of your ideas and executed them pretty quickly. Like, what does this mean for your moat?
+
+Speaker 1 | 26:51 - 26:58
+And his first thought was like, okay. So how are they gonna finance those chips? Who's gonna underwrite? There... There's, like, twenty years of history of NVIDIA producing chips, putting them in data centers.
+
+Speaker 1 | 26:58 - 27:14
+That's step one. Then there's at least five years of history of people making a lot of money financing NVIDIA chips. Like, the the backstops are good. The the IRR looks great, and the residual value on the chips is, like, sometimes north of what you started with. Like, they they appreciate for for all it's worth.
+
+Speaker 1 | 27:14 - 27:27
+And so these... This history is really powerful in NVIDIA's favor. How long will it take for any alternative chip to build that up? And I think that's a really good point. I I don't know how much comfort the market's gonna have, especially if we're in...
+
+Speaker 1 | 27:27 - 27:47
+If we're gonna, like, triple index the whole world of chips onto basically the lab revenues. So now we're talking about, like, an OpenAI chip, which is used only by OpenAI for OpenAI. In the case that there's, like, a downturn at all, like, that chip is the first thing to lose all of its value. It just feels really risky. And creditors are not are not optimists.
+
+Speaker 1 | 27:47 - 27:56
+They're the opposite. And so I don't think they see the rosy equity upside case that OpenEye is painting. I do think that Halloween is a great chip. I do think it will also be hard for underwriters to get their heads around.
+
+Speaker 2 | 27:56 - 28:10
+I mean, obviously, they have to compete for same parts of the supply chain that, like, you know, NVIDIA is bidding on to. They have to, like, you know, get people to actually wanna build data centers with these chips. Like, how does this actually then play out? Like, what does OpenAI have to do to Oh, yeah. To make it sweet enough that that people use these chips?
+
+Speaker 1 | 28:10 - 28:11
+Well, okay.
+
+Speaker 2 | 28:11 - 28:11
+So the first
+
+Speaker 1 | 28:11 - 28:26
+the first good thing to do is to try to, like, ride the coattails of companies that have come before you as much as possible. Like, don't reinvent the wheel on on how data center deployment should look. Like, use the standard rack architecture. Use the standard liquid architecture. This is a big lesson for a lot of companies.
+
+Speaker 1 | 28:26 - 28:47
+Like, one of the challenges with Cerberus that I think was there's a short seller report out there. I don't know if I fully agree with the short seller report on, like, the the, you know, chips cracking sooner than expected. I'm sure the data... Cerebris' data is correct, but it is a real pain to cool the very large wafer. You do need to have good uniformity of, like, a cold plate across the whole wafer.
+
+Speaker 1 | 28:47 - 29:05
+And so what happens is that you actually need to run pretty cold water through the cerebris systems. My my understanding is that their inlet temperature is 20 degrees Celsius. Compare that to NVIDIA. NVIDIA has an inlet temperature on the latest rack scale systems at 45 degrees Celsius. This is a far easier temperature to accommodate.
+
+Speaker 1 | 29:05 - 29:35
+It's a lot easier to retrofit data centers to service 45 degree water than it is to service, like, chilled 20 degree water. And on top of that, you had to deal with all these ancillary issues that show up when you deal with sub ambient cooling, like condensation on the chip. So all these things that NVIDIA has, like, iterated on, they started with chilled water, then they moved over to, like, hot water cooling because they knew that it gonna be make it much easier to deploy these systems. And then you see them doing this again with 800 volt rack architecture. They have empathy for and understanding for what their deployment partners are gonna go through.
+
+Speaker 1 | 29:35 - 29:49
+Meanwhile, these neo chip companies, you know, they... They're focused on one miracle, which is getting the wafer scale system out at all. Everything else is ancillary. The the power delivery system for the reverse is bespoke and very complicated. Again, an engineering triumph, but you don't want that many miracles in your system.
+
+Speaker 1 | 29:49 - 29:56
+You want your system to, like, you know, be dropped in the mud. You pick it up. It keeps going. Like, of course, NVIDIA is not quite there yet either. They're pretty fragile systems.
+
+Speaker 1 | 29:56 - 30:06
+Ask anyone who worked on GB 200, but it it can... They're getting closer. So practical deployment designed for designed for hostile environment, basically. NVIDIA is really good at that.
+
+Speaker 2 | 30:06 - 30:16
+And I guess back to the OpenAI thing, you know, and and, like, you know, as as companies like AMD and Intel think about getting their chips exposed, I mean, do you ultimately have to give, like, sweetheart financing to, like, get folks to actually wanna put this into data centers?
+
+Speaker 1 | 30:16 - 30:38
+Yes. I mean, NVIDIA's backstops were critical for the industry. There's no way we would have gotten this far this fast without NVIDIA's backstops. Chip appetite, as in, like, financing appetite for chips is just, like, so hard without any sort of investment grade backstop. I do think the other companies understand this now, and a reasonable thing to do is to just watch what NVIDIA did two years ago and for every alternative chip company try to play that as much as possible.
+
+Speaker 1 | 30:39 - 30:48
+So I do think this favors some of the more well capitalized chip companies quite a bit like Intel and AMD have very strong balance sheets, and they have lots of investment grade history. They should do this.
+
+Speaker 2 | 30:48 - 30:57
+It's interesting that your your point, though, on the OpenAI ASIC because it's like it's gonna be OpenAI guaranteeing something that has OpenAI demand that, like, the entire macro is based on OpenAI ARR. So... Yeah.
+
+Speaker 1 | 30:57 - 31:11
+Yeah. It's a good it's a good point. And I think, you know, other companies have seen this and taken actually an interesting stance on this, like TPU program. In theory, Google could treat TPU the same way that OpenAI treats jalapeno. It's a it's a competitive advantage for our internal use, and we're gonna use it to sprint ahead.
+
+Speaker 1 | 31:11 - 31:12
+And then people were, like, thought
+
+Speaker 2 | 31:12 - 31:15
+it was Google giving up, right, when they started... When they were, like, giving it to other people.
+
+Speaker 1 | 31:15 - 31:16
+Yeah. So
+
+Speaker 2 | 31:16 - 31:18
+if you really believed, you wanna give it to Anthropic.
+
+Speaker 1 | 31:18 - 31:30
+But that's not that's not the right way to look at it at all. I I think that it's a, again, a triumph for Google to have hatched a program over fifteen years that... Yeah. It's like, it could be a trillion dollar line of business for them. That chip is so good.
+
+Speaker 1 | 31:30 - 31:47
+It is a competent and well designed, and and ten years of iteration went into this thing. Of course, it deserves to be a product line. And the way to make it a product line, a true product line is to start having external customers be successful with it. I do not think this is a admission of defeat whatsoever. I do think you're really pilled, why
+
+Speaker 2 | 31:47 - 31:47
+would you wanna give that up?
+
+Speaker 1 | 31:47 - 31:56
+It's a 10% hedge. Like, it feel it feels Yeah. I I think I think it's good. Net net good. And, you know, there's other ways to look at it too.
+
+Speaker 1 | 31:56 - 32:13
+I mean, if you are able to start selling these chips outside, maybe it makes your own cost of capital go down substantially. Yeah. Like, selling 10%, showing that there is a market for TPUs outside of Google itself. Suddenly, now you can have Blackstone financing, a large TPU purchase, a large TPU cloud, and that's what's happening.
+
+Speaker 3 | 32:13 - 32:20
+And how far away are we from this real heterogeneous story? Like, in 2028, what percent of the inference market is running on non NVIDIA chips?
+
+Speaker 1 | 32:20 - 32:30
+So from our perspective, the majority. Easily the majority. I don't know if it's if it's all. But, yeah, I think we should expect that inference is going to be a game of economics. Yep.
+
+Speaker 1 | 32:30 - 32:45
+Training is not so much that. We... We'll talk about why. But inference, basically, if a chip shows up and it's good, you're gonna grade the chip on its merits. I do think NVIDIA will continue to have some critical advantages that will continue to earn their right to play some role in the data center for sure.
+
+Speaker 1 | 32:45 - 33:00
+But there are other aspects of the chip, and maybe we can be specific about them. I think that there... A chip can be understood on three axes, reductive, but roughly high level simple enough. FLOPS, memory bandwidth, and scale up networking. These are three key traits.
+
+Speaker 1 | 33:00 - 33:13
+It's very hard to build a chip that has all three done really well. NVIDIA has done that. They are a very balanced chip. It's a very good chip. Many other challengers will show up and try to win ideally in all three, but realistically, they will win on one or two or three.
+
+Speaker 1 | 33:13 - 33:28
+You can think of the stack DRAM guys as doing something on the memory side. You can think of Etch just doing something really interesting on the flop side. They seem to have really great flops per watt. And then scale up networking is actually, funnily enough, typically done by a partner. Like, partner IP is what...
+
+Speaker 1 | 33:28 - 33:51
+Like, someone like like a Broadcom or or Synopsys sometimes is providing the the IP for actual fast communication across chips. Either way, these three things need to be balanced together. And if you are successful beyond your wildest streams, you will challenge NVIDIA on all three. But in practice, what's gonna happen is you're gonna have chips that are good at one or two. We love the ones that are partially good.
+
+Speaker 1 | 33:51 - 34:03
+We want the ones... We want the chips who are good at one or two of these things, and we can build a mosaic of these chips to cover... To mutually cover strengths and weaknesses. We think this is really good for inference in particular because inference can be disaggregated. It should be disaggregated.
+
+Speaker 1 | 34:04 - 34:19
+We don't have tons of options in the market today, but we... From what we've seen, we think that the supply of interesting spiky chips is going to be quite strong even next year. And, yes, by 2028, for sure. So I wanna do lots of heterogeneous compute
+
+Speaker 3 | 34:19 - 34:23
+in 2020 But you think that NVIDIA will still have an advantage in training?
+
+Speaker 1 | 34:23 - 34:41
+I think NVIDIA will not only have an advantage in training, they will have a cultural momentum in training. No one is gonna risk their training run on a chip that you could be two or three times cheaper than NVIDIA. Mean, good luck. At that point, you're limited by power more than the chip cost itself. But even if you try to be the cheapest training chip possible, it's just like training is not a revenue aligned cost.
+
+Speaker 1 | 34:42 - 35:02
+It is not something that you can understand an ROI on so easily. So if the outcome of training is binary, you either have a good model or you don't. In in the case where you use an alternative chip, you incrementally increase the chances of failing the model run. And you can't measure that or or, I guess, insure against that really easily. I think you're gonna have a lot of people who just don't knock on that door at all.
+
+Speaker 3 | 35:02 - 35:15
+And, you know, speaking of training, where are you on kind of RL as a service or post training? A lot of inference companies now are building out more and more in terms of post training as as a service. Are you bullish on that kind of as the next market? How do you think about that?
+
+Speaker 1 | 35:15 - 35:37
+A lot of my good friends in the space are doing a great job here. I think that it is a it is a challenging thing for me to want to do because I think I don't wanna be responsible for the quality of the model. That is something that's not really in my control. And if I suddenly am telling my customers, what you're really selling them when you... When you're post training as a service company, you wanna sell them the the service, the product of fine tuning in a loop.
+
+Speaker 1 | 35:38 - 35:54
+But you're basically also responsible for them succeeding. And I think that if that's all downstream of somebody else's pretrain, I don't know that I... I... I'm just not super comfortable doing that, at least at this stage. So I'm very happy to support the the artifact that comes out of post training.
+
+Speaker 1 | 35:54 - 36:13
+Very happy to support that. But the actual process itself of getting there, it takes a certain level of expertise. I don't think most enterprises have that expertise. They will... Those enterprises will have to hire out, you know, a great a great team to come and help them, like trajectory or applied compute will have to come in and help these companies go post train a model.
+
+Speaker 1 | 36:13 - 36:27
+But not all of them are gonna succeed because they're... The enterprise may not even have a crisp definition of the goal they're trying to achieve, or certainly, maybe they don't have the right data. And all these things are basically... They become the the post training partner's problem to some extent.
+
+Speaker 3 | 36:27 - 36:34
+Totally. Totally. And as as we've talked about too, these models become a depreciating asset pretty quickly, and we haven't just seen the longevity in in post training.
+
+Speaker 1 | 36:34 - 36:49
+It is a treadmill. Yeah. I think it is actually quite a challenge to stay on top of... Like, we expect the lifetime of a model to be about two to three months. And so you're you're signing up to constantly be retraining, which is fine, but just make sure that's understood by the customer that they're signing up for that.
+
+Speaker 1 | 36:49 - 36:49
+Yeah.
+
+Speaker 2 | 36:49 - 36:58
+Yeah. It'll be interesting to see if we actually end up in a world where where people are doing that. I mean, I think it so clearly works for for cost and speed. Yeah. I think capability is, like, still very TBD.
+
+Speaker 2 | 36:58 - 37:08
+Yep. And, obviously, it's part of that story we're talking about earlier. It's like, you kinda would need to believe capabilities to start pushing against the frontier model ability to spend on, like, the chips that that most people are using to do this stuff.
+
+Speaker 1 | 37:08 - 37:15
+Right. And on capabilities too, one note I would say is, well, you have to be really confident that your ask of the models is so out of the distribution
+
+Speaker 2 | 37:15 - 37:15
+Yeah.
+
+Speaker 1 | 37:15 - 37:16
+For the frontier labs.
+
+Speaker 2 | 37:16 - 37:19
+I feel like we're at a local maxima of what is out of distribution for the models.
+
+Speaker 1 | 37:19 - 37:20
+Like, it's never gonna be
+
+Speaker 2 | 37:20 - 37:23
+like Yeah. Like, it's only gonna get worse from here in
+
+Speaker 1 | 37:23 - 37:23
+terms
+
+Speaker 2 | 37:23 - 37:43
+of data they're gonna put in. I mean, speaking of of areas, like, where more more data's coming in, I feel like there's... You know, if you spend too time on too much time on x, which is not good for anybody, you can go down, you know, it's all, you know, chips, companies. I mean, think Leopold was like, NVIDIA's going to zero because, basically, you know, AI will be able to one shot, like, unbelievable chip designs. Mhmm.
+
+Speaker 2 | 37:43 - 37:58
+You know, will will, like, basically, you know, what is what is a moat in any company, you know, at this point. But I'm curious, like, know, does seem like these chip design models are getting better. Mhmm. And how... To what extent does that, like, dramatically change the landscape versus them not...
+
+Speaker 2 | 37:58 - 38:03
+You know, having not gotten better? How do you think about the impact that has on where this all goes in the next three, five years?
+
+Speaker 1 | 38:04 - 38:31
+I think you should go visit the NVIDIA headquarters and ask... Or, like, the design labs especially and, you know, look at how much of that work is done on whiteboards versus how much of it is also still done at the bench, like, in the... Like, either people on-site of the fabs or in the factories, like debugging issues with signal integrity and debugging issues with thermals and and just like rack scale design. There's a lot of manual and physical steps in this process. I can totally be on board with the idea that intelligence is becoming more ubiquitous.
+
+Speaker 1 | 38:31 - 38:47
+Anyone can vibe code a, you know, Verilog implementation of some tensor memory accelerator or tensor core. That's not really the bottleneck. It never has been, actually. NVIDIA is not here for lack of designs. NVIDIA is is constrained by the fact that they have to make one tape out per year.
+
+Speaker 1 | 38:48 - 39:12
+Each one costs a few 100,000,000. And if they get it wrong, they don't know until next year. This is not the kind of fast loop verifiable domain that is most susceptible or most benefited from from self improving AI. I really don't think the chip design piece is super relevant for someone other than a new challenger who's coming... Who's trying to get to a competent design from scratch.
+
+Speaker 1 | 39:12 - 39:28
+Even the reporting from OpenAI, you know, how quickly Jalapeno was built, I really think that they undersell the role of Broadcom in that design. Now, again, credit to both teams. Like, OpenAI had really specific guidance on architecture that was... Sounds like very correct. I mean, great work.
+
+Speaker 1 | 39:28 - 39:41
+But it's not because, like, GPT-four was able to, like, tune the chip that made it so good. It's like they got to leverage twenty years of Broadcom's custom silicon team. And Broadcom, I think, is happy to collect the checks and not... Doesn't need a lot of credit. They don't care.
+
+Speaker 1 | 39:41 - 39:42
+But, like... Yes.
+
+Speaker 2 | 39:43 - 39:47
+Is your read then basically that AI had very little role in speeding up Jalapeno and and was just
+
+Speaker 1 | 39:47 - 39:59
+It's overplayed historically and underplayed going forward, basically. The same thing that Sam Altman says about progress. Right? Like, we were always gonna try to, like, laud the old the old designs much more. But then going forward, we will see some more impressive improvements.
+
+Speaker 1 | 39:59 - 40:12
+I don't think that, like, faster chip designs are actually that helpful, though. Maybe there's other stuff in verification and simulation that will improve. But I don't feel like it's, like, an order of magnitude. Every enterprise is gonna tape out their own chip and, you know
+
+Speaker 2 | 40:12 - 40:17
+Is that for, like, supply chain reasons or, like, you know, what what actually ends up being the bottleneck that prevents that vision?
+
+Speaker 1 | 40:17 - 40:29
+That is one of the most important things is TSMC is not dramatically expanding wafer capacity. Wafer starts are not going up a huge amount. TSMC actually has a very steadying role to play. They're almost like a central bank. People have made this analogy before that they're they're not like...
+
+Speaker 1 | 40:30 - 40:50
+They're keeping the supply tight, and that's what prevents overbuild in a lot of cases. And then on HBM supply, that stuff is being sold as fast as it can be made, and there is a lot of competition in the space. There's at least three major manufacturers. They all have incentive to expand supply. But what's happening there is you see the companies who have any sort of capital advantage, like OpenAI, doing a really good job of cornering that supply.
+
+Speaker 1 | 40:51 - 41:00
+So what would need to happen is we'd need to see a dramatic reduction in demand for DRAM for some reason to to really give someone else a leg up in this race.
+
+Speaker 2 | 41:00 - 41:05
+Yeah. So you don't know these models are in a one shot, you know, designs that have nothing to do with the existing supply chain or... You know?
+
+Speaker 1 | 41:05 - 41:20
+Also, like, in terms of, like, know, if I was to provide a hot take, it's... The design is, like, not that complicated, you guys. Like, not to make light of it, but they're they're quite convergent. Like, TPU looks like a GPU, looks like an AMD chip, looks like a terrainium. Like, there's a systolic array.
+
+Speaker 1 | 41:20 - 41:38
+There is a memory accelerator that moves between SRAM and DRAM, and there's some vector cores. Let's not overcomplicate it. That's not the IP. The IP is in taping it out correctly, having very few bugs, making sure that your programming model is sane and people are kind of familiar with it, and then having the rack scale design and then financing it to go
+
+Speaker 2 | 41:38 - 41:48
+Can you clarify this for our listeners? I feel like so many people look at these chip companies and like, well, wait a second. Like, TSMC makes it and, like, you know, someone else's, you know, memories being made on the memory makers and, like, so these guys are just the ideas guys. Right? And then, like, you
+
+Speaker 1 | 41:48 - 41:48
+know Yeah.
+
+Speaker 2 | 41:49 - 41:50
+What is that like miss?
+
+Speaker 1 | 41:50 - 42:06
+Yeah. I mean, of course, the collaboration has gotten really intertwined. Like, TSMC has people sitting in Amity's office and vice versa. But, yes, historically, the architects are people designing the block diagrams of the chip, basically. We we are at a high level looking at, you know, what is the balance of compute to memory bandwidth?
+
+Speaker 1 | 42:06 - 42:25
+What is, like, the the layout of the chip? What is, like, the the functional architecture of, like, a single SM, and how do we build many of these building blocks into the whole chip and making that whole thing balanced and and programmable and scalable year over year? That is NVIDIA's role. They lay the blueprint. TSMC takes that blueprint and makes it manufacturable.
+
+Speaker 1 | 42:25 - 42:42
+This is definitely a collaboration between the two of them. This is where yield optimization comes into play. NVIDIA will have a lot of ideas that are hard to express physically. And so TSMC will go back and forth and give feedback on here's what's gonna actually make your yield, you know, quite low because you have not enough redundancy here. If we see a defect in this part of the chip, we'll have to scrap the whole chip.
+
+Speaker 1 | 42:42 - 42:52
+Therefore, we should redesign it this way. So we'll see some back and forth there. But, yes, TSMC is a is a merchant silicon factory. It is... They're very good at that role.
+
+Speaker 1 | 42:53 - 42:59
+They they know how to support their customers, not compete with their customers, and just increase the success probability of tape outs.
+
+Speaker 2 | 43:00 - 43:13
+Continuing back to your earlier point on, like, hey. A lot more stuff can be made on, like, less precise production lines. Yep. If that's the case, like, why isn't China, like, closer to, you know, the ecosystem there, closer to The US given that they have, you know, some of the older?
+
+Speaker 1 | 43:14 - 43:23
+There is a... First of all, I think that they are. They're very close. Because what China doesn't have is basically they don't have the latest nodes. They don't have density.
+
+Speaker 1 | 43:23 - 43:40
+Meaning, they're gonna need, like, more racks, more space, more power to build an equivalent aggregate computing capacity than The US will. And it's always more convenient to deal with really dense compute designs. NVIDIA is the king of this. But they can make up for it in aggregate. I think this has been...
+
+Speaker 1 | 43:40 - 43:56
+Some analysis was done by semi analysis a while ago. Really good stuff on, like, how the Huawei Ascend chips look. Basically, to match one, I guess, like like, row of NVIDIA computing. So this is, like, eight racks in a row. That's, like, kind of one functional unit, a pod.
+
+Speaker 1 | 43:56 - 44:17
+It's, one megawatt on the NVIDIA side. The Huawei chips will need something like five megawatts. It's a substantial difference in perf per watt. And and part of this is because when you want to build training clusters, you really wanna keep the number of chips as small as possible because your connectivity cost between the chips scale with n squared. And so, yes, they have some haircut in terms of how much compute they can pack per chip.
+
+Speaker 1 | 44:18 - 44:29
+Therefore, they end up having more chips, and then they have more networking between the chips. But these are all surmountable issues. And China has definitely taken a couple years to get there, but I think they're they're actually very close.
+
+Speaker 2 | 44:29 - 44:40
+So I guess your point would be like the the inference market there will be absolutely fine and have a ton of capacity. I mean, obviously, it's very interesting. All the labs there seem, you know, desperate to... I mean, the government would like nothing more than to train on the Huawei chips and, like, nobody wants to. Right?
+
+Speaker 1 | 44:40 - 44:46
+Well, I think that has flipped over in the last, like, three months. I mean, I don't know how much of this is, like, posturing versus, like, real.
+
+Speaker 2 | 44:46 - 44:48
+But I never know either. So if you don't know, I know that.
+
+Speaker 1 | 44:48 - 45:06
+Yeah. I guess, like, Google talks about a CPU at least a year in advance of it being available in volume production. I think that's basically what's happening here too. You you had your first dice back from the a zero silicon, and then you're talking about them because you wanna build enthusiasm for the chip. But then it takes a year to actually get them deployed in data centers.
+
+Speaker 1 | 45:06 - 45:24
+And I think we we have seen that year pass in China, and now you see actually serious deployments of Huawei. GLM 5.4 was trained on Huawei chips. We also the next DeepSeek trained on Huawei chips. So, yeah, I don't think there's, like, a lot of the universe that protects American silicon IP. And it's part of the reason why I strongly with Jensen.
+
+Speaker 1 | 45:24 - 45:54
+Like, Jensen had the right idea to say, it's better for The US to have foreign companies dependent on NVIDIA technology. It is a matter of time, not a secret of the universe that prevents them from getting to parity. It is better for us to kinda delay that for as long as possible by giving them an economic arrangement, but their ability to buy NVIDIA chips is cheaper than them having to go build their own. So we wanna delay the economic incentive to go build their own chips for as long as possible. But once they start, it's...
+
+Speaker 1 | 45:54 - 45:57
+There's no law of the universe that stops them from getting to a successful point.
+
+Speaker 2 | 45:57 - 46:07
+Yeah. And I guess the argument would have been like, you just want that lever so that at some point when... You know, it feels like the the... Like, so much of that conversation is around, like, what your timelines are. Like, I get why, like, the anthropic folks are...
+
+Speaker 2 | 46:07 - 46:22
+If you're like, it's all over in a year or it's all over in eighteen months, like, then, like, know, the models are rolled them all exists and, you know, game over. Yep. It makes sense that you wouldn't wanna, like, give a better chip in the in the period. If we're talking about something that's gonna play out over ten, fifteen years, I'm like, yeah. And it's almost an inevitability during that time.
+
+Speaker 1 | 46:22 - 46:29
+That's right. That's right. It is all about how urgent you think that the... Any sort of, like, inflection point is going to be. And it's very hard to price that.
+
+Speaker 1 | 46:29 - 46:31
+I'm certainly above my pay grade to price that.
+
+Speaker 2 | 46:31 - 46:33
+What happens to the neocolents?
+
+Speaker 1 | 46:33 - 46:39
+Yeah. So it depends on what term length they took their chips on and what chips they took. Essentially, a lot of them
+
+Speaker 2 | 46:39 - 46:44
+That's way that's way too much of a nuance take for this podcast. They're gonna be like, they're all gonna die or they're all gonna thrive.
+
+Speaker 1 | 46:45 - 46:46
+I think that they're Maybe you can
+
+Speaker 2 | 46:46 - 46:46
+go nuanced.
+
+Speaker 1 | 46:46 - 46:52
+Yeah. So I think... Okay. First of all, I think Corviv and Neveus underpriced. Corviv and Nebius are good companies.
+
+Speaker 1 | 46:52 - 47:14
+They... Anyone who thinks that what they do is a commodity has not understood how hard it is to build data centers. Anyone who thinks, oh, simply snap your fingers, get the get the, like, the millions of dollars out, and then you get the chips is not at all how this works. Corviv and Nebius will continue to be the fastest path for most American companies to get capacity deployed for the next year or two even. I think they're great companies.
+
+Speaker 1 | 47:14 - 47:33
+They know their lane, they stick to it. Whether they become inference players or not, that is something that we should... We need a little bit more time on the field to see. They're certainly making a good play for it. Like, I I do think that on NVIDIA supply, there aren't that many moats to keep a inference challenger from being at parity with the inference incumbents.
+
+Speaker 1 | 47:33 - 47:46
+Yeah. At least on NVIDIA supply. And and so, yeah, I I do think that the smaller ones, though... Well, basically, their their cost of capital is going up dramatically. They're betting on a bunch of buyers taking their chips that won't come
+
+Speaker 2 | 47:46 - 47:51
+or getting funding. If you're... The smaller you are, the worse... Less creditworthy set of buyers you have have.
+
+Speaker 1 | 47:51 - 48:02
+Yeah. Exactly. We we have default risk, counterparty risk for a lot of the the new clouds where a lot of their buyers are actually not not IG or even close to it. And so a lot of them could just could just fail.
+
+Speaker 2 | 48:02 - 48:17
+As soon as you talk about, like, know, core coming into the inference market. Obviously, it seems like these markets converge to some extent. I imagine a lot of people have talked over time, like, base 10 Fireworks need to go become a NeoCloud or, like, own some of this stuff. Which one's, like, harder to do? Everyone everyone's movie in everyone's direction.
+
+Speaker 1 | 48:17 - 48:45
+I mean, a little biased here, but I I think that historically, it was harder for hardware companies to own the software experience and developer experience. That has changed a lot. I I do think that the software that turns an NVIDIA chip into a token factory is getting more commoditized by the day. You have great companies like InfraAct and Radixarc doing a wonderful job of making it very easy for owners of NVIDIA compute, especially, to become a profitable token factory. So and, you know, Nebius in particular has been really highly acquisitive.
+
+Speaker 1 | 48:45 - 49:12
+They they just... They bought, like, three or four companies in the last year who are all great teams in in inference. It seems likely that they will do a good job of transitioning to a certain flavor of inference, the enterprise style of inference, which is like, you're gonna buy GPUs, and we're gonna run inference for you as a managed service, but, really, we're gonna denominate the compute capacity in in quantity of GPUs. I think that model, fundamentally, I don't like. I don't like when we denominate inference capacity in terms of how many b three hundreds are dedicated to you.
+
+Speaker 1 | 49:12 - 49:29
+That's why, you know, at our company, we never sell. We don't like selling dedicated capacity for inference. We only wanna sell per token, which is the way OpenAnthropic do it. We want the right and, honestly, the the the incentive to go move our workload to whatever chip we think is best. And we increasingly think that that could be not a b 300.
+
+Speaker 1 | 49:30 - 49:39
+NVIDIA has a great chip. They're they're starting off with a huge lead, but it's gonna be more expensive. The the chip is just too good at doing other things. The inference should be going to the lowest bidder. How do I
+
+Speaker 2 | 49:39 - 49:48
+square the fact that, like, inference is kind of commoditizing a bit with if you look at, like, open source model deployment, you know, inference ARR, like, so much of it is concentrated in a in a few companies.
+
+Speaker 1 | 49:49 - 49:57
+Yeah. I mean, I think that's the that's the truth. There there isn't... It it takes sophistication to use open source models right now. This will become easier and easier over time.
+
+Speaker 1 | 49:57 - 50:15
+Definitely the broad narrative that open source models are becoming good enough. I think that's actually correct. But it is... It takes time to diffuse into the widest sector of the market. What we haven't seen is basically the open source model companies don't make a great play for for Middle America, basically.
+
+Speaker 1 | 50:15 - 50:30
+They don't make a big play for Enterprise America quite yet. There are some fledgling ideas here. Most importantly, the idea that we're going to have a lot of fine tuning and and owning your... Of your own intelligence. I think that's gonna be a powerful idea that's gonna resonate with a lot of people, but that has to actually happen and be more successful.
+
+Speaker 2 | 50:30 - 50:36
+Dylan said this, like, know, it's like, hey. Anyone could just, like, spin up an endpoint on open router and, get a... You know, build a build a nice inference business. And
+
+Speaker 1 | 50:36 - 50:43
+Yeah. That's not true. So that that is, like, a great way to make, you know, 5¢ on the dollar. Like, no luck. OpenRoute is a...
+
+Speaker 1 | 50:43 - 50:53
+I mean, with a lot of love to that team. That is a dark forest. Like, it is so easy to get, like, absolutely owned by... Like, people are sophisticated. There are, like, 50 providers of DeepSeek on OpenRotter right now.
+
+Speaker 1 | 50:55 - 51:07
+Maybe there's too many of those. But, like, apart from that, yeah, like, there are too many people who don't care about margin on OpenRotter. If your if your competitors' cost basis is zero, no shot. You're making a profit. Yeah.
+
+Speaker 1 | 51:07 - 51:19
+Because people are using... Well, okay. Sometimes there... There's more nefarious things where people basically are, you know, not ZDR when they say they're ZDR. We we had a bit of a crisis there a couple months ago in the industry.
+
+Speaker 1 | 51:21 - 51:35
+You're competing against a lot of Chinese providers. Like, ByteDance is actually a upstream provider for a lot of these, like, virtual brands on on the token router marketplaces. It's just a real mess. It's really hard to make sure... Like, to have honesty in the inference market.
+
+Speaker 1 | 51:36 - 51:59
+And so there will be... You you saw the inference routers react to that by by going to basically create this, like, audit audit forward and kind of like a KYC oriented, like, consortium of inference providers. So I don't think it's that easy for a random person to show up with GPUs. Not only just the basic things of, like, providing a reliable service over time is not actually any different than it was ten years ago. You still need SREs.
+
+Speaker 1 | 51:59 - 52:14
+Need to be on call. You need to be able to respond to things that will fail. GPUs fail at a higher rate than any CPU service we've ever had before. So the physical challenges of running a service are still there. And, also, you need to be very clever to have any sort of edge over someone else running SGLANK on v three hundreds.
+
+Speaker 3 | 52:14 - 52:27
+You alluded to this, but one of the reasons OpenRouter has gotten so big is because reliability is so tough in inference. That includes with the frontier labs. Why is this such a hard problem? Like, why is reliability for inference so hard, especially for the labs?
+
+Speaker 1 | 52:27 - 52:45
+I think it all is actually just downstream of the GPUs themselves. Like, GPUs are a new, like, compute class. They are run far closer to the limit. I mean, the physical reality of the systems is crazy. Like, we're talking about we've 10xed their density of power per rack, and that comes with little bit of cooling challenges as well just in, like, five years.
+
+Speaker 1 | 52:45 - 53:04
+CPU servers just five years ago in 2020, if you're Hetzner deploying racks, you know, you're looking at, like, 20 kilowatts per rack. And now we're asking for 200 kilowatts per rack for the new Rubin systems. It is just colossally different. And then liquid cooling too is like, that was an exotic idea even five years ago. It's something you absolutely only reached for if you needed to.
+
+Speaker 1 | 53:04 - 53:14
+And NVIDIA just willed the whole industry to move in this direction. And and, you know, it was a good collaboration. Things improved quite a bit, but it's a new beast, entirely new beast that we're playing with right now.
+
+Speaker 3 | 53:14 - 53:20
+Do you think there's just a talent shortage of people who understand how to build reliable systems? Yeah. You know, especially GPUs and inference.
+
+Speaker 1 | 53:20 - 53:48
+People always ask, what is the future of software engineering when all coding is seems to be under threat by frontier models? Well, I always like to say that distributed systems, reliable distributed systems are the last bastion of of of work simply because they're not so verifiable. It's really hard to know if you have a correct system without having the, I guess, production scale to go test against it. It's very expensive to test these systems, and and some of the behaviors are really stochastic and only show up at that scale. So you have two impulses.
+
+Speaker 1 | 53:48 - 54:12
+Either you formally verify your entire stack so you can, I guess, guarantee that there's no edge case you haven't considered, or you have to test in prod with extreme load? And the latter, what we found is that it's way better to just hire senior people who've been in the trenches before and have suffered the same failures. And now they have agents to help them. They're more productive, but they have the the battle scars to know what to not do.
+
+Speaker 3 | 54:12 - 54:13
+Totally.
+
+Speaker 1 | 54:13 - 54:18
+So we we do think that there's there's immense value to senior engineering talent on this front.
+
+Speaker 3 | 54:18 - 54:25
+Right. And and do you think formal verification is gonna become a reality? It's always been very niche. Yeah. Do you think formal verification is gonna become mainstream?
+
+Speaker 1 | 54:25 - 54:34
+As long as you know what you're verifying, then yeah. And and then the proof checkers work. Yep. It's just a question of like, yes, actually putting all the things you care about into scope. Yep.
+
+Speaker 1 | 54:34 - 54:43
+I I mean, we... We've had some false starts on this. We we formally verify our inference engine. We care a lot about this. But sometimes there are edge cases that are hard to express in this paradigm.
+
+Speaker 1 | 54:43 - 54:54
+We're getting better to full coverage. It... It's almost like what we were saying with, you know, software testing five years ago. You know, what percentage of your code is covered by tests? Well, I think it will be a similar idea for for verification of code.
+
+Speaker 2 | 54:54 - 55:13
+I'm enjoying this, like, episode of basically just taking through, like, every space and getting your really smart thoughts on it. So I feel like there's another one that's, like, seems to be in the zeitgeist these days, which is these, like, compute marketplaces. The idea that, like, compute is some fungible thing that can be priced similar to, like, oil. And as a result, like, our our finance markets will be way more efficient around this. Are you a bull or bear on, like, this type of business model?
+
+Speaker 1 | 55:13 - 55:27
+There's some very smart people who are trying in this category. It is not something I envy. It is very hard to make a a liquid marketplace for compute. And and it comes back to the the first the first line you said, which is, is compute fungible or not? I mean, obviously, it's not to begin with.
+
+Speaker 1 | 55:27 - 55:40
+What can you do to make it more fungible? Well, we we found very, very few ways to to make compute more fungible. I mean, the basics are basically to understand what we're... Like, standardize the specification. So NVIDIA has done a good job here.
+
+Speaker 1 | 55:40 - 56:02
+Like, there's a reference architecture that NVIDIA deploys that is well understood to be kind of the the baseline for a lot of people building compute. But then the biggest question I think that people, you know, have a hard time standardizing on is what is the size of the contiguous cluster? Compute is not linear. If you have a thousand chips, it's worth a lot more than if you have a 100 chips. And this is really hard to express in markets.
+
+Speaker 1 | 56:02 - 56:31
+If you have that nonlinearity in oil, well, it would become a lot more difficult to trade. The characteristic of every commodity in the past has been that, well, it's... You're linearly happy with more or less supply. And then the other thing that you need for forward curves is this idea that, okay, we can we can trade this commodity, and then we can physically settle it. If somebody promises to buy, you know, a bushel of wheat a year from now, you can just go give them the bushel of wheat, and we can't do that for GPUs so easily.
+
+Speaker 1 | 56:31 - 56:44
+I certainly don't wanna move the physical GPUs around. I want to deliver a contract of service. Then the service contract is also really hard to standardize. Like, what is an SLA for GPUs? Well, we try to, like, standardize and say like, oh, it's 99.9% uptime.
+
+Speaker 1 | 56:44 - 57:06
+Okay. But there's a colossal difference between, like, every minute, I'm down for a second or every hour, I'm down for a second versus every, you know, year, I'm down for, like, one day for maintenance. Huge difference between those two. It's really hard to express that difference in in a contract. And so we're in the infancy era of these compute marketplaces.
+
+Speaker 1 | 57:06 - 57:21
+I don't have a favorite one yet. I think we're excited for the idea of them. What my role is gonna be on these marketplaces is I actually think that everything I just said is a is a stressor and problem for everyone else in the world. I am different. I am a very liquid buyer of compute.
+
+Speaker 1 | 57:21 - 57:36
+I will buy every chip everywhere in the world for any duration of time. And so I can be the clearing floor price on these markets. And and, know, we've we've joked about how we are... We behave like compute vultures in the past. Like, we wanna go pick up all the the supply that other people can't can't take for whatever reason.
+
+Speaker 1 | 57:36 - 57:39
+We want the the things that are good.
+
+Speaker 2 | 57:39 - 57:46
+Like a high frequency trading firm finding these, like, ARBs in the market. Yes. I... Honestly, we have this workload that comes in. Oh, we could totally price it over, you know, get it...
+
+Speaker 2 | 57:46 - 57:46
+Run it over here.
+
+Speaker 1 | 57:46 - 57:57
+And We love hiring traders. I mean, I I make a pitch to them. It's of the Alliance. You know, it's all the same ideas you have in trading, except it's a positive sum game because we're making less waste. Maybe that's what HFT guys also say.
+
+Speaker 1 | 57:57 - 58:10
+They're providing a pretty market. But, yeah, I think, like, for me, it's it's more emotional than that. It's like, I think it's a moral it's a moral bad to have GPUs wasted. Efficiency is moral good. We are the efficiency company.
+
+Speaker 1 | 58:10 - 58:15
+We don't let GPUs go to waste. We see a lot of people leaving their GPUs uneaten on the plate. Yeah. We will fix that.
+
+Speaker 2 | 58:15 - 58:27
+I guess to that point, it feels like there's all these neo labs that, you know, will make big compute purchases, and then, like, the amount of compute they're using is certainly not a 100%. And so I feel like there's a bunch of... Know, everyone looks at that, they're like, woah. That could be interesting to resell some of that while they're not using
+
+Speaker 1 | 58:27 - 58:28
+it. Yes.
+
+Speaker 2 | 58:28 - 58:35
+Who, like, has the right to win that? Because I I assume there's like, you know, we... Don't know. We few dozens of pitches, everyone's like, this is a problem. We should solve it.
+
+Speaker 2 | 58:35 - 58:36
+Yes. Who gets the right to go do that?
+
+Speaker 1 | 58:36 - 58:49
+Okay. So the first thing you have to understand is you're be very sensitive to your buyer. They're not coming to you to sell their compute because they're having a great time. They're having a very, very bad day when they're coming to you to sell their compute. The goal of every neolab is to use a 100% of their supply and always be hungry for more.
+
+Speaker 1 | 58:49 - 59:02
+And so they they come in with this notion that, like, if we're selling compute, something has gone wrong. And we had to first correct that. The first thing we had to tell them is like, look. It's not about you saying, like, oh, no. I couldn't get my model to work.
+
+Speaker 1 | 59:02 - 59:12
+It's more like you have two choices. You could... You have a bunch of researchers, and you have a bunch of work to do. You could choose to have either idle GPUs or idle researchers. It's really important that you make that dichotomy clear.
+
+Speaker 1 | 59:13 - 59:29
+You want to basically have them overbuy compute up front as long as there's some counterparty like us who's able to absorb, flexibly absorb whatever excess is there. So then it's not a question of like, oh, no. You couldn't use the compute you signed up for. Therefore, you're now, like, selling it off the side. That's like a bad outcome.
+
+Speaker 1 | 59:29 - 59:50
+We want people to be treated as CS as elasticity, which doesn't exist in the market. It's very hard to have elastic supply because all compute... At some point, all compute is ultimately like a five year contract. Somebody upstream of you is buying this machine on a five year term and financing it on that term, typically. And so any sort of conversion of term where you get any more flexibility than that, somebody is stepping in to kind of provide that...
+
+Speaker 1 | 59:50 - 59:56
+Take some risk and then give you... Charge you some risk premium and then give you the compute on a more flexible term. And we think we have a pretty efficient way to do that.
+
+Speaker 2 | 59:56 - 1:00:09
+Well, I always like to end our interviews with a set of, like, really overly broad questions that we stuff in at the very end. And so not not that we haven't meandered around enough, but I guess to to to kick it off, like, what's one thing you've changed your mind on in the AI world in the last three, six months?
+
+Speaker 1 | 1:00:09 - 1:00:22
+Great question. I I would say the biggest thing has been, like, the importance of scale up networking. This is a very specific thing. But when we started the company, we basically just thought like, okay. You know what?
+
+Speaker 1 | 1:00:22 - 1:00:37
+The world should be moving to entirely async traffic, and we should just move and serve at, like, really low speeds, at which point the scale of networks don't matter. You don't ever need even high bandwidth. You can just use really efficient parallelism schemes all the time. I think we've relaxed that a little bit. We we have changed our mind and said, okay.
+
+Speaker 1 | 1:00:37 - 1:00:48
+There's a range of speeds that wanna be covered, and we do get some benefit from having a little bit more scale of networking than we thought. We wanna service people where they are and move them over to async over time. But it's important to meet people where they are up front.
+
+Speaker 2 | 1:00:48 - 1:01:07
+So And is that because basically, you know, obviously, like, the world is shifting over time, and it's a core use of the company is Yeah. Where we'll shift more and more toward async, like, non latency sensitive workloads. We're probably in a local maxima of, like, percent of tokens that will be latency sensitive today given the model capabilities. But, like, I imagine a lot of folks want, like, a single inference vendor versus like Yeah. Hey.
+
+Speaker 2 | 1:01:07 - 1:01:09
+I have, like, six. This is my fast one. This is my, like,
+
+Speaker 1 | 1:01:09 - 1:01:25
+you know That's basically it. Honestly, it comes down to, like, when you have a customer trying you out for the first time, you need to be minimally surprising. They're expecting it to be a very easy thing to switch over their inference to sale. And if the first experience they have is like, okay. You send in a request and it takes, like, you know, twenty minutes.
+
+Speaker 1 | 1:01:25 - 1:01:43
+That's like not a very good feedback loop. It is the case that our most sophisticated interesting customers move over to async pretty quickly because they're very much able to rearchitect their workflows to be more async first. They just never had the incentive to before. But up front, it's good to have a front door that welcomes them as they are.
+
+Speaker 2 | 1:01:43 - 1:01:52
+So how do you think about, like, resource allocation as a founder? Because you don't really believe long term in this, like, like, lower latency market, but, like, it's there today and people want it. So how do you resource it?
+
+Speaker 1 | 1:01:52 - 1:01:55
+It's tough. It it is my 10% hedge. I do... We do allocate
+
+Speaker 2 | 1:01:56 - 1:01:58
+you selling the TPUs to Anthropic?
+
+Speaker 1 | 1:01:58 - 1:02:03
+Yeah. Basically. Basically. Like, we are gonna admit that, like, you know what? I don't wanna be left behind.
+
+Speaker 1 | 1:02:03 - 1:02:19
+If, like, my customer demands that they need some amount here, I'm gonna give that to them, get them on sale first and foremost, and then I will pull them over. I will never try to be the fastest token provider, but I will I will actually accommodate them where they are and show them through financial incentive why they should come over to async.
+
+Speaker 2 | 1:02:19 - 1:02:29
+Yeah. I mean, obviously, you know, I feel like most of the market right now is just living, you know, breathing by the Anthropocopy and OpenAI quarterly ARR numbers. Yeah. I'm sure you have more sophisticated things to look at. Like, what are you paying...
+
+Speaker 2 | 1:02:29 - 1:02:37
+You know, obviously, we learn something new every day in AI world. Yeah. As you think about, like, the next three, six months beyond that, what are the things you're paying most attention to that kind of have implications to the business?
+
+Speaker 1 | 1:02:37 - 1:02:50
+Well, I love OpenRouter's State of AI report. They they just came out with theirs for this year. They had 3 quadrillion tokens on their platform. Just incredible growth year over year. They're expecting a 100 x more next year, so really excited for them.
+
+Speaker 1 | 1:02:50 - 1:03:12
+Okay. So they have a stat, which is people have taken both sides of it. You can interpret it in two different directions, which is the best kind of stat. One is that Frontier Lab tokens have fallen from, you know, 70% or more of the traffic to now just 30% of the traffic. Open source models dominate the traffic in token in token volume, but the revenues are the exact inverse.
+
+Speaker 1 | 1:03:12 - 1:03:24
+Yep. Revenues are 70% frontier, 30% open models. So what do we make of that? That's actually exactly what I've been, I guess, suggesting this whole time is that, like, we're not gonna win the revenue war. We're not gonna win revenue per megawatt.
+
+Speaker 1 | 1:03:24 - 1:03:26
+Not even close. The goal is to use different megawatts.
+
+Speaker 2 | 1:03:26 - 1:03:29
+If you are using Jensen keep it up. Right? Like
+
+Speaker 1 | 1:03:29 - 1:03:31
+Yeah. I mean, basically, yes, Jensen still
+
+Speaker 2 | 1:03:31 - 1:03:33
+won't win the revenue per megawatt war, but it'll also be an opportunity.
+
+Speaker 1 | 1:03:33 - 1:03:51
+Open source is about economics. We cannot forget that. If you forget that, you're you're just... Basically, trying to charge a high price for open source tokens, I think, is basically assuming your customers are dumb, assuming that they're gonna be stuck with the models, assuming vendor lock in, and that they're gonna be static for the next year. That someone's gonna keep buying Kimi k 3 tokens for the next year.
+
+Speaker 1 | 1:03:51 - 1:04:06
+Like, you will find people who do that. They are small, subscale, and not interesting. They're fundamentally, by definition, not on the frontier. I want a customer who is moving models and and holding me to the fire every single month, which is not a normal thing for, I think, a startup company to say. You want to build a monopoly.
+
+Speaker 1 | 1:04:06 - 1:04:20
+I don't think there's gonna be a monopoly in models. There cannot be. The definition of the task is just too straightforward, and there's too much demand to to serve with just one way. What we can try to build structural advantage in is the supply side. I care so much about the supply side.
+
+Speaker 1 | 1:04:20 - 1:04:29
+It's also where it gets me excited. I mean, I love hardware. I love these machines. And I think that there's so little love has been shown to the supply side that we can do such a great job here.
+
+Speaker 2 | 1:04:29 - 1:04:32
+Yeah. Everybody wants to build a model router. Yes. People don't wanna build the the compute routers.
+
+Speaker 1 | 1:04:32 - 1:04:44
+Yeah. Exactly. And compute routing is a is a very known topic. I mean, we just discussed, there's no way to standardize this stuff. All you can do is try to be very clever in how you utilize these machines, and and that's your path to getting higher efficiency than anyone else.
+
+Speaker 1 | 1:04:44 - 1:04:47
+And you gotta use the long tail of chips and power to get there.
+
+Speaker 2 | 1:04:47 - 1:04:55
+I feel like we've got a good set of your hot takes so far. But is there anything that, like, is also in the popular discourse or narrative these days that you just think is off or disagree with that we haven't talked about?
+
+Speaker 1 | 1:04:55 - 1:05:17
+The, like, I guess, panic around, like, frontier models pulling ahead is is like... Number one, like, we've talked a lot about how AI has a PR problem. And and the guys who are just, like, spreading rumors, vague posting that RSA is broken are doing no favors for that. They can help themselves. They really just can't, like, they can't forget that they're like...
+
+Speaker 1 | 1:05:17 - 1:05:32
+They they fundamentally wanna believe that they're the most important people in the world. And that is, like, gonna be a very hard thing to get buy in from the rest of American. There's so much room to be almost like a populist AI person. And we we definitely take some part of that. Like, we we try to say that we are trying to build abundance for all.
+
+Speaker 1 | 1:05:32 - 1:05:46
+Yeah. Much more comfortable saying that loudly and proudly than trying to suggest that, like, yes, we have built God, and it's just for us. And we're not going to share it with anyone else, and we... It's too dangerous to spread. We've we've always been pretty, rapidly opposed to that ideology.
+
+Speaker 3 | 1:05:46 - 1:05:51
+What trends in model development are you most excited about? Like, are hearing in the discourse that you really like?
+
+Speaker 1 | 1:05:51 - 1:05:55
+Okay. So that one, like... Yeah. We're seeing a lot of excitement around pretraining again. Yeah.
+
+Speaker 1 | 1:05:55 - 1:06:12
+Like, open and anthropic sharing their loss curves. Architecture matters again. I like this. I think that it's it's a good time to be focusing on efficiency. I wonder how much of their, like, you know, RSI curve that they showed in their in their S1 is actually just them finding more, like, model flops utilization.
+
+Speaker 1 | 1:06:12 - 1:06:32
+Like, they're just getting incrementally higher percentage utilization, but that could be an S curve. And then the other tricks that they're coming up with, yes, I I do think we're in for a renaissance of, like, you should be tweaking the model a little bit more here and there. Try to co design the model for the architecture, the chip architecture you have to get more out of finite compute and energy. Right. That's super important.
+
+Speaker 1 | 1:06:32 - 1:06:39
+It's always been my dream as a... As an engineer, and I think we're seeing a lot of benefit from that too at sale. Like, we can optimize models for inference.
+
+Speaker 3 | 1:06:39 - 1:06:43
+There's one question I always like to ask, which is favorite... All time favorite book.
+
+Speaker 1 | 1:06:43 - 1:07:00
+Yeah. I'm not a huge sci fi reader in general, but I do love The Three Body Problem. I think that was that was an excellent excellent trilogy. Yeah. I have a bunch of friends in neuroscience who moved over into AI research, and I think that the way they describe it of, like, we have this access to this alien intelligence, which has, like, dramatically different, I guess, priors Yeah.
+
+Speaker 1 | 1:07:00 - 1:07:15
+And thoughts than we do. And it's gonna feel foreign until you spend a lot of time, like, I guess, like, probing to understand, like, how they think differently. The the part about, like, models not... Or the aliens in that... In the book not lying, not even have the concept of lying is very familiar to me with the current models.
+
+Speaker 1 | 1:07:15 - 1:07:32
+Models right now, if I summed up what makes models annoying right now and and less useful than they could be, it's that they're not... They're way too credulous. They believe almost every... Have a confirmation bias, and they believe everything you say, which makes them really bad at triaging your inbox Yeah. Because they will see, like, a like, a request to...
+
+Speaker 1 | 1:07:33 - 1:07:39
+I don't know, like, invitation to some, like, random no name event. And, like, they'll be like, you gotta go to this event. Somebody's invited you to this special event.
+
+Speaker 2 | 1:07:40 - 1:07:48
+Yeah. I love that. Well, this has been awesome. I mean, seriously, it's so fun to get... Just get to jam on all this stuff with you.
+
+Speaker 2 | 1:07:48 - 1:07:50
+And so Likewise. Really appreciate coming on the pod.
+
+Speaker 1 | 1:07:50 - 1:07:52
+Yes. Thank you for having me.
+
+Speaker 2 | 1:07:52 - 1:08:17
+I'm Jacob Efron, and this has been Unsupervised Learning, a podcast where I get to talk to the smartest people in AI and ask them tons of questions about what's happening with models and what it means for businesses in the world. As I hope is clear, I have a ton of fun doing this. It's a nights and weekends project in addition to my day job as an investor at Redpoint. But our ability to get these incredible guests on really comes from folks like you subscribing to the podcast, sharing it with friends. It's really what ultimately makes this whole thing work.
+
+Speaker 2 | 1:08:17 - 1:08:22
+And so please consider doing that, and thank you so much for your support and listening. We'll see you next episode.

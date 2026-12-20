@@ -1,0 +1,301 @@
+{
+  "fetch_date": "2026-12-21",
+  "fetch_time": "2026-12-20T20:26:16.554017+00:00",
+  "stats": {
+    "new_podcast_episodes": 1,
+    "new_articles": 2,
+    "new_tweets": 21,
+    "total_podcasts": 1,
+    "total_articles": 2,
+    "total_tweets": 21
+  },
+  "podcasts": [
+    {
+      "source": "Unsupervised Learning",
+      "title": "Ep 100: The State of Compute With Sail CEO Neil Movva",
+      "date": "2026-12-17 13:55 UTC",
+      "link": "https://www.youtube.com/@RedpointAI",
+      "orig_link": "",
+      "audio_url": "",
+      "duration": "",
+      "summary": "",
+      "lang": "en",
+      "chars": 95399,
+      "text_file": "data/2026-12-21/podcasts/unsupervised_learning__ep_100_the_state_of_compute_with_sail_ceo_nei.txt"
+    }
+  ],
+  "articles": [
+    {
+      "source": "SemiAnalysis",
+      "title": "China’s West Texas: Inside Inner Mongolia’s 34GW Datacenter Market",
+      "date": "2026-12-20 05:34 UTC",
+      "link": "https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias",
+      "summary": "Busy racks, full substations, the world’s tallest cooling tower and a large pipeline waiting on chips, power, and land",
+      "chars": 19214,
+      "text_file": "data/2026-12-21/articles/semianalysis__chinas_west_texas_inside_inner_mongolias_34gw.txt"
+    },
+    {
+      "source": "Citrini",
+      "title": "27 Trades for 2027",
+      "date": "2026-12-20 19:22 UTC",
+      "link": "https://www.citriniresearch.com/p/27-trades-for-2027",
+      "summary": "New Trades for a New Year",
+      "chars": 5774,
+      "text_file": "data/2026-12-21/articles/citrini__27_trades_for_2027.txt"
+    }
+  ],
+  "tweets": [
+    {
+      "source": "Swyx",
+      "handle": "swyx",
+      "tweet_id": "2134431836256469350",
+      "date": "2026-12-19T23:33:00.000Z",
+      "text": "@ManifestHQ @_jasonwei https://t.co/8LlsQjDYdD",
+      "url": "https://x.com/swyx/status/2134431836256469350",
+      "likes": 0,
+      "retweets": 0,
+      "is_quote": true,
+      "quoted_id": "2133979857885286848"
+    },
+    {
+      "source": "Swyx",
+      "handle": "swyx",
+      "tweet_id": "2134336329618223613",
+      "date": "2026-12-19T17:13:29.000Z",
+      "text": "https://t.co/Jlx1Lz0P5U",
+      "url": "https://x.com/swyx/status/2134336329618223613",
+      "likes": 3,
+      "retweets": 0,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Swyx",
+      "handle": "swyx",
+      "tweet_id": "2134336007386583532",
+      "date": "2026-12-19T17:12:12.000Z",
+      "text": "thanks to everyone who came, our guy is still working on the proshot of the show but excited to share my audition song. \n\nbeen roughly 1 year since i joined BOW and it’s the best thing i’ve done since moving back to SF. if you sing or play (especially brass, woodwinds), please dm, we are recruiting for 2027. shows every 6 months",
+      "url": "https://x.com/swyx/status/2134336007386583532",
+      "likes": 89,
+      "retweets": 0,
+      "is_quote": true,
+      "quoted_id": "2118472770002792902"
+    },
+    {
+      "source": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "tweet_id": "2134413765903069224",
+      "date": "2026-12-19T22:21:11.000Z",
+      "text": "Back to 100%. What will you do this weekend? https://t.co/gjEoQM5ZWq",
+      "url": "https://x.com/thsottiaux/status/2134413765903069224",
+      "likes": 9744,
+      "retweets": 310,
+      "is_quote": true,
+      "quoted_id": "2134162240869916889"
+    },
+    {
+      "source": "Peter Yang",
+      "handle": "petergyang",
+      "tweet_id": "2134413847683600843",
+      "date": "2026-12-19T22:21:31.000Z",
+      "text": "Can't believe I paid 2,000 yen for this GPT image 1 level AI 😂 https://t.co/HKmQNR9OmD",
+      "url": "https://x.com/petergyang/status/2134413847683600843",
+      "likes": 45,
+      "retweets": 1,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Peter Yang",
+      "handle": "petergyang",
+      "tweet_id": "2134410824852873335",
+      "date": "2026-12-19T22:09:30.000Z",
+      "text": "Hey @Blizzard_Ent @StarCraft I assume you're paying attention to what's happening in AI and gaming. \n\nHope it won't take another 4 years to cook Starcraft at this point? https://t.co/9j3Vn9Sfxw",
+      "url": "https://x.com/petergyang/status/2134410824852873335",
+      "likes": 21,
+      "retweets": 0,
+      "is_quote": true,
+      "quoted_id": "2098832318446403860"
+    },
+    {
+      "source": "Peter Yang",
+      "handle": "petergyang",
+      "tweet_id": "2134399561766695339",
+      "date": "2026-12-19T21:24:45.000Z",
+      "text": "lol it's the age of invention 😂 https://t.co/YW1egP5nPx",
+      "url": "https://x.com/petergyang/status/2134399561766695339",
+      "likes": 198,
+      "retweets": 7,
+      "is_quote": true,
+      "quoted_id": "2134341360639758490"
+    },
+    {
+      "source": "Nan Yu",
+      "handle": "thenanyu",
+      "tweet_id": "2134403515871310011",
+      "date": "2026-12-19T21:40:28.000Z",
+      "text": "We are gonna reinvent remote work from first principles https://t.co/Ja14r27B3d",
+      "url": "https://x.com/thenanyu/status/2134403515871310011",
+      "likes": 150,
+      "retweets": 4,
+      "is_quote": true,
+      "quoted_id": "2134358470883438869"
+    },
+    {
+      "source": "Thariq",
+      "handle": "trq212",
+      "tweet_id": "2134421595569709102",
+      "date": "2026-12-19T22:52:18.000Z",
+      "text": "all the really good vibecoded game content is on instagram and they don't say anything about AI or agents https://t.co/TWg4ODpeNE",
+      "url": "https://x.com/trq212/status/2134421595569709102",
+      "likes": 1649,
+      "retweets": 23,
+      "is_quote": true,
+      "quoted_id": "2134373150502842773"
+    },
+    {
+      "source": "Thariq",
+      "handle": "trq212",
+      "tweet_id": "2134383293135200449",
+      "date": "2026-12-19T20:20:06.000Z",
+      "text": "one proposal we have is that is to hide your pinned chats and custom sections in streamer mode, or do what discord does and change the chat titles to only start with the first letter e.g. \"f...\"\n\nwhat do you guys think?",
+      "url": "https://x.com/trq212/status/2134383293135200449",
+      "likes": 157,
+      "retweets": 1,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Thariq",
+      "handle": "trq212",
+      "tweet_id": "2134383291226787907",
+      "date": "2026-12-19T20:20:06.000Z",
+      "text": "streamer mode is live! though we've found that it's actually quite hard to get the model to output sensitive information at all so you may not see much of an effect\n\nI think there's more we could do with the sidebar in streamer mode, but it's quite unclear what to hide https://t.co/JPjyVvcrI5 https://t.co/QxfQtv9378",
+      "url": "https://x.com/trq212/status/2134383291226787907",
+      "likes": 2421,
+      "retweets": 77,
+      "is_quote": true,
+      "quoted_id": "2132281813284602212"
+    },
+    {
+      "source": "Amjad Masad",
+      "handle": "amasad",
+      "tweet_id": "2134173987920113918",
+      "date": "2026-12-19T06:28:24.000Z",
+      "text": "Reading between the lines it seems like AI is about to make pretraining significantly more efficient (cheaper) and lower barriers to entry.\n\nWhich is exciting, even if it’s gate-kept for now. https://t.co/NNMv3JMR7g",
+      "url": "https://x.com/amasad/status/2134173987920113918",
+      "likes": 1533,
+      "retweets": 73,
+      "is_quote": true,
+      "quoted_id": "2134118897267728668"
+    },
+    {
+      "source": "Guillermo Rauch",
+      "handle": "rauchg",
+      "tweet_id": "2134495279487549595",
+      "date": "2026-12-20T03:45:06.000Z",
+      "text": "We've patched all Node.js 26.x Functions on Vercel, across 19 regions. No redeploy needed.\n\nVery thankful to the Vercel teams keeping the platform safe 24x7.\n\nRead on for Sandbox, Builds, Containers (𝙳𝚘𝚌𝚔𝚎𝚛𝚏𝚒𝚕𝚎) mitigation details ↓ https://t.co/k1DJN4QN1a",
+      "url": "https://x.com/rauchg/status/2134495279487549595",
+      "likes": 121,
+      "retweets": 3,
+      "is_quote": true,
+      "quoted_id": "2134492911945347492"
+    },
+    {
+      "source": "Guillermo Rauch",
+      "handle": "rauchg",
+      "tweet_id": "2134489649657852221",
+      "date": "2026-12-20T03:22:44.000Z",
+      "text": "I will give a bunch of these away for people in the replies. Free Pro + Token Pass for a month.\n\nTell me what you want to ship ↓ https://t.co/OM6VjcHMAw",
+      "url": "https://x.com/rauchg/status/2134489649657852221",
+      "likes": 473,
+      "retweets": 15,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Guillermo Rauch",
+      "handle": "rauchg",
+      "tweet_id": "2134396859146019225",
+      "date": "2026-12-19T21:14:01.000Z",
+      "text": "Vercel 🎄🎅 ☃️ $10 bundle: Pro + Token Pass. \n\nEverything you need to ship the most ambitious projects during the holidays 😁  https://t.co/OM6VjcHMAw",
+      "url": "https://x.com/rauchg/status/2134396859146019225",
+      "likes": 183,
+      "retweets": 8,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Aaron Levie",
+      "handle": "levie",
+      "tweet_id": "2134492217263935788",
+      "date": "2026-12-20T03:32:56.000Z",
+      "text": "It’s pretty wild seeing the delta between how an AI-pilled team or startup can adopt and design agentic workflows from scratch compared to the work of changing complex workflows in existing enterprises. So much of the delta we’re seeing in impact of AI is singularly driven by this difference. \n\nWhen AI didn’t require any change in the workflow, and adoption just meant asking some questions of a chat tool, this difference in productivity was negligible. But in a world where an agent or swarm of agents can go off and do a bunch of work in the background, this is a markedly different amount of leverage. \n\nMaybe a cracked team using AI 2-3 years ago vs. a team using AI in an average way meant a 10-20% difference in productivity. That difference is probably closer to 10-20X today. This is causing a widening gap between those that can design from the ground up with AI vs. everyone else. \n\nYou can see this most clearly in startups with no existing baggage. One of the biggest differences between small and large companies adopting AI is that large companies’ workflows necessarily span multiple departments and teams, whereas startups can design these workflows from scratch with agents at the center. \n\nWhen you design the workflow from scratch, you get to decide at the start what people (or lack thereof) are accountable for which parts of a process, and how to drive as much automation in the process as possible. When you graft agents onto an existing workflow (especially one spanning many orgs), you often keep all the same people and steps in place, just accelerating each one individually. You also have to deal with the fact that no one org fully owns the process and can drive it end-to-end, further causing difficulty in throwing agents into the mix.\n\nThe latter approach could lead to a 2X gain in output, but it’s unlikely going to 10X the workflow. And most importantly, it may not be able to compound in improvement at the same rate of AI progress overall, because the bottlenecks in the flows ultimately don’t improve with model improvements. Whereas the AI-native workflow or team gets to capture almost all the upside of AI progress. When computer use or domain specific intelligence gets better, the whole process can be improved. \n\nThis is going to drive a greater divide between AI-native teams vs. slower-adopting companies over time, and it will become stark how different the outputs can be. Going to be wild next few years.",
+      "url": "https://x.com/levie/status/2134492217263935788",
+      "likes": 291,
+      "retweets": 17,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Aaron Levie",
+      "handle": "levie",
+      "tweet_id": "2134193749857042681",
+      "date": "2026-12-19T07:46:56.000Z",
+      "text": "The market is for sure under-appreciating how much talent will be necessary to go enable agents in enterprises. \n\nThe diffusion of agents into real workflows beyond coding won’t be able to happen without highly technical folks out there that are super AI-pilled and have an ability to drive change in organizations. \n\nAlmost every enterprise right now is constrained in some form in how they can keep up with AI, adopt the latest best practices, reengineer their workflows with AI, implement and maintain evals, let alone consider adding agent swarms, deal with cyber issues, post train models, and on and on. \n\nThis comes up in nearly every enterprise conversation I have. Companies of all sizes are going to need a ton of support to go and drive this change in general. You have to understand the tech, where it’s going, how to implement it, and understand the processes and change management necessary to get it adopted.\n\nGenerationally opportunity right now for those starting companies to do this, and for the folks getting trained up on being able to do this work. Definitely the era of the FDE right now.",
+      "url": "https://x.com/levie/status/2134193749857042681",
+      "likes": 1632,
+      "retweets": 152,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Ryo Lu",
+      "handle": "ryolu_",
+      "tweet_id": "2134499860426732031",
+      "date": "2026-12-20T04:03:18.000Z",
+      "text": "play here, solo or with friends:\nhttps://t.co/8utjl19Zi0",
+      "url": "https://x.com/ryolu_/status/2134499860426732031",
+      "likes": 5,
+      "retweets": 0,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Ryo Lu",
+      "handle": "ryolu_",
+      "tweet_id": "2134499713105920390",
+      "date": "2026-12-20T04:02:43.000Z",
+      "text": "you can now walk into my screensaver\n\n日月潭 is now an open world multiplayer game with cars, boats, live weather, voice acting, side quests, a radio station and a phone with 9 apps\n\nall in your browser\nmade with gpt-6.3 astra\n\nhttps://t.co/8utjl19Zi0 https://t.co/kPqLWGLp7o https://t.co/ROnW1ZGeyQ",
+      "url": "https://x.com/ryolu_/status/2134499713105920390",
+      "likes": 126,
+      "retweets": 4,
+      "is_quote": true,
+      "quoted_id": "2131953317786083708"
+    },
+    {
+      "source": "Garry Tan",
+      "handle": "garrytan",
+      "tweet_id": "2134507027468845080",
+      "date": "2026-12-20T04:31:47.000Z",
+      "text": "The singularity happening private is a very bad thing \n\nhttps://t.co/YUhBUC3MOz",
+      "url": "https://x.com/garrytan/status/2134507027468845080",
+      "likes": 255,
+      "retweets": 22,
+      "is_quote": false,
+      "quoted_id": null
+    },
+    {
+      "source": "Garry Tan",
+      "handle": "garrytan",
+      "tweet_id": "2134474546413744295",
+      "date": "2026-12-20T02:22:43.000Z",
+      "text": "Imagine how awesome the world could be if founders and scientists could have Model 7 https://t.co/Q5fUpKI0uk",
+      "url": "https://x.com/garrytan/status/2134474546413744295",
+      "likes": 763,
+      "retweets": 33,
+      "is_quote": true,
+      "quoted_id": "2133620839647961313"
+    }
+  ]
+}
