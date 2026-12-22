@@ -71,7 +71,7 @@ Infodigest/
 ## 5. 运行流程
 
 ### 5.1 每日自动（Tab1）
-1. **爬虫**：`daily_fetch.yml` cron `0 17 * * *`（17:00 UTC）→ 跑 `fetch.py`（抓 RSS 播客/文章 + follow-builders 的 X 推文与带转录英文播客；SQLite 去重；只收 14 天内）→ 跑 `transcribe_podcasts.py`（DashScope 转录自抓播客，需 `DASHSCOPE_API_KEY` secret）→ commit `data/` + `digest.db`。
+1. **爬虫**：`daily_fetch.yml` cron `0 16 * * *`（16:00 UTC，北京 00:00；2026-12-22 由 17:00 UTC 提前 1 小时，因 GitHub 定时任务实际常延迟 3–6 小时）→ 跑 `fetch.py`（抓 RSS 播客/文章 + follow-builders 的 X 推文与带转录英文播客；SQLite 去重；只收 14 天内）→ 跑 `transcribe_podcasts.py`（DashScope 转录自抓播客，需 `DASHSCOPE_API_KEY` secret）→ commit `data/` + `digest.db`。
 2. **routine**：cron `30 23 * * *`（≈23:30 UTC，北京次日 07:30）→ 读 `data/{date}_digest.json` → 起 subagent 写摘要 → 写 `docs/data/{date}_summary.json` → **本地重建 index.html + `git push origin HEAD:main`（git 直推 main）**。
 - 两端都用**北京时间(UTC+8)**算 `{date}` 文件名；爬虫比 routine 早约 6.5 小时，时序正确。
 

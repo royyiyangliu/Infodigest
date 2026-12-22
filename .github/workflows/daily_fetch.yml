@@ -2,7 +2,7 @@ name: Daily Content Fetch
 
 on:
   schedule:
-    - cron: '0 17 * * *'   # 每天 17:00 UTC = 北京时间 01:00
+    - cron: '0 16 * * *'   # 每天 16:00 UTC = 北京时间 00:00
   workflow_dispatch:         # 支持手动触发测试
 
 permissions:
