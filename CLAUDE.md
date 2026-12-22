@@ -140,7 +140,7 @@ Infodigest/
     - **凭证仅约 5 分钟有效**：必须先下载完音频、再申请凭证并立即上传。
     - 历史：原回退2 用 litterbox.catbox.moe 图床，2026-10-27 起对 GitHub Actions 的上传一律返回 `412 Invalid uploader`（Lex Fridman #503–#507 等大文件转录全部失败，摘要只剩一行简介），已替换并移除 litterbox。
     - 官方文档称该临时存储"免费"，但注明"请勿用于生产环境"、凭证接口限流 100 QPS；存储/流量费文档未提及，以百炼控制台账单为准。
-    - 手动测试：`.github/workflows/test_dashscope_temp_upload.yml`（仅 workflow_dispatch）+ `tools/probe_dashscope_upload.py`。注意 `.gitignore` 会忽略 `test_*.py`，测试脚本勿以 `test_` 开头。
+    - 验证方法：曾用一个仅 workflow_dispatch 的临时 workflow 直接调用 `recover_download_failed()` 实跑（已删除，见提交 b669cd5 / c6f021b）。注意 `.gitignore` 会忽略 `test_*.py`，测试脚本勿以 `test_` 开头。
     - 已失败而没有转录的旧集不会自动补；routine 对无转录的播客只写 ≤50 字简介（见 routine STEP 4 Case B）。
 
 ---
