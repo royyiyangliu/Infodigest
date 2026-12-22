@@ -1,0 +1,47 @@
+name: Backfill Transcript (temp)
+
+# 一次性手动补转录：对 2026-12-22 的 digest 中尚无转录的播客（仅 #507）运行
+# transcribe_podcasts.py，并只提交该转录文件与 digest 的 text_file/chars 回填。
+# 用完即删。
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install requests -q
+
+      - name: Transcribe (2026-12-22)
+        env:
+          DASHSCOPE_API_KEY: ${{ secrets.DASHSCOPE_API_KEY }}
+        run: python transcribe_podcasts.py 2026-12-22
+
+      - name: Commit transcript
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/2026-12-22_digest.json data/2026-12-22/podcasts
+          if git diff --staged --quiet; then
+            echo "没有新增转录，跳过提交。"
+          else
+            git diff --staged --stat
+            git commit -m "backfill: 2026-12-22 #507 transcript"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
