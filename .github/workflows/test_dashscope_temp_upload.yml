@@ -1,0 +1,45 @@
+name: Test DashScope Temp Upload
+
+# 临时测试 workflow：仅手动触发，不含定时任务，不写入/提交任何仓库文件。
+# 目的：验证能否用 DashScope 临时文件存储（oss:// 链接）替代 litterbox。
+on:
+  workflow_dispatch:
+    inputs:
+      audio_url:
+        description: '待测试的音频直链'
+        required: true
+        default: 'https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3'
+      compress:
+        description: '先用 ffmpeg 压缩为单声道 32kbps 再上传（true/false）'
+        required: false
+        default: 'false'
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install requests -q
+
+      - name: Install ffmpeg (only when compressing)
+        if: ${{ inputs.compress == 'true' }}
+        run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+
+      - name: Run test
+        env:
+          DASHSCOPE_API_KEY: ${{ secrets.DASHSCOPE_API_KEY }}
+          AUDIO_URL: ${{ inputs.audio_url }}
+          COMPRESS: ${{ inputs.compress == 'true' && '1' || '0' }}
+        run: python tools/probe_dashscope_upload.py
