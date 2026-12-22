@@ -152,34 +152,66 @@ def download_file(url: str, dest: str) -> str:
     return dest
 
 
-def upload_to_litterbox(path: str, expiry: str = "72h") -> str:
-    """Re-host a local file on litterbox (temporary, no credentials) and return
-    the public URL. Used as a fallback when DashScope cannot fetch the origin."""
-    name = os.path.basename(path)
-    with open(path, "rb") as f:
-        resp = requests.post(
-            "https://litterbox.catbox.moe/resources/internals/api.php",
-            data={"reqtype": "fileupload", "time": expiry},
-            files={"fileToUpload": (name, f, "audio/mpeg")},
-            timeout=600,
-        )
+UPLOAD_URL = "https://dashscope.aliyuncs.com/api/v1/uploads"
+ASR_MODEL = "fun-asr"
+
+
+def upload_to_dashscope_temp(path: str, model: str = ASR_MODEL) -> str:
+    """Re-host a local file on DashScope's own temporary storage and return an
+    ``oss://`` URL (valid 48h, private, readable only by DashScope itself).
+
+    Used as the fallback when DashScope cannot fetch the origin URL. The upload
+    credential is only valid for ~5 minutes, so this must be called right before
+    uploading (i.e. AFTER the audio has been downloaded), not earlier.
+    Docs: https://help.aliyun.com/zh/model-studio/get-temporary-file-url
+    The credential is bound to ``model`` — it must match the model used to transcribe."""
+    resp = requests.get(
+        UPLOAD_URL,
+        params={"action": "getPolicy", "model": model},
+        headers={"Authorization": f"Bearer {API_KEY}", "Content-Type": "application/json"},
+        timeout=30,
+    )
     resp.raise_for_status()
-    url = resp.text.strip()
-    if not url.startswith("http"):
-        raise RuntimeError(f"litterbox upload failed: {url!r}")
-    return url
+    pol = resp.json()["data"]
+
+    size_mb = os.path.getsize(path) / (1 << 20)
+    max_mb = pol.get("max_file_size_mb")
+    if max_mb and size_mb > float(max_mb):
+        raise RuntimeError(f"audio {size_mb:.0f} MB exceeds DashScope temp-storage limit {max_mb} MB")
+
+    name = os.path.basename(path)
+    key = f"{pol['upload_dir']}/{name}"
+    with open(path, "rb") as f:
+        up = requests.post(
+            pol["upload_host"],
+            data={
+                "OSSAccessKeyId": pol["oss_access_key_id"],
+                "Signature": pol["signature"],
+                "policy": pol["policy"],
+                "key": key,
+                "x-oss-object-acl": pol.get("x_oss_object_acl", "private"),
+                "x-oss-forbid-overwrite": str(pol.get("x_oss_forbid_overwrite", "true")).lower(),
+                "success_action_status": "200",
+            },
+            files={"file": (name, f, "audio/mpeg")},   # "file" must be the LAST form field
+            timeout=900,
+        )
+    if up.status_code != 200:
+        raise RuntimeError(f"DashScope temp upload failed: HTTP {up.status_code} {up.text[:300]}")
+    return "oss://" + key
 
 
 def mirror_audio(audio_url: str, tag: str = "") -> str:
-    """Download the origin audio ourselves and re-host it on litterbox, returning a
-    DashScope-reachable mirror URL. Used as the fallback when DashScope cannot fetch
-    the origin (FILE_DOWNLOAD_FAILED), e.g. Substack/Anchor block its downloader."""
+    """Download the origin audio ourselves and re-host it on DashScope temporary
+    storage, returning an ``oss://`` URL DashScope can read. Used as the fallback when
+    DashScope cannot fetch the origin (FILE_DOWNLOAD_FAILED), e.g. Substack/Anchor/
+    blubrry block or cannot reach its downloader."""
     tmp = os.path.join(tempfile.gettempdir(), f"audio_{tag or 'x'}.mp3")
     try:
         download_file(resolve_redirect(audio_url), tmp)
-        print(f"[asr] Downloaded {os.path.getsize(tmp)//(1<<20)} MB; uploading to litterbox...")
-        mirror_url = upload_to_litterbox(tmp)
-        print(f"[asr] Mirror URL: {mirror_url}")
+        print(f"[asr] Downloaded {os.path.getsize(tmp)//(1<<20)} MB; uploading to DashScope temp storage...")
+        mirror_url = upload_to_dashscope_temp(tmp)
+        print("[asr] Mirror URL ready (oss://, valid 48h)")
         return mirror_url
     finally:
         if os.path.exists(tmp):
@@ -187,20 +219,27 @@ def mirror_audio(audio_url: str, tag: str = "") -> str:
 
 
 def submit_job(audio_url: str, language: str) -> str:
-    # Some hosts (Substack) redirect to signed CDN URLs; resolve first
-    final_url = resolve_redirect(audio_url)
-    if final_url != audio_url:
-        print(f"[asr] Resolved to CDN URL: {final_url[:80]}...")
+    headers = dict(SUBMIT_HEADERS)
+    if audio_url.startswith("oss://"):
+        # DashScope temp-storage URL: nothing to resolve (a HEAD on oss:// would fail),
+        # and the header below is required for DashScope to resolve oss:// links over REST.
+        final_url = audio_url
+        headers["X-DashScope-OssResourceResolve"] = "enable"
+    else:
+        # Some hosts (Substack) redirect to signed CDN URLs; resolve first
+        final_url = resolve_redirect(audio_url)
+        if final_url != audio_url:
+            print(f"[asr] Resolved to CDN URL: {final_url[:80]}...")
     lang_hints = [language] if language in ("zh", "en") else ["zh"]
     payload = {
-        "model": "fun-asr",
+        "model": ASR_MODEL,
         "input": {"file_urls": [final_url]},
         "parameters": {
             "diarization_enabled": True,
             "language_hints": lang_hints,
         },
     }
-    resp = requests.post(SUBMIT_URL, headers=SUBMIT_HEADERS, json=payload, timeout=30)
+    resp = requests.post(SUBMIT_URL, headers=headers, json=payload, timeout=30)
     if not resp.ok:
         print(f"Submit error {resp.status_code}: {resp.text}")
         resp.raise_for_status()
@@ -308,7 +347,7 @@ def recover_download_failed(audio_url: str, language: str, tag: str = "") -> dic
     The caller has already tried Level 1 (submitting the origin URL to DashScope).
     Level 2 (Substack only): hand the curve.to-proxied URL straight to DashScope.
     Level 3: download the audio ourselves — through the proxy for Substack, else the
-             origin — re-host on litterbox, then resubmit.
+             origin — re-host on DashScope temp storage (oss://), then resubmit.
     Non-Substack origins skip Level 2, so their behavior is unchanged (Level 3 only)."""
     proxied = curveto_wrap(audio_url) if is_substack_audio(audio_url) else audio_url
 
@@ -319,7 +358,7 @@ def recover_download_failed(audio_url: str, language: str, tag: str = "") -> dic
         except FileDownloadFailed:
             print("    [回退1] DashScope 仍无法抓取代理链，转为自托管...")
 
-    print("    [回退2] 自托管(下载音频 + litterbox 转存)后重试...")
+    print("    [回退2] 自托管(下载音频 + DashScope 临时存储转存)后重试...")
     mirror_url = mirror_audio(proxied, tag=tag)
     return poll_job(submit_job(mirror_url, language))
 
@@ -343,7 +382,7 @@ def main():
     except FileDownloadFailed:
         # Origin not fetchable by DashScope (FILE_DOWNLOAD_FAILED): Substack IP-blocks
         # datacenter egress, Anchor/Spotify staging CloudFront is region-restricted, etc.
-        # Recover via curve.to proxy (Substack) and/or self-hosting on litterbox.
+        # Recover via curve.to proxy (Substack) and/or self-hosting on DashScope temp storage.
         print("[asr] DashScope could not fetch the origin URL; recovering...")
         result = recover_download_failed(audio_url, language, tag=task_id)
 

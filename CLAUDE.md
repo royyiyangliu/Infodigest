@@ -47,7 +47,7 @@
 Infodigest/
 ├── fetch.py                  # 爬虫主程序；信源在 SOURCES 列表 + follow-builders feed
 ├── transcribe_podcasts.py    # fetch 后跑：对有 audio_url 无转录的播客调 DashScope Fun-ASR 转录
-├── pipeline.py               # 单集播客完整流程（Apple Podcast / 小宇宙）；供 /podcast skill 用
+├── pipeline.py               # 单集播客完整流程（Apple Podcast / 小宇宙）；供 /podcast skill 用；也提供 DashScope 转录与回退链（见第 7 节#10）
 ├── convert_to_summary.py     # 早期把 digest→summary 的迁移脚本（摘要硬编码在字典里）；现由云端 routine 取代，保留作参考
 ├── push_to_github.py         # ① push 文件到仓库(Contents API)  ② --rebuild-index 用内嵌 _INDEX_TEMPLATE 重建 docs/index.html
 │                             #   注：routine 现改为 git 直推，仅复用其 _INDEX_TEMPLATE 模板，不再调用这里的 API 推送（API 在云端环境已被 403，见第 7 节#8）
@@ -133,6 +133,15 @@ Infodigest/
    - **改 routine 时注意**：① `RemoteTrigger update` 必须**连同 `session_context` 一起回传**，否则会被重置成 `preset:default`、丢掉 git 环境（连 git 推送都会失效）；② 不要再往 STEP 8 塞 PAT——本仓库 public，勿将真实 token 写入任何提交进仓库的文件。
 
 9. **未经用户许可，不要删除任务文件 / 历史数据。**
+
+10. **播客转录的回退链（2026-12-22 起，勿回退）**：`transcribe_podcasts.py` 先把原始 `audio_url` 直接交给 DashScope Fun-ASR；报 `FILE_DOWNLOAD_FAILED` 时由 `pipeline.recover_download_failed()` 逐级回退：
+    - 回退1（仅 Substack）：经 `resolve.curve.to` 代理后重新提交。
+    - 回退2（其余）：Actions 自己下载音频 → 传到 **DashScope 自带临时存储**（`GET /api/v1/uploads?action=getPolicy&model=fun-asr` 取凭证 → POST 到 OSS → 得 `oss://` 链接，48 小时有效）→ 提交转写时必须加请求头 `X-DashScope-OssResourceResolve: enable`，且不能对 `oss://` 做 HEAD 解析重定向。
+    - **凭证仅约 5 分钟有效**：必须先下载完音频、再申请凭证并立即上传。
+    - 历史：原回退2 用 litterbox.catbox.moe 图床，2026-10-27 起对 GitHub Actions 的上传一律返回 `412 Invalid uploader`（Lex Fridman #503–#507 等大文件转录全部失败，摘要只剩一行简介），已替换并移除 litterbox。
+    - 官方文档称该临时存储"免费"，但注明"请勿用于生产环境"、凭证接口限流 100 QPS；存储/流量费文档未提及，以百炼控制台账单为准。
+    - 手动测试：`.github/workflows/test_dashscope_temp_upload.yml`（仅 workflow_dispatch）+ `tools/probe_dashscope_upload.py`。注意 `.gitignore` 会忽略 `test_*.py`，测试脚本勿以 `test_` 开头。
+    - 已失败而没有转录的旧集不会自动补；routine 对无转录的播客只写 ≤50 字简介（见 routine STEP 4 Case B）。
 
 ---
 
@@ -453,3 +462,4 @@ Report: date, new podcasts processed, new articles processed, tweet authors summ
 - 前端：播客区块「最新剧集」→「最新播客」；副标题加「推文」+ ⓘ 信源浮窗；日期下拉 → 日历选择器（无数据置灰）。`rebuild_index()` 占位符由 `__OPTIONS_PLACEHOLDER__` 改为 `__DATES_PLACEHOLDER__`（注入可用日期 JS 数组）。
 - **2026-06-24**：STEP 8 由"硬编码 PAT 直连 Contents API"改为"proxy 注入凭据"版（PAT 过期所致）。
 - **2026-07-01**：云端环境凭据注入收窄为 git-only（REST API 被 403），proxy 注入版失效、当天退回推分支需人工 merge。**STEP 8 重写为 git 直推 main**（本地重建 index + `git push origin HEAD:main` + 开头 AUTHORIZATION 段 override 分支护栏；main 硬失败才退分支并报告）。已 `RemoteTrigger run` 实测直推 main 成功。详见第 7 节#8。
+- **2026-12-22**：爬虫 cron 由 17:00 UTC 提前到 16:00 UTC（GitHub 定时任务实际延迟 3–6 小时，曾逼近 routine 的 23:30 UTC 导致摘要缺口）。播客转录回退2 由 litterbox 改为 DashScope 临时存储（litterbox 对 Actions 一律 412）。详见第 7 节#10。
