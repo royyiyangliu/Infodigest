@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-22T23:32:56.338830+00:00",
+  "stats": {
+    "tweets": 9,
+    "podcasts": 2,
+    "articles": 0
+  },
+  "tweets": [
+    {
+      "author": "Swyx",
+      "handle": "swyx",
+      "summary_zh": "Latent Space 主理人、AI Engineer 社区创始人 Swyx 给出了一个与主流看法不同的判断：“Sonnet 已经成了新的 Haiku”。他认为 Sonnet 明显低于趋势线，在 Opus 的成本区间内全面被 Opus 压制，只适合对智能要求不高、单任务成本**低于 1 美元**的场景。他还透露 Opus 5.6 原代号“model 6”，内部的“model 7”与它差距不大，说明内部模型并没有比公开模型强多少。另一条引用推文中，他估算某项目的投入相当于**每个 GitHub star 超过 1000 美元**、**每位工程师约 400 万美元**。"
+    },
+    {
+      "author": "Boris Cherny",
+      "handle": "bcherny",
+      "summary_zh": "Anthropic Claude Code 负责人 Boris Cherny 宣布，**1 月 3 日前** Claude Code 用量最高提升至 **2 倍**，鼓励用户在假期用 Opus 5.6 和 Sonnet 5.6 做项目。他还发表长文讨论当下的软件时代，认为编程方式、团队协作方式、规划周期以及雄心尺度都在发生变化。"
+    },
+    {
+      "author": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "summary_zh": "OpenAI Codex 负责人 Thibault Sottiaux 宣布，Daybreak 的防守（Blue）和攻击（Red）两条产品线上线新的前沿能力，称这是网络安全防御者的“重要一天”。他同时公开征集 Daybreak 用户的改进意见。"
+    },
+    {
+      "author": "Peter Yang",
+      "handle": "petergyang",
+      "summary_zh": "AI 产品创作者 Peter Yang 认为，如今人人都能快速做出个人应用、发布开源工具，但独立开发者或自筹资金的团队反而更难只靠纯软件做成真正的生意，越来越多人把开源软件当作获客渠道，再靠服务等其他东西变现。他还给出了各用途的模型偏好：Opus 5.6 是最好的编程模型，长任务和写作也很强，但性格略显说教，偶尔会直接拒绝任务；Astra-6.3 内置视频和音频理解，在 3D、动效、computer use 和设计上最强；Neon 的性格和写作最好，被他评为年度最佳模型。工具链方面，他仍略偏好 Claude Code 和 Codex，但认为随着移动端 App 今天上线，Antigravity 正在快速追赶。"
+    },
+    {
+      "author": "Amanda Askell",
+      "handle": "AmandaAskell",
+      "summary_zh": "Anthropic 哲学家、Claude 性格与对齐研究负责人 Amanda Askell 宣布更新 Claude 的“宪法”：新版篇幅更短，并增加了对自主行为（autonomous behavior）等议题的规定。她表示宪法会持续演进，并新增了公开反馈表单。"
+    },
+    {
+      "author": "Thariq",
+      "handle": "trq212",
+      "summary_zh": "Anthropic Claude Code 团队工程师 Thariq 分享了 AI 编程时代的一个产品困境：过去前 80% 容易、最后 20% 最耗时，但最后这 20% 也带来全部回报，高完成度本身就证明了投入的心思。现在 agent 会在“最后一公里”自行加入它的理解，结果往往不符合预期，也很难分清哪些部分是作者用心设计的、哪些是模型补上的。他认为现有模型和工具链不便于把这些部分删掉、再由人来补上自己的意图，因此总有“直接发布算了”的诱惑。但他坚信用户能“嗅到”产品里的用心，而这才是用户真正想要的。"
+    },
+    {
+      "author": "Amjad Masad",
+      "handle": "amasad",
+      "summary_zh": "Replit 首席执行官 Amjad Masad 宣称多智能体“集群”（Swarms）已经“达到逃逸速度”，并以“集群出击、虫海冲锋”式的口吻推广 Replit 的新模式：用户只需给 Replit 下达一个任务（mission），由多个 agent 协同完成。"
+    },
+    {
+      "author": "Guillermo Rauch",
+      "handle": "rauchg",
+      "summary_zh": "Vercel 首席执行官 Guillermo Rauch 认为，漂亮的 3D 生成只是干扰项，而且很快会沦为商品。他主张选择最能增强自身智能、且能由自己掌控的模型。他还表示，Vercel 的愿景是让 AI 增强和推动人类，而不是取代人类。"
+    },
+    {
+      "author": "Alex Albert",
+      "handle": "alexalbert__",
+      "summary_zh": "Anthropic Claude Relations 负责人 Alex Albert 展示了 Opus 5.6 完全用代码一次性生成的赛车模拟视频：模型使用 CPU 和 Blender 等开源库，甚至自建气流模拟，确保雨滴在车身周围的运动符合物理规律。他总结了获得高质量输出的提示技巧：提供参考图或让模型自己找参考；告诉模型时间不限、可以花数小时精修，避免它过早收工；要求它在渲染、迭代和检查中一丝不苟。他也提醒这类生成非常耗时、耗 token，他通常用 xhigh/max 推理强度让它通宵运行。"
+    }
+  ],
+  "podcasts": [
+    {
+      "source": "Dwarkesh Podcast",
+      "title": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
+      "date": "2026-12-22 17:17 UTC",
+      "duration": "1:10:46",
+      "link": "https://podcasts.apple.com/us/podcast/sergey-levine-will-we-unlock-general-purpose-robotics/id1516093381?i=1000808901254&uo=4",
+      "summary_zh": "嘉宾 Sergey Levine 是 Physical Intelligence（π）联合创始人、UC Berkeley 教授、深度强化学习奠基者之一。核心议题：通用机器人会不会被大模型实验室\"吃掉\"。\n\n**核心判断：AI 主要是数据问题而非算法问题。** Levine 认为过去 **5–10 年**的能力进步主要靠数据驱动；语言、代码、数学数据充足或可自动生成，而写作、个人助理等难以验证的领域进展慢，形成\"锯齿状前沿\"。主持人主张 AI 构建仿真的能力飞速提升，可缩小 sim-to-real 差距；Levine 承认仿真有用，但以 RLHF 为例：只优化\"看起来对\"会导致幻觉，LLM 是靠针对真实结果的 RL（RLVR）才变好，机器人同样必须在真实世界针对真实结果训练。\n\n**竞争壁垒：部署数据飞轮。** 机器人没有可爬取的\"互联网数据\"，最丰富的数据源将是已部署机器人的经验，这是机器人领域独有的自我改进循环。对\"拥有约 **2000 亿美元**现金的 Anthropic 或主导机器人硬件制造的中国会否胜出\"的追问，他回应钱多不一定赢（Anthropic 曾远少于 OpenAI、OpenAI 曾少于 Google）；未来机器人将高度异构，类似 PC 时代软硬件分离，\"智能层\"相当于操作系统。\n\n**时间线：** 他上次给出的\"个位数年份\"实现实用机器人，现在看进展**比预期更快**。组装 IKEA 家具（人类约 **1 小时**任务）**约一年内可能实现**（附带诸多前提），而清理 Airbnb 因环境不可预测要晚得多。长任务需要庞大技能库应对意外，否则任务越长成功率呈指数下降。\n\n**π1 模型与度量：** π 以\"机器人能正确完成任务的时长\"衡量能力（类比 METR 曲线），近几个月该指标**快速提升**，主要来自\"常识理解与动作纠错\"的连接，而非单纯灵巧度；评测任务由 LLM 合成生成，最长任务全部不在训练集中。他强调目前展示的是\"配方\"而非最强模型；更多数据、更大模型可能推动进步，但尚无定论。\n\n**其他观点：** OpenAI 的 **5Hz** 原生电脑操控代理 Skydive 印证\"为动作/交互而训练\"驱动深层理解（引用小猫主动/被动视觉发育实验）。硬件不是 AI 研发瓶颈，但模型成熟后将催生专用硬件。主持人指出数据中心布线等场景若能提前 **1 周**上线，价值可达**数千万美元**；AI 在 GDPval 上得分已超 **50%**，但对白领就业影响甚微，体现\"任务 vs 完整工作\"的差距。Levine 认为持续学习最终需要权重更新，而非仅靠上下文学习；最大意外是编码代理强弱边界之模糊。"
+    },
+    {
+      "source": "Latent Space",
+      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "date": "2026-12-21 16:00 UTC",
+      "duration": "",
+      "link": "https://www.youtube.com/watch?v=Jb9useQG_TE",
+      "summary_zh": "YC 合伙人、Scribd 联合创始人 Jared Friedman 做客 Latent Space，讲 YC 如何把自己变成\"AI 原生软件公司\"，以及他在最新几期孵化公司里看到的趋势。\n\n**一、YC 内部的软件爆发**：2007 年 PG 写下 Hacker News 的第一行代码，到 2025 年，YC 累计写了**不到 100 万行**代码。今年初至今已超过 **400 万行**，**过去 9 个月写的代码比前 20 年加起来还多**。软件团队 10 年只从 1 人增长到约 **12 人**，转折点是 2025 年圣诞期间 Claude Code 的能力突变。多数合伙人重新写起代码，Garry Tan 一人今年就写了数百万行。新写的软件以 Bookface 为核心，做成创始人日常使用的\"公司大脑\"，覆盖销售 CRM、招聘、融资、法务和财务后台等。YC 已投资 **5000+** 家公司，每期有 **250** 家新公司要注册公司和签投资文件，这部分后台已高度自动化。YC 自己也成了\"中型软件公司\"，是 Conductor、CMUX 等孵化公司的早期客户。\n\n**二、开源模型与后训练回潮**：开源模型（GLM、DeepSeek）已接近前沿水平，稍做后训练就能在特定场景超过前沿模型，而且 Claude Code/Codex 已能代劳后训练，这一领域会重新热起来。他认为头部实验室为追求递归自我改进，把精力集中在编程和 AI 研究上，导致模型写作能力反而退步。\n\n**三、数据/RL 环境生意**：过去两年约 **12 家** YC 公司在 **1–2 年**内从零做到每年卖给实验室**数千万美元**的数据，是 YC 历史上增长最快的一批公司。他坦言每次以为这门生意要到头都判断错了。写作、幽默这类依赖人类偏好的领域，仍需购买人工数据。\n\n**四、AI 软件开始有 COGS**：消费级 AI 公司要补贴免费用户的推理成本，因此需要大额融资（他猜 Instinct 融 **10 亿美元**主要就是为了支付推理费用）；B2B 公司（如 Legora）则较早实现单位经济为正。算力紧缺：YC 与 Together AI 合建的 GPU 集群**一上线就被订满**。\n\n**五、硬科技与基础设施瓶颈**：TSMC、ASML、电网、变压器等高压设备全面缺货，各国对数据中心的政治阻力也在加大。Boom Supersonic 把喷气发动机改造成数据中心用的燃气轮机（Superpower），用这部分利润支撑超音速客机（计划 **2028 年**推出）。StarCloud 已把测试 GPU 送入轨道，他认为太空**可能很快成为少数还能建 AI 数据中心的地方**。批次中硬科技公司占比从 **5–10%** 升到 **20%+**。\n\n**六、创业公司画像**：过去 0 到 **100 万美元**收入要两年，这样的公司约占 **15–20%**；现在 3 个月孵化期内做到 **200 万美元 ARR** 已是常态。不少公司 ARR 达到 **1000 万美元**、完成大额 A 轮时团队只有 **4 人**。早期公司的销售与工程人数比达到 **2:1**，因为客户还不接受 AI 销售。\"为 Agent 做产品\"兴起，如 AgentMail、AgentPhone，Supabase 也因成为 Agent 首选的数据库而爆发。他认为当前市场过度执着于\"护城河\"，SaaS 股票在\"SaaSpocalypse\"之后已有反弹。"
+    }
+  ],
+  "articles": []
+}
