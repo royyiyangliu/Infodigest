@@ -58,7 +58,7 @@
       "date": "2026-12-20 22:41 UTC",
       "duration": "2:40:26",
       "link": "https://podcasts.apple.com/us/podcast/507-anthropic-claude-claude-code-ai-agents-the-future/id1434243584?i=1000808571920&uo=4",
-      "summary_zh": "Claude Code 负责人 Boris Cherny 与 Claude 平台工程负责人 Katelyn Lesse 谈 AI Agent 与编程未来。"
+      "summary_zh": "嘉宾为 Claude Code 创建者与负责人 Boris Cherny、Claude 平台工程负责人 Katelyn Lesse，主题是 Agent 时代的编程与组织变化。\n\n**编码已被自动化：** Boris 称 Claude 写 Claude Code 代码的比例约一年前起已是 **100%**；他自 **2026 年 2 月**前后认为 Claude 的代码优于自己，约 **6 个月**不再读代码。他认为抽象又上了一层：提示词比源码短 **5-10 倍**。\n\n**生产力与流程：** 称 Anthropic 单个工程师产出相当于几年前的 **10-100 名**工程师；内部代码量今年约增 **10 倍**，事故反而下降。代码审查、安全与隐私扫描、合入已全自动，尚未自动化的是新功能构思。5 人团队可同时推进 **10-20 个**项目；Boris 称自己约 **90%** 的编码在“项目”中完成，其余约 **10%** 在 Slack 中 @Claude。\n\n**产品与多 Agent：** 针对多终端并行造成的注意力碎片化，推出“项目”（由一个 Claude 调度其他 Claude）、Slack 中 @Claude、auto mode（由模型代替人批准权限，称各项评测中优于人类）。Katelyn 提出“token 应有分工”（评审、顾问、记忆整合），并推出动态工作流，可调动数百至数千 Agent。二人强调多 Agent 多数时候只提升速度而非智能（如 COBOL 迁 Java 可从约 6 个月缩至 1 天），仅在需要多个独立上下文的宽泛问题上才有智能增益。\n\n**Bitter Lesson：** 模型变强就删脚手架，新模型发布时系统提示词一次被删约 **80%**；已弃用 plan mode 和向量库 RAG，记忆仅用文本文件加检索。Boris 甚至希望最终下架 Claude Code，但认为 harness 仍会存在较长时间，体验“至少 **80%**”来自模型。\n\n**基础设施与安全：** API 迁移到 Rust（团队此前无 Rust 经验），CPU 降 **70%**、内存降 **80%**、延迟降 **20%**。安全采用四层纵深：模型对齐、实时分类器、沙箱与网络、监控与熔断。称在 **30 万美元**奖金的第三方提示词注入红队赛中，攻击成功率接近零。\n\n**竞争与人才：** 竞品的桌面应用促使其补上桌面端；Katelyn 称世界仍大量选择 Claude 做技术工作。招聘已取消编码面试，改测与模型协作的能力。\n\n**大胆观点：** 非工程师写的软件将很快远超工程师所写，类比印刷术取代抄写员。"
     },
     {
       "source": "The MAD Podcast with Matt Turck",
