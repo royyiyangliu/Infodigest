@@ -1,0 +1,1091 @@
+Source  : AI & I by Every
+Title   : How Sahil Lavingia Built an IRS App With Claude
+Date    : 2026-12-23 14:00 UTC
+Link    : https://www.youtube.com/playlist?list=PLuMcoKK9mKgHtW_o9h5sGO2vXrffKHwJL
+────────────────────────────────────────────────────────────
+
+Yeah, there's a lot of jokes about timeframes, you know, at the IRS.
+
+Right.
+
+Saho's telling me that every time he tells them his team, it's done, they're like, what do you mean it's done?
+
+We talked about this yesterday.
+
+We're currently talking about this.
+
+Don't finish the sentence.
+
+I've already implemented your feedback.
+
+I know what you're going to say.
+
+It's implemented.
+
+It is already done.
+
+Why would the tech darling CEO of Gumroad leave Silicon Valley to join the IRS?
+
+Sahil Lavinia joined us at our annual conference, Vesis, to talk about why when coding got really boring, he decided to find an even bigger problem to solve.
+
+And for him, that was bureaucracy.
+
+Within three months of joining the IRS, he rebuilt the entire mobile app.
+
+Well, maybe Claude did.
+
+And that wasn't even the hard part.
+
+The hard part was getting it approved.
+
+Saul Hill has really interesting things to say about what he thinks is newly possible with AI potentially solving bureaucracy.
+
+Let's get into it.
+
+So
+
+What's up, everyone?
+
+My name is Brandon.
+
+I'm Evry's COO.
+
+I'm here with Sahil Lavindia.
+
+Hello.
+
+Founder of Gumroad and IT specialist at the IRS.
+
+What is an IT specialist?
+
+Someone who specializes in information technology.
+
+So it's basically anyone who thinks about computers would be classified as an IT specialist.
+
+So if you're a software engineer, product designer, UX researcher, scrum master, etc., if you're thinking about how do we ship software specifically, you are likely... Or hardware as well, right?
+
+So if you're delivering a laptop...
+
+That would also be sort of put under the – which I actually think is very prescient, to be honest, because it's sort of like saying design engineer.
+
+It's like taking all of the roles.
+
+Maybe we'll go back to IT specialist.
+
+It's just a generalist, right?
+
+You're just hiring a software generalist.
+
+But you are essentially a software engineer for the IRS.
+
+Yes.
+
+Correct.
+
+I want to go back.
+
+How did you go from Gumroad to working for the IRS?
+
+How did that transition happen?
+
+From Gumroad to government, kind of a tongue twister.
+
+Yeah.
+
+Yeah, I mean I've always wanted to work for the government to be honest.
+
+Like when I started building software, when I was like a kid in middle school and high school, I always felt like the point of building software is to make people's lives better, right?
+
+To sort of take some interaction they have in their life and make it easier for them to call the cab or what have you.
+
+And it doesn't – you walk outside and you see all these things that the government touches and thinks about and manipulates in the physical world.
+
+But I didn't see a path to doing it.
+
+You needed a master's degree, my role, for example.
+
+The government required that.
+
+For my role specifically, for example, you need a master's degree, which I don't have.
+
+So I had to ask really nicely.
+
+And that's kind of why I did startups, right?
+
+I just felt like I could do this.
+
+Startups are something where you just Google some stuff, and then you can start building stuff, and you can use a payment processor to start making money, and you can avoid all these gatekeepers effectively.
+
+So I just kind of did that for a while.
+
+And then I actually applied to you.
+
+When Gumroad, if you're not familiar with the story, we raised a bunch of venture capital, very traditional venture-funded sort of company.
+
+And then in 2015, we tried and failed to raise our Series B, so we laid everyone off, went remote.
+
+and kind of like since then I've been basically operating the business like profitably as sort of a very, very boring sort of like pseudo bootstrap company.
+
+Um, so around that time I actually applied to USDS when I had sort of like automated Gumroad and was working on it like a couple hours a week, uh, the United States digital service that was spun up around then.
+
+Uh, I never heard back.
+
+It's kind of a black box.
+
+Um.
+
+And so I just kept working on Gumroad, moved to Utah, took some creative fiction writing classes, learned to paint, as one does, got married, had a kid.
+
+And then I heard about some stuff happening, more tech people joining the government.
+
+And so I got into that.
+
+And that's how I kind of got back into this sort of interest or passion or whatever of mine of...
+
+just wanting to ship software for lots of people.
+
+And especially, I do think AI is...
+
+I mean, it took my job, basically.
+
+So I need to do something.
+
+You are, I think, a pretty unique individual in that you're not a software engineer, but at Gumroad you wrote software.
+
+That was before AI existed.
+
+You're a designer by trade, that's my understanding, or you consider yourself a designer.
+
+So you started writing code even when AI didn't exist.
+
+I did do that.
+
+And then AI came about.
+
+And you had to lay off the whole team.
+
+Now the Gumroad does $100 million a year for the team of two people.
+
+Really one and a half.
+
+Yeah, Shaco is here full time.
+
+There he is.
+
+The one Gumroad guy.
+
+Full time.
+
+Keeping it up.
+
+And part-time, Ershad does DevOps for us, and then there's me.
+
+I work, I'm allowed to work on Gumroad one hour a week.
+
+So, I mean, that is like a remarkable thing.
+
+He is doing what, you know, this is the sort of one-person billion-dollar company that like actually is working, I think.
+
+I mean, that's how I think about Gumroad right now.
+
+Um, but we're not here to talk about Gumroad.
+
+We're here to talk about the IRS.
+
+So why don't you tell us a little bit about, um, what you do for the IRS?
+
+Yeah.
+
+So I work, uh, under online accounts.
+
+So IRS has about 75,000 employees that do tax collection, uh, and about 5,000 of them work in it, uh, which as I mentioned before, like all the software, all the hard work.
+
+all the way from the individual master file that was spun up in 1959 under JFK, all the way to the new IRS mobile app that everyone should download for IRS Android.
+
+Who built that?
+
+I worked on it, Claude mostly, but...
+
+I did hit squash and merge 3,000 times.
+
+And so that's the main thing we were able to get done in the last couple months.
+
+We have a lot more coming.
+
+IRS.gov is going to look quite different, hopefully this filing season and beyond.
+
+I plan on doing this for a long time, as long as I've done Gumroad, hopefully.
+
+So yeah, just basically digital experience, software, products, those are the kind of roles that you would use to describe this stuff.
+
+But how do you make the taxpayer experience better using software?
+
+Like build apps, take paper and digitize them, email instead of mail, e-fax instead of fax.
+
+You know, when it's a message instead of call when we were prepping for this one thing that dark mode, sorry, dark mode.
+
+We need dark mode.
+
+Okay.
+
+I was going to get dark mode this year.
+
+Just saying.
+
+Thank you for that.
+
+Thank you for your service.
+
+Yeah.
+
+So Sahil, you know, he was automating a lot of what he did has done, uh, built with gumroad and you were describing, you wanted to go have a huge impact and you were describing the impact that IRS has.
+
+IRS processes 5.3 trillion dollars.
+
+They have to process that through a payment processor.
+
+You're part of the team that enables that from 350 million people.
+
+I think it's, I mean, there's 350 million people in the US.
+
+I think it's probably tax returns is more like 150 or 200.
+
+So it is the largest product in the United States.
+
+And what I wanna try- And every business, right?
+
+Like, so all business tax?
+
+Like who processes Apple's taxes?
+
+Yeah.
+
+So when we were catching up, he was telling me that's what was inspiring him, which I was just like amazed by.
+
+You cannot work for a larger company than the IRS.
+
+Yeah.
+
+That is the US.
+
+I mean, the United States is like the most successful company ever created on Earth, you know, next to maybe like the Catholic Church or something.
+
+And the IRS is accounts receivable.
+
+And we are the accounts receivable.
+
+Yep.
+
+Yeah.
+
+And it's software, right?
+
+What is accounts receivable?
+
+So I want to talk a little bit about that.
+
+So why don't you fill us in about the journey of building the iPhone app, which is what you built or you brought back from the dead is my understanding.
+
+Yeah.
+
+And in particular, I want to know why is that something that you were able to do in three months?
+
+When my understanding is when you build software at the IRS traditionally, pre-AI, pre-this team coming into place,
+
+That would have taken 10 years.
+
+So how'd you get it done in three months?
+
+What is the environment that changed?
+
+Yeah, a lot changed in the last couple of years.
+
+Obviously, there's like Doge and those kinds of things that basically just put a lot more emphasis on the technology delivery part of a lot of these systems and a lot of.
+
+emphasis on how much money we were giving to third-party contractors to build a lot of this stuff.
+
+And I think that is one of the fundamental – one of the things that has happened over the last 20, 30 years.
+
+And I was actually talking to DHH about this because he's from Norway, and Norway has decent government software and not great software engineers.
+
+We have better software engineers in the U.S., I would say.
+
+And he was like, I don't understand.
+
+Why does this happen?
+
+You would expect you have good software engineers.
+
+Why does the government software suck?
+
+And it's kind of the, it's like two sides of the same coin, but like by nature of the private market being so good for software engineers, you just didn't really have that competency in, you know, the government.
+
+Like it's literally like if there's no good, like there's, it's hard to get paid $100,000 a year as a software engineer in Japan.
+
+So guess what?
+
+Software is pretty good because you just, you would just work on the highest, most impactful thing given you get paid the same no matter what.
+
+Right.
+
+But in a society like America where it's sort of like a sort of capitalist or whatnot, there's a lot of social mobility.
+
+You're not going to do what you love.
+
+You're going to do what gets your kid into college.
+
+And so that I think has basically brain drained.
+
+It took out a lot of people.
+
+Like if you're a lawyer, you're still going to go work for a lot of government agencies.
+
+But software, I think we really saw like a shift.
+
+and software people choosing not to work for the government.
+
+Even the fact that, for example, you're told that, at least as a kid, I thought that you couldn't smoke weed and then work for the government.
+
+How many software engineers are you eliminating?
+
+It turns out that's not true, by the way.
+
+You can smoke weed and work for the government.
+
+So don't let that phase you.
+
+You do have to come into the office, though.
+
+But...
+
+But why – yeah, I ask myself this a lot, and I think I had a unique advantage because I worked briefly at Doge at the VA for two months, and I had a really nice view on like a whole 420,000-person organization as special advisor to the chief of staff.
+
+So I could sort of see like why is this not happening?
+
+Like why – you know?
+
+Because obviously you can have a lot of ideas, but if you're not going to actually make them deliver them, what's the point?
+
+And I really just felt like they want to make it happen.
+
+They just are reliant on a lot of third-party vendor contractors.
+
+Take the IRS mobile app that had about 3,000 pull requests merged into it.
+
+How long would that take if you said...
+
+we can't write a single line of code ourselves.
+
+Just traditionally, how long has that taken?
+
+I would assume the IRS online accounts, like payments, for example, when we launched website payments online, I think six years, seven years is what it took.
+
+And if we were going to build that feature right now, how quickly do you think we could get that done?
+
+With AI and also this team enabling people to ship.
+
+I really believe, I'm not speaking for the IRS on this specific point, but I really believe that like...
+
+like anything is achievable within a one year period of time.
+
+Like the one year is such a long period of time with the, with the talent and people and impact that will effectively, the ROI is almost like incalculable.
+
+How, you know, the payback period on this stuff is just so obviously beneficial to automate some of these things and make it easier for people.
+
+Uh, that, yeah, I just kind of, I don't know what comes down to that.
+
+it's kind of like there's a Xeno's paradox, this thing where like, you know, if you like motion is impossible and that's sort of like how it feels sometimes where you actually like look at something, you know, it's paradox everyone.
+
+Yeah.
+
+Basically like, you know, like the, like, let's say you have something moving, you know, slowly and then you have something moving fast next to it.
+
+Right.
+
+Every, every time the thing gets closer, that thing, even though it's moving slower, um,
+
+moves a little bit.
+
+So effectively, it's not possible to catch up.
+
+How do you cross something that is always able to move?
+
+Anyway, you basically hyperanalyze a quantum movement, and it's impossible.
+
+It doesn't make sense.
+
+You're moving a certain amount of time.
+
+It kind of breaks the brain a little bit to think about.
+
+And a lot of this felt like that.
+
+Motion is impossible.
+
+There's just too many things.
+
+Yeah.
+
+But it is possible.
+
+I don't know how.
+
+But just doing it and meeting about it.
+
+How do we process $6 trillion?
+
+I don't think anyone could tell you how.
+
+One person does not contain all of that knowledge.
+
+But the system started under Abe Lincoln, our founder, and then grew.
+
+and didn't break along the way, and so it works.
+
+It's like a mitochondria is the powerhouse of the cell, right?
+
+Like that thing is, it works, pretty complicated, but it works, you know?
+
+But yeah, I think there's a lot more of these things.
+
+Like imagine like if it takes a year and a half to ship something, but we have filing season every year.
+
+It's never gonna get shipped.
+
+So that thing goes from, that motion is impossible.
+
+But if you go from one and a half years to ship something to nine months to ship something, all of a sudden it goes from not shippable to shippable.
+
+Right.
+
+Is the culture inside of the IRS or was it such that, hey, if this is not going to make this filing season, it's not worth doing it anyway, in which case you really kind of can't get anything done versus now you shipped a mobile app in three months.
+
+Right.
+
+It's slowly changing, but it does confuse a lot of people when I say we can do that because they're always kind of like, I don't – how?
+
+How would we do that?
+
+We're all – the government, you're hired to do a job.
+
+So in theory, you're always at capacity, and then people leave, and you don't sort of have always latitude to hire.
+
+So how can we do more than what we're currently doing?
+
+We only hire to do things that Congress tells us to do.
+
+So we don't overhire.
+
+And then you're coming in and saying there are all these things we can now do.
+
+But how is that?
+
+We haven't hired anyone new.
+
+We've actually just lost 25,000 people and we've added one.
+
+You.
+
+You know?
+
+And it's like, well, it takes one to build a mobile app.
+
+Like, you guys have done all the hard work.
+
+Like, you built IMF.
+
+You built the endpoints.
+
+You built the authentication layer that connects to ID.me and now login.gov, which launched, you know, a week ago on the 29th.
+
+Yeah.
+
+Which is amazing.
+
+You're building an IRS wrapper.
+
+Yeah, I was a ChadGPT wrapper.
+
+Now I'm an IMF wrapper.
+
+I'm a wrapper.
+
+I'm a designer.
+
+What are designers?
+
+We just wrap around really complex systems and make it easy to use.
+
+And so, yeah, I think we just sort of, you know, and you do have to do a lot of explanation, right?
+
+Because I can't just say, oh, I can ship a mobile app by filing season.
+
+They're going to ask some questions.
+
+Fair.
+
+What language are you going to use?
+
+All these things that if you were working with a vendor, you wouldn't really even be able to answer necessarily.
+
+So it's hard to even say.
+
+For example, I said, okay, I think we have this app that does – it's called IRS2Go with a two.
+
+Okay.
+
+in the App Store, and we're planning on decommissioning it because we want people to use the mobile website.
+
+But if we rewrote it in Expo, built on React Native, we could use the same code base to power the web and the mobile app so we don't have any extra development costs.
+
+Who within the IRS would come up with that idea?
+
+And then you would have to do it.
+
+It's like the design engineer.
+
+Often those roles aren't in the same roles.
+
+Are you hiring somebody to do that right now?
+
+So, yeah.
+
+All right.
+
+Those are the kinds of things where you have to sort of see the system and be like, okay, how... Motion is impossible.
+
+The organization, with what it had, decided not to do this.
+
+So how...
+
+Do I reframe or look at it from a different perspective to actually say, oh, no, actually the exact same organization making the exact same decision with the same inputs actually is different output, right?
+
+Yeah.
+
+Different output.
+
+And the answer always has to be AI.
+
+It has to be because that's the only difference in the last year, right?
+
+So the answer is always like I'm the chisel to the stone.
+
+Everything is a stone to a chisel.
+
+And I'm always like, yeah, we can do this.
+
+It's just me and Claude.
+
+Right.
+
+Saho's telling me that every time he tells them his team, it's done, they're like, what do you mean it's done?
+
+We talked about this yesterday.
+
+Yeah, we talked.
+
+We are currently talking about this.
+
+Yeah.
+
+All right.
+
+I have my last question for you.
+
+Don't finish the sentence.
+
+I've already implemented your feedback.
+
+I know what you're going to say.
+
+It's implemented, you know, unfortunately...
+
+I mean, that's got to be... That's mind-blowing to people that, you know, just generally are not really working with this technology, let alone have not built a product themselves.
+
+Yeah, there's a lot of jokes about timeframes, you know, at the IRS where they, you know, they're like...
+
+When do you think you can get this done?
+
+Yesterday.
+
+15, 2013 maybe?
+
+Instead of October or November, which is how you normally would think about it.
+
+Do you know how many tokens you've burned building this app?
+
+Yes, about 5 billion, I think, for the last couple releases, about 5 billion tokens.
+
+So my last question for you before we open it up to QA is the IRS is hiring.
+
+What would they be building?
+
+You know, what is this is your invitation to build with you?
+
+Yeah.
+
+I mean, do you love working with the IRS like in your daily lives?
+
+Like, do you like you does it does it is like zero pain, zero time, like super like just the like, like, like, like, like.
+
+It would be so easy that you would almost like prefer using it over TikTok.
+
+But if I if I.
+
+That's the goal.
+
+That's the goal.
+
+But is there.
+
+So that is.
+
+I mean, it's so easy.
+
+It's just like any anything that takes any time, money or energy dealing with taxes.
+
+is a problem to solve.
+
+And as long as that's not zero, there's work to be done.
+
+What do you think the, how is the opportunity changing, like culturally right now, as in going to work for the, like, I may want to do that, but like going to work for the government, I'm going to be underpaid likely compared to like going to work for a big tech company.
+
+Like what really drove you,
+
+internally to want to work in public service like this?
+
+Yeah.
+
+I mean, I mentioned the first part, which is just impact, and just it's hard to find that kind of impact.
+
+But you can find it.
+
+I mean, it's there at many places, healthcare companies or OpenAI, Anthropic.
+
+Like, they are affecting lots of people.
+
+But they're all kind of capitalistic, and I'm a fan of capitalism, I will say.
+
+Like, it's pretty good at allocating resources to many, many, many problems.
+
+But it's just not good at allocating resources to certain problems, like tax software being painless.
+
+It's just not good at.
+
+It did okay.
+
+I actually think the relationship and all these things I can't really talk about because I worked at the IRS, it's not bad.
+
+I honestly think the average American doesn't have a crazy terrible time.
+
+But when it's bad, it's really bad.
+
+And it's just capitalism doesn't touch this, and so it's hard to – you can't pay someone like –
+
+$700,000 a year to go work at the IRS, even though they may be generating $70 million a year of value.
+
+You just can't do it.
+
+It's not Singapore.
+
+That's just not the way that – if Congress wants to make it like that, they can if they have to vote on it.
+
+I mean it would be a legislative change, right?
+
+But yeah, it's just the intellectual challenge, honestly.
+
+Like, I don't know where you guys stand on this, but AI has made software engineering super boring to me.
+
+Like, there's no effort ever required, in my opinion.
+
+Like, nothing is hard, you know?
+
+Nothing is hard.
+
+It's like, why would I do it?
+
+Like, I did it for fun.
+
+Fun partly comes from the challenge.
+
+Like, you climb a mountain for the challenge.
+
+You don't take an elevator to the top of Mount Kilimanjaro.
+
+No one would, I think, if you built that.
+
+Maybe some would, but most wouldn't.
+
+It wouldn't be a peak, a pinnacle, like what you do after you retire type situation.
+
+This is my Mount Kilimanjaro.
+
+This is like, what is the hardest software...
+
+Want to point my brain at this thing and see if I can figure it out and wrap my head around the entire system.
+
+The IRS is up there in complexity.
+
+It sounds like if you have the itch for public service, it now is a really good career option for you.
+
+Yeah.
+
+I think there's so many reasons not to.
+
+So there's obviously the reasons to.
+
+I think.
+
+But then there's so many, there were so many reasons not to.
+
+And like, yeah, like for example, dealing with all the paperwork, like for example, you have to apply, you have to fill out the clearance thing.
+
+It takes you like three hours.
+
+Well, now you have Claude do it.
+
+Yep.
+
+So yeah.
+
+Oh, I don't want to deal with USA jobs.
+
+Gov.
+
+Then don't.
+
+Yep.
+
+You know, we are hiring AI engineers, right?
+
+It's like use AI to apply.
+
+Yeah.
+
+All right.
+
+Let's get, let's open up some questions.
+
+Um,
+
+Go for it.
+
+Yeah.
+
+I kind of want to test the boundary conditions a little bit.
+
+So I think one of the former Acorns founders is building a new startup called, I think it's Treasury.
+
+Anyway, the premise is to change your relationship to your taxes by giving full visibility into where those dollars go.
+
+Do you imagine that sort of thing being part of a different relationship to the IRS in the future?
+
+Yeah.
+
+I mean it's more of a policy thing than like a process thing, which would be like the White House or the Congress or whatever would have to decide what should be in the app.
+
+They could put that in the app if they wanted to.
+
+But I personally think anyone can take their transcripts, which are available on your account, and just ask ChatGPT like, hey, my 2024 taxes were this.
+
+Where did it go?
+
+All we would be doing is doing it for you and putting it in the app, which we may want to do.
+
+I don't think it's a terrible idea necessarily.
+
+The main issue would be we would have to then pay for the tokens, which would be a lot.
+
+There are 100 million people who use this stuff, right?
+
+So it's a lot of tokens.
+
+I think it's more likely that – again, speaking more personally, like how I would generally approach software is just like having – it's an app, right?
+
+So just share transcript to ChatGPT and then do that.
+
+Maybe you give example prompts or something like that, right?
+
+Yeah.
+
+So I think there are ways to do it, and I think one of the really fun challenges, honestly, of working at the IRS is you literally have to serve everyone.
+
+You can't be political about it.
+
+You can't be ageist about it.
+
+You can't be blind.
+
+This app has to work for blind people.
+
+It has to work for everybody.
+
+And it's going to be open source, so hopefully everyone else who wants software this accessible can have an example of all that stuff because it's not necessarily easy to do, but Cloud helps a lot.
+
+But you have to think about it like…
+
+I can come up with an idea that says, man, I have this thing that I care about, but what should be in the IRS app?
+
+That's a hard –
+
+That's not up to me.
+
+But certainly I think it's not a bad idea to basically civic education effectively.
+
+The government has not traditionally even interfaced with the person.
+
+It's just kind of this invisible thing most of the time.
+
+And I think that's a new cultural thing that's happening, social media.
+
+It's kind of still new.
+
+Congress kind of does it now a lot because you've got to do that to win elections.
+
+But the government, I think we're still learning how to do that.
+
+Yeah.
+
+Our Twitter handle right now is at IRS news.
+
+It should be at IRS.
+
+We're going to make that change soon, hopefully.
+
+But I think – yeah, it's definitely possible.
+
+And the fun part is getting your idea shot down because then you feel really proud about the ideas that actually got delivered to everybody, like made it through the gauntlet.
+
+Crazy.
+
+All right, so you went from a one-and-a-half-person team to 5,000 inside of a 75,000-person org.
+
+One of the things that we might hear about on the outside is
+
+books like Recoding America, you hear about the culture inside of government being one of like cover your ass, you know, make sure that you're not going to get fired by taking a risk that blows up.
+
+So, you know, we often hear about a bit of like a race to mediocrity when we hear about the culture in government.
+
+So I'm curious how you've been able to well, one, what is your assessment of the current sort of culture and what's the management like?
+
+What is
+
+level of bureaucracy and how are you able to operate with agency and how could other people who choose to go down this path operate with high agency within this giant system?
+
+Yeah.
+
+I mean, to be honest, I really don't.
+
+It feels like working at a startup.
+
+It feels like working on my own company.
+
+I just think about what are we trying to deliver to taxpayers or the customer?
+
+How do we just improve the thing that we're shipping?
+
+And then how do we do it?
+
+And there are a lot of really hard parts about the quote-unquote bureaucracy.
+
+But it's honestly shocking to me how I almost have trained myself in the same way that people say the government does.
+
+You kind of get jaded and you're like, there's no way they're going to let me change the Twitter handle.
+
+And then they do.
+
+I have been surprised hearing stories from you about how much the team at the IRS wants to get it done.
+
+And I had that same feeling, and I've felt that that's really changed.
+
+Which is like the employees that joined right the day before I did.
+
+I don't even know.
+
+It's just that you enter a system, you're not familiar with it, and you just try to match a little bit, and you just need to deal with the fog of war and all that stuff.
+
+I think the hard part is learning.
+
+It's so much complexity.
+
+It's like, oh, I have to get approvals from nine people.
+
+That's not hard.
+
+It's not hard to email nine people.
+
+What's hard is memorizing the order of the nine people you have to email.
+
+But, like, that's – to me, that's not bureaucracy.
+
+That's just, like, your job is hard.
+
+Like, you know, we need to do a better job recording this down, writing it down so the next person who joins, you know.
+
+But, again, AI makes all this, like, infinitely easier, right?
+
+Like, I have access to JIRA through Claude.
+
+How much easier does that make navigating bureaucracy?
+
+Yeah.
+
+If I have 50,000 Jira tickets, like, hey, why did the site go down in July 2023?
+
+I don't know.
+
+I joined in 2025, but I'm the one who can give you the answer to that because I'm the one, you know, fastest to reach for the pistol in my pocket.
+
+Right.
+
+And think about like how crazy that is that someone can be like, hey, I think we should build this.
+
+Here's a prototype.
+
+The prototype is based on all of the code that we have access to and all of the Jira tickets that we have access to, which is like 10 years worth.
+
+QA it.
+
+Let me know if I can ship it to production.
+
+Oh, I can?
+
+Okay.
+
+Can I get funding for the servers?
+
+But it's shocking.
+
+I think there's so much alert helplessness.
+
+No, we can't.
+
+It's like, well, we includes me now, so we should revisit that.
+
+Uh, but it's hard, you know, you got to learn how to, how to have that conversation and make it collaborative, not like competitive.
+
+And obviously I am tagged with like the doge word.
+
+So like many of my coworkers are scared shitless of me.
+
+Uh, once they get to know me, especially in person, I think they're, they're, they're, you know, that changes, but yeah.
+
+All right.
+
+It's a challenge, fun challenge.
+
+The story is incredible.
+
+It's such an inspiring case study because it's at the upper edge of the quadrant, right, of hard and high impact.
+
+And it makes it feel silly that I have to go do the same process at a mid-market, people-owned –
+
+health tech company.
+
+It's the same shit.
+
+Why not just do it as... And they have that legacy code that's like 15 years old as opposed to Abraham Lincoln.
+
+Yeah, we have good excuses.
+
+What excuses do you guys have?
+
+When I go map this story onto their experience and I want to be able to say to them they did it at the IRS, you can do it too.
+
+What's like the...
+
+You know, three simple tricks.
+
+What's what's when you write your book, what are the chapter is going to be of like, here's how you get this done in your organization.
+
+There's a great book called blockers by Michael Lewis, which came out a month ago, New York Times bestseller.
+
+It features me at the IRS, actually.
+
+So if you want to read up about how to actually how that happened at the IRS, you can do it from a really good writer.
+
+And maybe I'll be played by Cindy Sweeney or something like that.
+
+Hoping.
+
+But no, three simple tricks.
+
+I mean, one is assuming that they want what you want.
+
+Like you can't assume that these people are like blocking you or obstructing you or don't want what's best for the taxpayer, right?
+
+Like they want what's best for the taxpayer.
+
+They wanted it before you wanted it because they were there before you got there.
+
+So I think that's really important, like acknowledging that.
+
+And like I have to vocally say that so they know that that's what I –
+
+They may not even believe me when I say that, right?
+
+But that's what I believe.
+
+Two, like, build things.
+
+Like, don't pitch ideas.
+
+Just do all of the work, such that when they approve the thing, you can go live.
+
+Like, I met the CEO about the app, you know, and like the final go, no-go meeting.
+
+Yeah, it takes no work to say, he did it.
+
+Just go ship it, it's done.
+
+How much work is it going to take to get this live?
+
+It is already done.
+
+The work is done.
+
+I just have to hit a button.
+
+I actually don't even have to hit the button.
+
+There's a kill switch, which goes off at the end of the meeting.
+
+So if you tell me not to release it, we'll not release it.
+
+And they're like, you're joking, right?
+
+I'm like, I mean, it's not a joke.
+
+It's not that hard to, like...
+
+No, you're doing much more thinking than you are building about how to position it, how to actually structure it.
+
+The building is easy.
+
+The building is easy.
+
+Any of you could just say, what should the IRS app look like?
+
+Go to the new GPT images too, and then iterate on that a bit until you like what you see.
+
+And then feed that to Opus 5.5 and...
+
+Well, you can't do anything with it because you can't talk to the IMF.
+
+Only I can do that.
+
+So we got to do it.
+
+But, yeah, in theory, that is the hard part, right?
+
+Like connecting the dots.
+
+All right.
+
+Well, that's our time.
+
+Thank you so much.
+
+Thanks, everybody.
+
+Thank you, everyone.
