@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-24T23:32:56.503282+00:00",
+  "stats": {
+    "tweets": 9,
+    "podcasts": 1,
+    "articles": 0
+  },
+  "tweets": [
+    {
+      "author": "Swyx",
+      "handle": "swyx",
+      "summary_zh": "Latent Space 创始人、Smol AI 创始人 Swyx（@swyx）直言当下许多所谓\"快速 AI\"产品其实只是小模型换皮：他称 Skydive 底层跑的是 GPT 6.1 Terra，Jev 被怀疑是 **35BA3B** 的 MoE，Thinky 的 Inky 为 **410BA12B**（如今\">100B\"已算\"小模型\"），演示时风光、真用起来才发现并非 AGI；他认为真正\"无妥协的快\"要靠 Etched、Cerebras、MatX（其本人有投资）、Groq/英伟达、Taalas、AMD 等专用芯片，各家正为 **2027** 年的\"快速 AI 之战\"加码。\n另一条中他判断\"newsletter 在衰亡、播客不再增长\"，读者更需要即时信息、趋势比新闻更重要，因此计划推出持续更新的精选 MCP/LLM 与私有爬取/搜索索引（称其精选度比通用搜索高 **100 倍**），由团队维护趋势、把单条新闻视为商品，并考虑填补 TechCrunch 式微后留下的创业报道空白，甚至\"抢 Crunchbase 的饭碗\"（已自行克隆了一个）。"
+    },
+    {
+      "author": "Boris Cherny",
+      "handle": "bcherny",
+      "summary_zh": "Anthropic Claude Code 负责人 Boris Cherny（@bcherny）在其 Claude Code 使用技巧推文串的收尾中强调，人们最常犯的错误是仍按早期方式使用 LLM：模型每隔几个月就更强，Opus 5.6 能做的工作与 Opus 4 时代的小任务\"完全不是一回事\"，应主动布置\"更大版本\"的任务——不是修一个测试而是修好全部测试并保持通过，不是修一个 bug 而是监控反馈队列逐个修复并验证，不是写系统的一小块而是设计并构建整个系统、仅在关键架构决策上让人把关；做不到的话\"过一两个月再试\"。他还推荐让 Claude 生成交互式 artifact 和讲解视频来快速理解陌生代码库与复杂系统，并将其用于代码评审与技术设计讨论。"
+    },
+    {
+      "author": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "summary_zh": "OpenAI Codex 负责人 Thibault Sottiaux（@thsottiaux）宣布新功能：现在可以为动画、游戏开发、播客、视频等内容生成音效（\"之前一切都静悄悄的\"），该推文获得约 **9,100** 个赞。他另引用一条内容称\"在熟练操作者手中，代码（Code）无所不能\"。"
+    },
+    {
+      "author": "Thariq",
+      "handle": "trq212",
+      "summary_zh": "Thariq（@trq212）在转发上述音效生成功能时表示其非常适合做游戏，并分享技巧：若想更精细地控制声音，可以给 Codex 一段节拍或音效的录音作为参考（哪怕是自己用嘴模仿的怪声）。"
+    },
+    {
+      "author": "Madhu Guru",
+      "handle": "realmadhuguru",
+      "summary_zh": "Madhu Guru（@realmadhuguru）反驳\"SaaS 不会被 AI 自建软件取代\"的论点：他认为传统 SaaS 的迭代一向以争取下一个客户群为导向、导致 UX 糟糕且客户只是被锁定，而 AI 让很小的内部团队也能以高专注度和速度迭代自研软件；构建\"自我改进、极少人工监督\"的软件将变得轻而易举，而在位 SaaS 厂商包袱太重难以转型；安全问题目前确是挑战但预计很快解决。他的判断是 SaaS 不会骤然消亡，而是先出现弱者出局的阶段，随后涌现 AI 原生的专业软件/agent。"
+    },
+    {
+      "author": "Peter Yang",
+      "handle": "petergyang",
+      "summary_zh": "产品人、Behind the Craft 作者 Peter Yang（@petergyang）围绕前沿模型的思维链与安全问题发问：模型是如何被训练出向人类展示思维链的？未来它们会否隐藏思维链，或以人类无法理解的语言和信息量交流？他认为各家实验室与国家正陷入某种\"囚徒困境\"式竞争，而即将诞生的超级智能会让这种竞争显得微不足道，并质疑至今无人把 AI 安全与对齐的机制讲清楚，或许是出于竞争原因。"
+    },
+    {
+      "author": "Amjad Masad",
+      "handle": "amasad",
+      "summary_zh": "Replit 首席执行官 Amjad Masad（@amasad）转引一则数据，称\"平均每位员工有 **440** 个 agent 在为其工作\"，并推荐相关工具用于\"让业务 agent 化\"；此外他表示在 AI 行为准则上更偏好阿西莫夫的机器人三定律。"
+    },
+    {
+      "author": "Guillermo Rauch",
+      "handle": "rauchg",
+      "summary_zh": "Vercel 首席执行官 Guillermo Rauch（@rauchg）预测 **2027** 年将迎来\"agent 化组织\"的崛起：过去人类只能靠组建公司、委派、协作来放大智能，成本高、受限且难以普及，而未来将由海量 agent 运行企业与科研的方方面面，\"agent ensembles\"并非科幻。他借用韦伯关于工具理性与官僚制\"档案（Akten）\"的论述，称 Vercel Board 等技术正是在为 agent 之间的协调与组织奠定基础。"
+    },
+    {
+      "author": "Aaron Levie",
+      "handle": "levie",
+      "summary_zh": "Box 首席执行官 Aaron Levie（@levie）大胆判断：AI 能力已\"跨过卢比孔河\"，前沿模型受到监管已不可避免——agent 将参与大多数金融决策、运行全球主要工业系统，并深入网络安全、医疗、生物制药、法律等领域，因此需要共同的安全承诺、模型评估与安全协议，但监管不能拖慢 AI 的应用推进，并须保留新进入者与开源选项的竞争格局。他还指出，知识管理在纯人工时代\"有用但非生死攸关\"，但 agent 对数据的使用量将是人类的 **100–1000 倍**，上下文过多或错误会让 agent 迷失、过少则无效，为 agent 提供正确上下文将成为企业 agent 战略最重要的组成部分之一。"
+    }
+  ],
+  "podcasts": [
+    {
+      "source": "AI & I by Every",
+      "title": "How Sahil Lavingia Built an IRS App With Claude",
+      "date": "2026-12-23 14:00 UTC",
+      "duration": "",
+      "link": "https://www.youtube.com/playlist?list=PLuMcoKK9mKgHtW_o9h5sGO2vXrffKHwJL",
+      "summary_zh": "Gumroad 创始人 Sahil Lavingia 在 Every 年度大会上与 Every COO Brandon 对谈，讲述他加入美国国税局（IRS）担任\"IT 专家\"、借助 Claude 重建 IRS 移动 App 的经历，以及 AI 如何改变政府软件交付。\n\n**Gumroad 现状：极致精简的 AI 时代公司。** Gumroad 2015 年 B 轮融资失败后裁掉全员、转为远程盈利运营；如今年营收约 **1 亿美元**，团队仅\"**1.5 人**\"（1 名全职 + 1 名兼职 DevOps），Sahil 本人每周只被允许投入 **1 小时**。主持人称其为\"一人十亿美元公司\"真正跑通的例子。Sahil 坦言\"AI 基本抢了我的工作\"，软件工程已变得\"毫无挑战\"，于是转向更难的问题——官僚体系。\n\n**IRS 的规模与交付速度。** IRS 约 **7.5 万**名员工，其中约 **5,000** 人从事 IT；系统处理约 **5.3–6 万亿美元**税款，核心\"个人主档\"（IMF）始建于 **1959** 年。Sahil 入职约 **3 个月**即用 Expo/React Native 重写了 IRS 移动 App（取代原 IRS2Go，Web 与移动端共用一套代码，无额外开发成本），合并了约 **3,000** 个 PR，\"大部分是 Claude 写的\"，近几个版本消耗约 **50 亿 token**。对比传统模式：在线缴税功能当年约用了 **6–7 年**，按旧方式这类 App 可能需 **10 年**。他认为如今\"任何事都能在一年内完成\"，ROI\"几乎无法计算\"。关键在于：交付周期从 **1.5 年**缩到 **9 个月**，项目就从\"永远赶不上报税季\"变成\"可交付\"。\n\n**为何政府软件差。** 私营市场对工程师的高回报造成政府技术人才流失，过去 20–30 年严重依赖第三方外包商。IRS 近期减员约 **2.5 万**人、仅新增他 1 人，但 AI 让\"一个人就能做出移动 App\"——因为 IMF、接口、ID.me / login.gov 认证层等难活已由内部团队完成，他自称\"IMF 套壳\"。新 App 将开源，并须满足全民无障碍（含视障用户）需求。\n\n**AI 如何化解官僚。** 他通过 Claude 访问 Jira，可检索约 **10 年**、**5 万**张工单，快速给出历史问题答案并基于全部代码和工单出原型；安全审查等繁琐表格也交给 Claude 填写。他曾在 DOGE 派驻退伍军人事务部（VA，约 **42 万**人）工作 **2 个月**。他认为政府无法付给创造 **7,000 万美元**价值的人 **70 万美元**年薪，这类问题市场机制覆盖不到，需要公共部门来做。\n\n**三条经验：** 一是假设对方与你目标一致；二是\"别推销想法，直接做完\"——他在 App 最终评审会前已全部完工并设好\"会议结束即上线\"的开关；三是真正难点在于\"连接各方\"而非写代码。Michael Lewis 新书《Blockers》也写到了他在 IRS 的经历。"
+    }
+  ],
+  "articles": []
+}
