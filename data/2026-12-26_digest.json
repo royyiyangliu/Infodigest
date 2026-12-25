@@ -1,0 +1,43 @@
+{
+  "fetch_date": "2026-12-26",
+  "fetch_time": "2026-12-25T21:08:25.282320+00:00",
+  "stats": {
+    "new_podcast_episodes": 2,
+    "new_articles": 0,
+    "new_tweets": 0,
+    "total_podcasts": 2,
+    "total_articles": 0,
+    "total_tweets": 0,
+    "transcribed_this_run": 1
+  },
+  "podcasts": [
+    {
+      "source": "卫诗婕｜漫谈Light the Star",
+      "title": "98.2026年终复盘系列【2】：平安夜聊 AI，这个夜晚不平安？！与陈昱的二度访谈",
+      "date": "2026-12-25 02:50 UTC",
+      "link": "https://podcasts.apple.com/us/podcast/98-2026%E5%B9%B4%E7%BB%88%E5%A4%8D%E7%9B%98%E7%B3%BB%E5%88%97-2-%E5%B9%B3%E5%AE%89%E5%A4%9C%E8%81%8A-ai-%E8%BF%99%E4%B8%AA%E5%A4%9C%E6%99%9A%E4%B8%8D%E5%B9%B3%E5%AE%89-%E4%B8%8E%E9%99%88%E6%98%B1%E7%9A%84%E4%BA%8C%E5%BA%A6%E8%AE%BF%E8%B0%88/id1754955836?i=1000809331119&uo=4",
+      "orig_link": "https://www.ximalaya.com/sound/1044130209",
+      "audio_url": "https://jt.ximalaya.com//GKwRIMAPA53PAuL8JAUSvBzQ.m4a?channel=rss&album_id=82977187&track_id=1044130209&uid=133440437&jt=https://podcast.xmcdn.com/storages/3359-audiofreehighqps/D7/4C/GKwRIMAPA53PAuL8JAUSvBzQ.m4a",
+      "duration": "1:39:42",
+      "summary": "2026 年终复盘系列，上一期我们聊了今年硬件行业的深层变局，这一期，我们把视角转向 AI 与投资。\n如果用一个词来形容 2026 ，\n从模型、硬件到资本市场，我听过最多的答案是——“冰火两重天”。\n上半年的高歌猛进、一票难求，在\n9 月之后，瞬间坠入刺骨的寒冬。\n这期嘉宾是我们的老朋友，\n云启资本管理合伙人陈昱。\n这也是他一年一度的返场对话。我们曾在\n第 61 期\n，Minimax 上市之际，复盘过大模型牌局的三年演进。\n这一期，我们将视角投向全球。录制当天，陈昱穿了一件印着 “AI eats everything” 的 T 恤。这句话，即是当下技术狂飙时代的注脚，也印证着一种资本市场的情绪。\n大模型以前所未有的速度吞噬并改写软件、具身智能的边界与前沿科学的边界；与此同时，资本市场却在重新给这场「无限游戏」算账。",
+      "lang": "zh",
+      "chars": 54121,
+      "text_file": "data/2026-12-26/podcasts/卫诗婕漫谈light_the_star__982026年终复盘系列2平安夜聊_ai这个夜晚不平安与陈昱的二度访谈.txt"
+    },
+    {
+      "source": "Latent Space",
+      "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "date": "2026-12-24 19:22 UTC",
+      "link": "https://www.youtube.com/@LatentSpacePod",
+      "orig_link": "",
+      "audio_url": "",
+      "duration": "",
+      "summary": "",
+      "lang": "en",
+      "chars": 119084,
+      "text_file": "data/2026-12-26/podcasts/latent_space__the_death_of_human_code_review_greptile_ceo_d.txt"
+    }
+  ],
+  "articles": [],
+  "tweets": []
+}
