@@ -1,0 +1,48 @@
+Source  : GameDev Report
+Title   : Gamefam: Brands on Roblox in 2026 | GameDev Reports is powered by Mellow
+Date    : 2026-12-24 13:40 UTC
+Link    : https://gamedevreports.substack.com/p/gamefam-brands-on-roblox-in-2026
+────────────────────────────────────────────────────────────
+
+Gamefam uses data from Roblox itself, GEEIQ, Ipsos, Qustodio, and RoMonitor.
+❗️Gamefam is one of the largest Roblox development studios, and it also owns RoMonitor. The company developed three of the top 10 brand games in this report (FIFA Super Soccer, Sonic Speed Simulator, and Barbie Dreamhouse Tycoon).
+Platform and Audience
+In Q3’26, Roblox had 138 million DAU. Gamefam notes that this is 102% more than in 2023. A year ago, though, in Q3’25, the platform had
+about 152 million DAU
+. That means the audience shrank by 9% over the year, although it’s growing again compared with Q2’26 (123 million).
+A word from our sponsor
+If a contractor drew it, the answer depends on the contract — and without one, it might not be you. Mellow contracts cover IP rights and NDAs from day one, so every asset belongs to your studio and your project stays confidential. Payments and compliance run in the same flow.
+See how it works →
+Users spend an average of 160 minutes a day on Roblox. For TikTok, it’s 132 minutes; for Fortnite, 112 minutes; and for YouTube, 69 minutes.
+❗️I wouldn’t compare these numbers directly. The Roblox data is for Q3’26; the other platforms' data is for 2025, and they come from different sources (so the methodologies may differ). Also, 160 minutes is an average.
+According to GameAnalytics
+, the median player spends 22.4 minutes a day in Roblox games.
+Roblox videos on TikTok and YouTube get 1 billion views a day.
+Among users who completed the age check, 34% are under 13, 37% are aged 13-17, and 29% are 18 or older.
+60% of the Roblox audience is male, and 40% is female (2025 data).
+Asia-Pacific has the largest share of Roblox DAU (30.4%). Europe accounts for 23.2%, the US and Canada for 17.4%, and the rest of the world for 29%.
+Simulation is the most popular genre on Roblox in 2026 (95 billion visits). It includes games like Steal an Egg and Grow a Garden. Horror is second (61 billion visits), and Action/Shooter is third (52 billion visits).
+Brands on Roblox
+Since 2020, there have been 1,590 brand activations on Roblox, with more than 600 brands taking part. This includes both integrations into other games and standalone games created by brands.
+The number of new activations is declining, though. There were 420 in 2024, 400 in 2025, and 310 in 2026.
+Most activations in 2026 came from companies in five industries: entertainment and media, music, fashion and beauty, sports, and toys and gaming.
+Hollywood promoted major releases on Roblox through gameplay integrations. These included Spider-Man: Brand New Day, The Odyssey, and The Hunger Games: Sunrise on the Reaping.
+Users spent 60 billion minutes in sports games on Roblox in 2026. This apparently includes games without official licenses, because all official brand games combined had 27.7 billion minutes over the year.
+FIFA’s 2026 World Cup event had 314 million visits, and players spent 3.6 billion minutes in it. They played 230 million matches in FIFA Super Soccer.
+Players most often chose Spain (23.9 million), Argentina (21.5 million), and Norway (9.4 million). The US (4.2 million) was behind even Cabo Verde (4.7 million).
+Fashion and beauty accounted for only 15% of campaigns in 2026. At the same time, Gamefam writes that 70% of Gen Z wear branded items on Roblox to preview them before buying in real life.
+❗️It looks like the report mixed up two different numbers. In the 2025
+Roblox and Ipsos survey
+, 70% is the share of players aged 13-28 who have worn branded clothing on Roblox. 88% try on digital items before buying real ones.
+More than 35 toy brands were active on Roblox in 2026 (+40% YoY). The companies include LEGO, Mattel, and Hasbro.
+Brand Games and Integrations
+FIFA Super Soccer is the most popular brand game of 2026 (680 million visits). NFL Universe Football (244 million visits) and Notoriety: A Payday Experience (225 million visits) follow.
+Two sports games, FIFA Super Soccer and NFL Universe Football, account for ~40% of all visits to brand games.
+Sonic Speed Simulator is fourth (171 million visits). The game launched back in 2022.
+In total, brand games had 2.3 billion visits over the year. For scale, Steal a Brainrot alone had 18.5 billion visits in H1’26,
+according to GEEIQ
+.
+The top 10 brand integrations into popular games had 3.8 times more visits than the top 10 standalone brand games. The leaders include integrations by Universal, Sony Pictures, LEGO, FIFA, and the 2026 Winter Olympics.
+❗️The report doesn’t say how visits were counted for integrations. It’s possible this includes all of the game’s traffic during the collaboration, and not every player interacted with the brand.
+Source
+To receive new posts and support my work, consider becoming a free or paid subscriber. Paid subscribers have access to the GameDev Reports MCP & a set of additional features.

@@ -1,0 +1,29 @@
+Source  : Epoch AI
+Title   : Evidence of distillation in AI models’ outputs
+Date    : 2026-12-18 18:42 UTC
+Link    : https://epochai.substack.com/p/evidence-of-distillation-in-ai-models
+────────────────────────────────────────────────────────────
+
+This is a condensed version of a
+longer report on our website
+Distillation — training one model on responses from a more capable model — has become a source of tension in the AI industry, with
+OpenAI
+and
+Anthropic
+accusing Chinese AI companies of using their models’ outputs to train competing systems without authorization.
+Subscribe to follow our work.
+Distillation is how AI companies make more efficient models without needing to repeat the full training process. It becomes controversial when companies use
+other
+companies’ models to gain a leg up in the AI race, especially amid geopolitical concerns that
+distillation poses a threat
+to US technological leadership.
+Yet, from the outside, it’s hard to tell whether distillation has occurred, particularly since labs don’t usually share their training data and processes.
+To infer these relationships, we developed a method for comparing the statistical patterns in AI models’ outputs. We selected 131 models and collected the models’ responses to multiple prompts across four types of tasks: science, legal, Python, and fiction. This allowed us to take any two models and compare them to look for similarities. For more details, please read the
+full report
+.
+We found that
+OpenAI, Anthropic, Google DeepMind, and ByteDance’s models were most similar to their own lab’s earlier models.
+Kimi K3 and GLM-5.3 models showed strong similarities to Claude Fable 5.
+DeepSeek-V4-Pro resembled different frontier models from other labs depending on the type of task.
+This research offers a glimpse into how different AI systems may be related, even when that information isn’t disclosed. However, statistical similarities alone do not prove that distillation occurred. Further research is needed to establish how much distillation explains the similarities or contributes to a model’s capabilities.
+Subscribe to follow our work.

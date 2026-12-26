@@ -1,0 +1,45 @@
+Source  : GameDev Report
+Title   : AppMagic: Bus/Parking Puzzles in 2026 | GameDev Reports is powered by Mellow
+Date    : 2026-12-23 17:45 UTC
+Link    : https://gamedevreports.substack.com/p/appmagic-busparking-puzzles-in-2026
+────────────────────────────────────────────────────────────
+
+AppMagic data covers only the App Store and Google Play. IAP revenue is net of store commission and taxes; ad revenue is not included. Search query and offer data are US only.
+Hybrid Casual Puzzles in October 2026
+Bus Traffic Fever! by GOODROID (CyberAgent) earned $7 million in IAP revenue in October (+30% MoM) and jumped six spots to 3rd place among hybrid casual puzzles. Only Colony Flow! ($9.3 million) and Pixel Flow! ($8.4 million) are ahead.
+A similar game leads in downloads: Bus Fever Party! by Lumi Games. It was downloaded 15.3 million times in October. Magic Sort!, in second place, has 9.2 million downloads.
+A word from our sponsor
+If a contractor drew it, the answer depends on the contract — and without one, it might not be you. Mellow contracts cover IP rights and NDAs from day one, so every asset belongs to your studio and your project stays confidential. Payments and compliance run in the same flow.
+See how it works →
+In total, 8 titles tied to this trend through mechanics or ASO made the hybrid casual top 50 by revenue in October.
+How the Subgenre Evolved
+It all started with Parking Jam 3D by Popcore (Take-Two). In 2021, the game was downloaded 66 million times and ranked 6th by downloads among hypercasual puzzles. A year later, it entered the top 5.
+Parking Jam 3D now has 216 million downloads, but its lifetime IAP revenue is just over $2.7 million. The game made most of its money from ads, like most hypercasual titles of that time.
+After the game’s success, studios started releasing similar titles and adding “parking” to their names. Releases peaked in 2023 at 140 new puzzles. In the first 11 months of 2026, there were only 21.
+Studios now use the word “bus” more often. 120 such puzzles launched in 2024, 127 in 2025, and 84 in the first 11 months of 2026. Almost half of them came out in the last two months: 21 in October and 18 in November.
+❗️AppMagic says more and more studios are joining the trend. But its own statistics show the pace of new releases is slowing.
+In 2025, hybrid casual teams started using the mechanic more actively. Bus Escape: Traffic Jam by Unicorn Studio (Onesoft) earned $13.2 million over the year and ranked 14th among hybrid casual puzzles by IAP revenue. Rollic’s (Take-Two) Crowd Express came 15th with $12 million.
+In both games, players not only clear the parking lot but also seat stickmen in cars of the same color.
+Bus Traffic Fever!
+Bus Traffic Fever! launched in March this year. Since its release, the game has earned $24.8 million in IAP revenue and has been downloaded 55.8 million times. The chart shows that downloads peaked in the summer, while revenue kept growing afterward despite fewer new installs.
+The core is built from familiar mechanics: players clear the parking lot, as in Parking Jam 3D, and sort passengers by color, as in Bus Escape and Crowd Express. But here the stickmen run around a loop, and players have to make sure the track doesn’t run out of space. It’s somewhat similar to the Pixel Flow! conveyor.
+New events appear roughly every five levels. First come simple milestone events and a login calendar; then players start getting competitive and Digging events.
+The “bus” query brought the game 13% of its US search downloads over the last 90 days, and “traffic” brought 6.7%. Queries with the word “parking” account for no more than 1.5%.
+Booster packs bring in the most money in the US. The $10 Small Bundle leads, with 17.5% of IAP revenue over the last six months. Boosters can only be obtained with soft currency or in packs; the game doesn’t give them for ads.
+The $5.99 fail offer’s share of revenue grew from 5.3% in June to 14.3% in October. For comparison, a similar offer in
+Pixel Flow!
+brought in 25.7% of App Store IAP revenue in Q3’26.
+Bus Fever Party!
+Bus Fever Party! left soft launch in July this year. By early December, the game had been downloaded 48.4 million times, but its IAP revenue was only $3.1 million. Its RpD is $0.06, versus $0.44 for Bus Traffic Fever!.
+In October, Bus Fever Party! ranked first by downloads among hybrid casual puzzles, but only 26th by IAP revenue. Bus Traffic Fever! is the opposite: 3rd by revenue and 12th by downloads.
+❗️Keep in mind that AppMagic doesn’t count ad revenue, and Bus Fever Party! relies heavily on ads. So the real earnings gap between the two games may be smaller.
+The gameplay is almost identical, but the monetization differs. In Bus Fever Party!, boosters and retries are available for both soft currency and ads. Ads are built into LiveOps too: Bus Supplies gives players soft currency for ads watched every 12 hours, and Lucky Spin can only be spun with an ad.
+There are fewer events, though. By level 25, Bus Fever Party! unlocks three events, versus about six in Bus Traffic Fever!.
+The All-in-One Pack with three boosters brings in the most money on iOS in the US: 44.3% of IAP revenue over the last six months. It is also the most common first purchase (48.7%).
+Another 23.9% of first purchases go to the $12.97 ad-free bundle. A similar offer in Bus Traffic Fever! accounts for 9.2%.
+Other Games with This Mechanic
+Rollic’s Car Sort has earned more than $13 million in IAP revenue since release, with ~4 million downloads. Players send cars onto the track and park them in garages.
+Jam Bus: Sandfall by Nova Games adds sand sorting to the parking core: an image made of colored sand pours into buses of the same color. The game has earned $5.9 million and has been downloaded 6 million times. In October, its revenue grew 515% MoM.
+Traffic Buster: Parking Escape by Fancy Game combines parking with the arrow puzzle mechanic. Hop Aboard combines it with block puzzles and a conveyor. And Rollic is preparing Bus Trouble, with a core similar to Color Block Jam but with buses instead of blocks.
+Source
+To receive new posts and support my work, consider becoming a free or paid subscriber. Paid subscribers have access to the GameDev Reports MCP & a set of additional features.

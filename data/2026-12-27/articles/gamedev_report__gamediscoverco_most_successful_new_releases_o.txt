@@ -1,0 +1,50 @@
+Source  : GameDev Report
+Title   : GameDiscoverCo: Most successful new releases on PC and Consoles in 2026 | GameDev Reports is powered by Mellow
+Date    : 2026-12-22 14:31 UTC
+Link    : https://gamedevreports.substack.com/p/gamediscoverco-most-successful-new-696
+────────────────────────────────────────────────────────────
+
+The data comes from GameDiscoverCo Pro and covers January 1, 2026, through mid-December. The Steam units chart counts only sales on Steam, excluding keys sold outside the platform. Steam revenue includes only direct sales, gross (before platform fees and taxes).
+❗️All figures are GameDiscoverCo estimates.
+Steam: top new paid games by units sold
+Meccha Chameleon, How to Fish, and Slay the Spire 2 sold the most copies on Steam in 2026.
+❗️Back in August, Meccha Chameleon had already sold 20 million copies (
+digest
+).
+For the second year running, the chart has a lot of friendslop titles. In 2025, it was R.E.P.O., PEAK, and RV There Yet?; in 2026, Meccha Chameleon, How to Fish, and Gamble With Your Friends. All three cost less than $10, and each sold several million copies.
+A word from our sponsor
+The right artist for your game rarely lives down the street. Mellow takes distance out of the equation: contracts with IP and NDA clauses, cross-border compliance, and payments, all in one flow. Hire for talent, not for location.
+See how it works →
+Otherwise, the Top 10 is diverse across genres. It has the long-awaited sequels Slay the Spire 2 and Subnautica 2, the surprise breakout shooter Wardogs, and the wuxia action RPG Phantom Blade Zero.
+There are noticeably more indie games in the second half of the chart. In 2025, positions 11 to 20 had only two indie games (Megabonk and Mage Arena); in 2026, there are eight, including Shift At Midnight and Drunken Goddess Reflux.
+Almost all games in the Top 20 sold more than 2 million copies on Steam. 11 games sold more than 3 million copies, and the Top 5 more than 5 million. In 2025, seven games sold more than 5 million copies.
+Steam: top new paid games by revenue
+By revenue, the more expensive AAA titles lead. Forza Horizon 6 ($70-120) is first, Crimson Desert ($70-80, plus a $25 DLC) is second, and Resident Evil Requiem is third.
+All games in the Top 20 earned more than $40 million in gross revenue on Steam, and the Top 8 more than $100 million. In 2025, the Top 20 threshold was $50 million, and 13 games earned more than $100 million. So the Top 20 new releases on Steam in 2026 earned less than a year earlier.
+❗️According to Steam Replay, in 2026, Steam users spent only 10% of their playtime on this year’s releases (14% in 2025). 46% of playtime went to games released eight or more years ago.
+The revenue chart also includes 007 First Light, Assassin’s Creed Black Flag Resynced, and Warhammer 40,000: Dawn of War IV.
+F2P games are not included in this chart, but Aion 2 would have ranked fourth by revenue, and Aniimo fell just short of the Top 20. In 2025, no new F2P game would have made the Top 20.
+Steam: top unreleased games by wishlist additions
+This year, GameDiscoverCo added a new chart: unreleased games by wishlist additions since January 1, 2026. Dear Passengers, Resident Evil Veronica, and Metro 2039 lead. The Witcher 4 is fourth, and in recent weeks, players have been adding it to their wishlists especially actively.
+PlayStation: top new paid games (excluding PS Plus) by number of players
+On PlayStation, GTA VI is first, as expected.
+The $20 Call of Duty: Black Ops remasters sold well. Call of Duty: Black Ops II is second, and Call of Duty: Black Ops is fifth. Together with Call of Duty: Modern Warfare 4 (#6), three games from the series are in the Top 6.
+Resident Evil Requiem is fourth. The Top 10 also includes sports franchises (EA Sports FC 27, NBA 2K27), 007 First Light, Crimson Desert, and Marvel’s Wolverine.
+All games in the Top 20 sold more than 1.5 million copies, and the Top 8 more than 3 million. In 2025, the Top 20 threshold was 1 million, and eight games also sold more than 3 million copies.
+Xbox: top new paid games (excluding Game Pass) by number of players
+GTA VI leads on Xbox too, followed by EA Sports FC 27 and Call of Duty: Modern Warfare 4. The chart is similar to PlayStation’s, but there are even more U.S. sports games in the Top 10: five out of ten.
+The Top 8 sold more than 1 million copies. In 2025, the whole Top 10 sold more than 1 million copies.
+Xbox Game Pass: most popular new releases
+Most Microsoft first-party games (except Call of Duty) still launch on Game Pass. Forza Horizon 6, Escape the Backrooms, and Halo: Campaign Evolved lead in player count. Gears of War: E-Day is fifth.
+In 2025, the Game Pass Top 20 had nine games from Microsoft’s internal studios; in 2026, it has four.
+Casual and friendslop titles do well on the subscription. The movie release helped Escape the Backrooms’ popularity. RV There Yet?, Buckshot Roulette, and Shift At Midnight also drew many players.
+Nintendo Switch 1/2: top new paid games in the eShop (Western markets only)
+Almost the entire eShop Top 10 is Nintendo games. The Legend of Zelda: Ocarina of Time, Pokémon Pokopia, and Tomodachi Life: Living the Dream lead. In total, the 2026 Top 20 includes 12 Nintendo games, up from eight in 2025.
+Among smaller third-party games, the cozy vampire sim Moonlight Peaks (#10) stands out. Dispatch, Minecraft Dungeons II, Mina the Hollower, and Meccha Chameleon also made the Top 20.
+How many PC/console games were released in 2026
+According to SteamDB, 34,296 games were released on Steam in 2026 (34,650 at the time of publication). That is 62% more than in 2025. GameDiscoverCo notes that the growth started even before the sharp acceleration of AI-assisted development in H2’26.
+Most of the increase comes from games that have fewer than 10 reviews on Steam so far.
+Release counts are growing on consoles too. In 2026, 3,977 games were released on Switch 1/2 (+27% YoY), 1,830 on PS4/PS5 (+36% YoY), and 1,335 on Xbox One/Series (+49% YoY). In 2025, however, the number of Xbox releases declined.
+In 2026, all three platform holders became more active in fighting low-budget, low-quality games. But GameDiscoverCo expects the number of games to keep growing.
+Source
+To receive new posts and support my work, consider becoming a free or paid subscriber. Paid subscribers have access to the GameDev Reports MCP & a set of additional features.

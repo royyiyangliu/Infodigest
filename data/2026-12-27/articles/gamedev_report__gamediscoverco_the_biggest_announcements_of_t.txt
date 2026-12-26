@@ -1,0 +1,38 @@
+Source  : GameDev Report
+Title   : GameDiscoverCo: The Biggest Announcements of The Game Awards 2026 | GameDev Reports is powered by Mellow
+Date    : 2026-12-24 08:30 UTC
+Link    : https://gamedevreports.substack.com/p/gamediscoverco-the-biggest-announcements
+────────────────────────────────────────────────────────────
+
+GameDiscoverCo measured interest in the games shown at The Game Awards 2026 using three metrics: Steam wishlist gains in the five days after the show, views of standalone trailers on The Game Awards and IGN YouTube channels, and media mentions (Footprints.gg data). In total, the show had around 75 announcements, trailers, and updates.
+❗️Wishlist figures are GameDiscoverCo estimates. The company usually compares showcases using seven days of data, so the 2026 figures will still change.
+The Game Awards vs. other showcases
+The median wishlist gain for games at The Game Awards 2026 was 88,085. This is the best result among showcases over the past year. Summer Game Fest is second (75,229), and The Triple-i Initiative is third (63,863).
+By median, The Game Awards 2026 also leads the 2025 show (81,726) and the 2024 show (87,659). The average gain, however, is so far lower than in 2025: 158,441 vs. 170,185.
+A word from our sponsor
+You found the right contractor, and they said yes. Now there’s a contract to draft, an NDA to sign, and a cross-border payment to set up. Mellow handles all of it in one flow — contracts with IP and NDA clauses, compliant payments, and every document in one place.
+See how it works →
+GameDiscoverCo attributes the strong result to the many games that appeared on Steam for the first time, some of them based on already popular IP.
+Steam wishlist growth
+The Witcher IV gained the most wishlists after the show: 1.46 million. That is almost twice as many as last year’s leader, Total War: Warhammer 40,000, which
+gained 760,000
+.
+BioShock is second (816,000 wishlists), and the Star Wars: Knights of the Old Republic remake is third (681,000 wishlists). The Simpsons: Hit & Run is fourth with 587,000 wishlists.
+Sequels also performed well. Hazelight’s It Takes Another Two was wishlisted 457,000 times, Armored Core Prisoner’s Vigil 429,000 times, and Besiege Together 271,000 times.
+Only two games in the Top 10 aren't based on existing IP, and both come from renowned developers: Judas from BioShock creator Ken Levine (254,000 wishlists) and Ovates of the Wheel from the makers of Sea of Stars (223,000 wishlists).
+Seven of the Top 10 games were revealed for the first time at The Game Awards. Only The Witcher IV, the Star Wars: Knights of the Old Republic remake, and Judas had been announced earlier.
+It is harder for already announced games to gain wishlists, as new Steam pages get the most additions. For example, Tomb Raider: Legacy of Atlantis gained 580,000 wishlists after its reveal at The Game Awards 2025, and 67,500 after a new trailer this year.
+Among new IP from lesser-known studios, the sci-fi action game C2135 has the best result: 12th place and 194,000 wishlists. It was shown during the pre-show, as were Besiege Together and Ovates of the Wheel.
+YouTube trailer views
+The Witcher IV trailer was viewed 9.99 million times. The Lord of the Rings: Legolas from Crystal Dynamics is second (5.46 million views), and Injustice 3 is third (3.59 million views).
+The Lord of the Rings: Legolas and BioShock Memento Mori (2.45 million views) don’t have Steam pages yet, so they are not in the wishlist chart.
+❗️GameDiscoverCo counts views only on the official TGA and IGN channels. The Simpsons: Hit & Run trailer, for example, got the most views on the PlayStation channel.
+Views don’t always match wishlists. Injustice 3 is third on YouTube, but only 23rd by wishlist gain (105,000). For Armored Core Prisoner’s Vigil, it is the opposite: sixth by wishlists and 26th by views (408,000).
+Media mentions
+The Witcher IV also leads in media mentions, with 1,236. The Star Wars: Knights of the Old Republic remake (720 mentions) and BioShock (703 mentions) follow.
+Overall ranking
+GameDiscoverCo also compiled an overall ranking based on all three metrics. The Witcher IV, the Star Wars: Knights of the Old Republic remake, and BioShock are the Top 3.
+17 of the Top 20 games are based on existing IP. The exceptions are Judas, The Duskbloods, and Exodus.
+According to GameDiscoverCo, the Top 20 has only two console exclusives: God of War Laufey on PlayStation 5, and The Duskbloods on Nintendo Switch 2. The latter’s exclusivity, though, is still unclear.
+Source
+To receive new posts and support my work, consider becoming a free or paid subscriber. Paid subscribers have access to the GameDev Reports MCP & a set of additional features.

@@ -1,0 +1,27 @@
+Source  : GameDev Report
+Title   : game: Only 21% of German Games Companies Expect Headcount Growth in 2027 | GameDev Reports is powered by Mellow
+Date    : 2026-12-25 08:30 UTC
+Link    : https://gamedevreports.substack.com/p/game-only-21-of-german-games-companies
+────────────────────────────────────────────────────────────
+
+The German association
+game
+ran an online survey on November 4-17, 2026. It covered 212 member companies, mostly developers and publishers.
+51% of German game companies expect their business to develop positively in 2027, while 13% have a negative outlook. The numbers barely changed over the year: in
+last year’s survey
+, they were 53% and 12%.
+A word from our sponsor
+You found the right contractor, and they said yes. Now there’s a contract to draft, an NDA to sign, and a cross-border payment to set up. Mellow handles all of it in one flow — contracts with IP and NDA clauses, compliant payments, and every document in one place.
+See how it works →
+Companies have a negative view of the industry as a whole, though. Only 17% of respondents expect it to develop positively. In last year’s survey (about 2026), the share was 29%, and in the one before that (about 2025), it was also 17%.
+40% of companies think the industry’s situation will get worse in 2027. In last year’s survey, 31% of companies thought so; the year before that, 45%.
+According to
+game
+, the factors putting pressure on companies include market consolidation, rising hardware prices, and possible EU regulation (the Digital Fairness Act and the EU KIDS Act).
+21% of companies expect their headcount to grow in 2027. In each of the two previous surveys, the share was 32%.
+19% of companies expect their headcount to decline (15% a year ago). The majority (61%) expect no change.
+❗️Companies’ hiring expectations don’t always come true. In the 2025 survey, 32% of companies expected headcount growth, and 17% expected a decline. However,
+according to game’s own data
+, the number of employees at German developers and publishers fell 3% YoY in 2026, to 12,235 people.
+Source
+To receive new posts and support my work, consider becoming a free or paid subscriber. Paid subscribers have access to the GameDev Reports MCP & a set of additional features.

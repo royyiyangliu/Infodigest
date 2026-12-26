@@ -1,0 +1,58 @@
+Source  : GameDev Report
+Title   : Sensor Tower: The Gaming Market in 2026 | GameDev Reports is powered by Mellow
+Date    : 2026-12-21 08:30 UTC
+Link    : https://gamedevreports.substack.com/p/sensor-tower-the-gaming-market-in-61c
+────────────────────────────────────────────────────────────
+
+Sensor Tower has summed up 2026 in gaming. The 2026 figures cover early January through December 6-7 (some charts cover January–November). PC and console mean Steam, PlayStation, and Xbox.
+Mobile revenue is gross, App Store and Google Play only.
+The Market
+People have spent $72 billion on mobile games since the start of 2026. According to Sensor Tower, that’s 5% less than in the same period of 2025.
+A word from our sponsor
+If a contractor drew it, the answer depends on the contract — and without one, it might not be you. Mellow contracts cover IP rights and NDAs from day one, so every asset belongs to your studio and your project stays confidential. Payments and compliance run in the same flow.
+See how it works →
+Premium games on PC and consoles earned $30 billion. GTA VI accounted for $4.8 billion of that, or about 16% of all revenue.
+Premium PC and console game sales (by copies) grew 16% YoY. Without GTA VI, growth would have been 11%.
+Downloads of free-to-play games on PC and consoles, however, fell 15%. Sensor Tower attributes this to players claiming fewer games through subscriptions, while new F2P releases failed to generate much excitement.
+Mobile game downloads fell 10%. Hypercasual games accounted for 38% of that decline, and casual games for another 34%.
+People spend the most time playing games on Android: 88.4 billion hours in Q3’26. iOS had 26.6 billion hours, and Steam had 17.8 billion hours.
+Only Steam is growing, though: +13% YoY in Q3’26. Time spent in games on iOS and Android barely changed over the year.
+31,000 games were released on PC and consoles in January–November 2026, up from 23,400 in 2025. 133,000 mobile games came out, up from 88,900 a year earlier. Sensor Tower links the growth to AI use in development.
+❗️In its
+2027 predictions report
+, Sensor Tower cites ~674,000 mobile games in 2026. The difference may come down to methodology: this report counts only games Sensor Tower has assigned a genre in its Game IQ taxonomy.
+GTA VI
+By December 6, 18 days after release, GTA VI had earned $4.84 billion. EA SPORTS FC 27 is second ($737 million), and Resident Evil Requiem is third ($548 million).
+❗️Sensor Tower’s estimate is fairly conservative. Rockstar reported $3.79 billion on day one, and Alinea Analytics estimated first-week revenue at $4.7 billion (
+digest
+).
+There is reason to believe console sales grew too. In November 2026, people visited console pages on the US PlayStation website 2.3x more often than in October, and on the Xbox website 2x more often.
+Black Friday alone doesn’t explain this. Compared with November 2025, the growth is almost the same: 2.4x for PlayStation and 2x for Xbox. So the reason is the GTA VI release after all.
+Other console games lost players. In the first 11 days after GTA VI’s release, PlayStation's DAU was, on average, 38% lower than in the 11 days before. On Xbox, it was 25% lower.
+AAA games, especially shooters, were hit the hardest. Roblox dipped less than the rest.
+GTA VI’s release had no effect on Steam games. CCU stayed at the same level.
+By average MAU on PC and consoles, GTA VI (51.3 million) overtook Fortnite (39.2 million) and Counter-Strike 2 (29.2 million). The game’s audience has been declining since launch, but as of December 9, it still ranked first.
+❗️ GTA VI came out on November 19, so its average MAU only covers the launch period. For the other games, the average is counted from the start of the year, and they launched long ago.
+People also started playing older Rockstar games more. On November 29, Red Dead Redemption 2’s CCU on Steam was 2.6x higher than two weeks earlier, and GTA V Enhanced’s was 1.8x higher.
+Mobile GTA games were downloaded ~585,000 times on November 21, 5.5x more than a week earlier. Vice City was downloaded the most (~270,000 downloads that day). The daily audience of the series’ mobile games nearly doubled in a week, reaching 1.7 million people by November 22.
+Market Concentration
+Games outside the top 100 increased their share of Steam revenue from 49.9% in 2025 to 55.8% in 2026. Indie games outside the top 100 earned 31% more than a year earlier.
+Indie games inside the top 100 also earned more, while AAA and AA revenue declined. Sensor Tower explains this by the relatively small number of major releases besides GTA VI, and Rockstar’s game isn’t on Steam yet.
+PlayStation is the opposite. The share of games outside the top 100 fell from 35.5% to 27.5%. Without GTA VI, it would have grown slightly, to 36.9%.
+The Mobile Market
+Mobile game IAP revenue in the US is declining. In Q3’26, iOS games earned $3.52 billion (-19% YoY), the lowest since Q3’22. On Android, they earned $2.05 billion (-12% YoY).
+IAP accounts for 73.2% of US mobile game revenue in 2026. Ads bring in another 15.7%, and web shops 11.1%.
+❗️Converting this share into dollars using Sensor Tower data, web shops brought in ~$3.2 billion in the US in 2026. Meanwhile, IAP revenue in the country fell by ~$2.9 billion. But Sensor Tower doesn’t say how much web shops earned in 2025, so it’s impossible to tell how much of the money simply moved out of the stores.
+IAP revenue fell in North America (-11.3% YoY) and Asia (-5.2% YoY). It grew in Latin America (+5.8% YoY), the Middle East (+5.6% YoY), and Europe (+4% YoY).
+According to Sensor Tower data, ~75% of the global decline came from the US. In Asia, Japan (-9.5% YoY) and South Korea (-8.1% YoY) contributed the most to the decline.
+Strategy games drove the decline. Sensor Tower highlights Last War: Survival, Pokémon TCG Pocket, and Clash Royale.
+Growth came mostly from puzzle games. Their revenue grew 15% YoY, while strategy revenue fell 14% YoY.
+Puzzle games were downloaded more often: 9.38 billion downloads (+3% YoY). Party games are growing too: 920 million downloads (+17% YoY). All other genres are declining.
+Arcade games were downloaded 18% less, Lifestyle games 15% less, and Simulation games 12% less.
+Honor of Kings earned the most in 2026 ($1.92 billion). Gossip Harbor is second ($1.55 billion), and Whiteout Survival is third ($1.52 billion).
+According to Sensor Tower data, Gossip Harbor was only 11th a year ago. Last War: Survival led back then; it has now dropped to 7th place.
+Gossip Harbor leads 2026 in IAP revenue growth (+$733 million). Usually, the leaders here are games released in the same year or the previous year. Gossip Harbor launched in 2022. Since 2019, only Honor of Kings has managed this (in 2020).
+It’s also the first puzzle game to top this ranking since 2019.
+In 2026, Roblox is the #1 mobile game by average MAU (476 million) and by Android IAP revenue ($773 million). It ranks second in mobile downloads (300 million) and fourth in PC and console MAU (27 million).
+Source
+To receive new posts and support my work, consider becoming a free or paid subscriber. Paid subscribers have access to the GameDev Reports MCP & a set of additional features.

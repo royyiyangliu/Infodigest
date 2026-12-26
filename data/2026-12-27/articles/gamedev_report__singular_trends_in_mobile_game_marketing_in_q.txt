@@ -1,0 +1,72 @@
+Source  : GameDev Report
+Title   : Singular: Trends in Mobile Game Marketing in Q3'26 | GameDev Reports is powered by Mellow
+Date    : 2026-12-25 14:31 UTC
+Link    : https://gamedevreports.substack.com/p/singular-trends-in-mobile-game-marketing-af6
+────────────────────────────────────────────────────────────
+
+Singular’s report came out in Q4’26, but it covers Q3’26 data.
+The sample includes billions of dollars in ad spend, trillions of impressions, billions of clicks, and billions of installs. Singular notes that the data is skewed toward apps that actively buy traffic.
+❗️Singular excluded advertisers that skewed the overall picture and recalculated its Q2’26 data. As a result, some figures differ from the
+previous report
+. For example, average CPI in games for Q2’26 is now $0.99, not $1.12.
+Tier 1 West is Canada, the UK, France, and Germany. Tier 1 East is Korea and India. Tier 2 West is Australia, Mexico, Brazil, Spain, Italy, the Netherlands, and Poland. Tier 2 East is Indonesia, the Philippines, Thailand, Taiwan, and Türkiye. The US, Japan, and China are tracked separately.
+A word from our sponsor
+The right artist for your game rarely lives down the street. Mellow takes distance out of the equation: contracts with IP and NDA clauses, cross-border compliance, and payments, all in one flow. Hire for talent, not for location.
+See how it works →
+Ad Spend
+Numbers in this & next sections cover all mobile apps.
+Ad spend in mobile apps fell 8.46% QoQ in Q3’26. A quarter earlier, Singular reported 14.77% growth.
+Spend fell more on Android (-11.66%) than on iOS (-5.30%). iOS now accounts for 51.99% of all spend, up from 50.26% in Q2’26.
+Impressions fell 3.15%: by 4.47% on Android and by 0.91% on iOS.
+Games cut ad spend by 18.59% QoQ. Singular calculates that they account for ~89% of the market’s net decline.
+For comparison,
+Sensor Tower
+estimates that mobile game IAP revenue grew 1% QoQ in Q3’26, and downloads grew 0.9% QoQ.
+❗️
+AppsFlyer
+projects that games’ UA spend will grow 32% YoY for the full year 2026. Singular compares quarter-to-quarter and sees only its own clients’ spend.
+Only E-commerce cut spend more than games (-26.95%). Entertainment (-12.04%) and Health & Fitness (-9.45%) also declined noticeably.
+Spend grew only in Other (+31.67%), Education (+9.03%), and On-demand (+4.63%).
+Spend fell in every region except China (+16.71%). However, China accounts for just 0.03% of spend in Singular’s sample.
+Spend fell the most in Tier 2 East (-15.19%), Japan (-11.34%), and Rest of World (-10.92%). In the US, it fell 8.55%. Tier 1 East saw the smallest decline (-1.62%).
+Marketing Metrics
+Average CPI in Q3’26 was $1.20 (-2.25% QoQ), CPM was $2.71 (-5.48%), and CTR was 3.64% (+0.40%). IPM was 2.26 (-3.31%).
+Ads got cheaper, but conversion got worse. Click-to-install CVR declined from 6.05% to 5.89%, so CPI fell less than CPM.
+CPI on Android in Q3’26 was $0.74 (-4.28% QoQ); on iOS, it was $2.85 (-4.17%). An iOS install costs 3.87x more, and the gap barely changed over the quarter.
+On Android, the most expensive installs are in the US ($4.52; -6.92%), Japan ($3.01; +0.71%), and Tier 1 West ($2.38; -8.38%). Besides Japan, CPI grew only in Tier 1 East (+8.72%, to $0.29).
+On iOS, the top three are the same: the US ($5.33; -4.85%), Japan ($4.21; +4.53%), and Tier 1 West ($2.78; -9.57%). The cheapest installs are in Tier 1 East: $0.69. CPI there fell 18.20% over the quarter.
+Games
+Average CPI in games in Q3’26 was $1.00 (+0.98% QoQ), while ad spend fell 18.59%.
+The most expensive installs are in Financial ($2.18), Health & Fitness ($2.09), and Travel ($1.96) apps.
+On Android, a paid install in games costs $0.64 (-3.44% QoQ); on iOS, it costs $3.34 (+4.57% QoQ). On iOS, games rank third in install cost after Financial ($4.99) and Utilities ($4.14).
+Game installs are most expensive in the US: $4.35 on Android and $6.22 on iOS. Japan ($3.43 and $5.16) and Tier 1 West ($2.07 and $3.23) follow.
+The cheapest game installs on Android are in Rest of World ($0.19), Tier 2 East ($0.21), and Tier 1 East ($0.27). On iOS, they are in China ($0.76) and Rest of World ($0.97).
+CPM in games in the US is $15.06 on Android and $6.26 on iOS. IPM is 3.46 and 1.01, respectively.
+The best IPM in games on Android is in the Rest of World (5.17), Tier 1 East (5.14), and Tier 2 East (4.88). On iOS, the numbers are noticeably lower: from 0.29 in Japan to 1.96 in China.
+On Android, RPG ($5.84) and Strategy ($4.24) have the highest CPI among game genres. Sports is a distant third ($0.63). On iOS, RPG ($11.13) and Strategy ($9.66) also lead, with Casual third ($4.16).
+The cheapest genres on Android are Board ($0.05), Action ($0.15), and Educational ($0.24). On iOS, they are Educational ($0.56), Board ($0.87), and Action ($0.90).
+Casual games still have an almost tenfold gap between platforms: $0.43 on Android and $4.16 on iOS.
+❗️In the
+previous report
+, Casino was the most expensive genre ($13.62 on Android and $24.70 on iOS). This time, Casino, Hypercasual, and Party games aren’t on the charts. Singular shows a genre only if it has at least three advertisers and none of them accounts for more than 80% of spend.
+ATT opt-in in games in Q3’26 was 10.10%. The average across all apps was 10.11%, up from 10.00% in Q2’26. This share includes all iOS users in the sample, including those ATT doesn’t apply to (18.09%).
+Users agree to tracking most often in Health & Fitness apps (13.74%) and least often in Financial apps (6.21%).
+Android accounts for 83.63% of game installs and 60.04% of revenue in the first 30 days. Besides games, Utilities is the only category where Android brings in more than half of revenue (64.90%).
+❗️In the
+previous report
+, it was the other way around: iOS brought in 60.3% of game revenue in the first 30 days. And
+a year ago
+, iOS accounted for 89.6% of revenue. Singular doesn’t explain this change. Some advertisers may have been removed from the sample.
+In the first 30 days, an iOS player generates 3.4x more revenue than an Android player. At the same time, a paid game install on iOS costs 5.19x more.
+iOS’s share of game revenue grows over time: from 32.38% on day one to 39.96% by day 30.
+Ad Networks
+Singular tracks which networks grew in budgets from existing advertisers and which attracted the most new advertisers. The rankings cover all apps.
+TikTok, Apple Ads, and X lead in ad spend gained in Q3’26. Google Ads, AppLovin, and Moloco, the top three in Q2’26, didn’t make the top 15.
+Three CTV ad platforms made the top 10: The Trade Desk (fifth), StackAdapt (seventh), and Roku (eighth).
+Unity Ads ranks first in new advertisers, followed by AppLovin and Reddit. Meta, last quarter’s leader, is now fourth.
+On Android, TikTok, The Trade Desk, and StackAdapt lead in ad spend gained. On iOS, Apple Ads, TikTok, and Meta lead.
+OpenAI ranks ninth in new advertisers (and fourth on Android). In Q2’26, it ranked sixth. It still isn’t in the spend rankings.
+In games, excluding Google and Meta, AppLovin (19.56%), Unity Ads (6.20%), and Apple Ads (4.00%) get the largest shares of ad spend. In the previous report, Moloco was third.
+By number of installs in games (also excluding Google and Meta), AppLovin now leads (10.60%). Mintegral (8.54%), first in the previous report, and Unity Ads (4.80%) follow.
+Source
+To receive new posts and support my work, consider becoming a free or paid subscriber. Paid subscribers have access to the GameDev Reports MCP & a set of additional features.

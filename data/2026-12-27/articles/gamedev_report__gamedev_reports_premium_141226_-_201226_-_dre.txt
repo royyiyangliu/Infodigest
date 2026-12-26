@@ -1,0 +1,17 @@
+Source  : GameDev Report
+Title   : GameDev Reports Premium (14.12.26 - 20.12.26) - Dream Games’ VCs exits exposed
+Date    : 2026-12-20 12:30 UTC
+Link    : https://gamedevreports.substack.com/p/gamedev-reports-premium-141226-201226
+────────────────────────────────────────────────────────────
+
+Hey folks. Dream Games’ investors’ earnings are now public (thanks to UK filings), and that’s not the data we usually hear about. It’s usually very private! So, let’s have a look.
+Dream Games’ investors got $2.36B for a $468M invested
+New UK filings show how much Dream Games’ VCs made when they sold their stake
+. Dream Games Holdings Ltd, the UK entity through which they invested in the Royal Match maker, has paid out $2.36B so far, with ~$66M still pending.
+In May 2025,
+CVC led a ~$2.5B equity and debt deal
+(the debt was funded by Blackstone and others) that bought out Dream Games’ venture investors at a ~$5B valuation. CVC became the only outside equity holder, and the founders kept control of the studio. On September 1, 2025, the UK holding company entered members’ voluntary liquidation (a way to close a solvent company and pay out cash to its shareholders).
+So, Dream Games before the CVC deal raised $467.5M in four rounds: $7.5M seed (November 2019, valuation undisclosed), $50M Series A (2021, valuation undisclosed), $155M Series B at $1B (June 2021), and
+$255M Series C at $2.75B
+(January 2022). With a bit of napkin math, investors got back ~5x the VC money they invested about five and a half years after the seed.
+Read more

@@ -1,0 +1,285 @@
+Source  : GameDev Report
+Title   : Weekly Gaming Reports Recap: December 14 - December 18 (2026)
+Date    : 2026-12-18 16:14 UTC
+Link    : https://gamedevreports.substack.com/p/weekly-gaming-reports-recap-december-4a7
+────────────────────────────────────────────────────────────
+
+Reports of the week:
+Sensor Tower: Casual and Core Mobile Game Audiences Personas in the US in 2026
+Newzoo: The Gaming Market Will Grow to $216.9 Billion in 2026
+Games and Numbers (December 2 — December 15, 2026)
+Sulka Haro: Steam Sales Have Become 66% Less Effective Since 2020
+AppsFlyer: Mobile Marketing Trends in 2026
+Sensor Tower: Gaming Market Predictions for 2027
+Thanks for reading! Subscribe to receive gaming market updates daily. You can support the newsletter by becoming a paid subscriber too (comes with benefits!)
+Sensor Tower: Casual and Core Mobile Game Audiences Personas in the US in 2026
+Sensor Tower released its Persona Showdown 2026 report based on Audience Insights data. The product combines mobile app data with digital advertising data. The report compares four pairs of closely related audiences; I will focus only on the gaming part.
+In Audience Insights, a Persona represents the most engaged users (by time spent) of apps in the relevant category. Under this methodology, casual gamers play mobile games with easy-to-grasp mechanics (Candy Crush Saga, Among Us, Project Makeover), while core gamers play strategy and action games (Call of Duty: Mobile, Clash of Clans, Marvel Contest of Champions).
+The data covers January–October 2026, US only.
+58% of casual gamers in the US are women. Among core gamers, however, 62% are men.
+A word from our sponsor
+If a contractor drew it, the answer depends on the contract — and without one, it might not be you. Mellow contracts cover IP rights and NDAs from day one, so every asset belongs to your studio and your project stays confidential. Payments and compliance run in the same flow.
+See how it works →
+The casual audience is older: 44% of these players are 45+, and the largest age group is 55+ (27%). More than half of core gamers (52%) are under 35, and the largest group is 25-34 (30%).
+❗️Individual games show a much stronger gender skew. According to Sensor Tower estimates for January–October 2026, women make up 70% of Candy Crush Saga’s US audience, 67% of Royal Match’s, and 90% of Project Makeover’s. Call of Duty: Mobile’s audience, meanwhile, is 73% male, and Clash of Clans’ is 87% male.
+Core gamers earn more on average. 36% of core players fall into the top two income tiers, compared with 25% of casual players. More than a third of casual gamers (36%) are in the bottom 20% by income.
+❗️This covers all social ad impressions the audience sees, not just game ads.
+Facebook accounts for 27% of all social ad impressions that casual gamers see. That is nearly 3x the share for core gamers (10%). Another 22% of casual gamers’ impressions come from Instagram.
+Core gamers see social ads mostly on YouTube (33% of impressions vs. 19% for casual gamers). Instagram is second (17%), and TikTok is third (15% vs. 7% for the casual audience).
+Sensor Tower also looked at which other (non-gaming) personas these players are more likely to belong to. An affinity score above 1.00x means the audience is more likely than the general population to belong to that group. For example, casual gamers are 1.9x more likely than average to use telehealth services (Telehealth Patients) and 1.85x more likely to use mental health apps (Mental Health Enthusiasts).
+Core gamers are more into games. Their top overlaps are Console Gamers (1.82x) and PC Gamers (1.64x), followed by manga and anime fans (1.61x). Interestingly, both audiences are also more likely than average to play hypercasual games (1.85x for Casual Gamers and 1.84x for Core Gamers).
+Sensor Tower suggests casual game developers try health and lifestyle themes in their creatives, while core game publishers could work with console, PC, and anime communities.
+Source
+Newzoo: The Gaming Market Will Grow to $216.9 Billion in 2026
+Newzoo counts player spending on games, in-game purchases, and subscriptions before taxes. Hardware and advertising are excluded. Market forecasts come from the November update of the Global Games Market Report. Revenue for individual games covers only digital sales in the US, the UK, Germany, France, Spain, and Italy. Engagement covers PC, PlayStation, and Xbox across 37 markets (excluding China and India).
+The Market
+Newzoo forecasts that the gaming market will earn $216.9 billion in 2026 (+7.6% YoY). By 2029, it should grow to $247.4 billion, a 4.5% CAGR for 2026-2029.
+That is $2.9 billion more than the company expected in the summer.
+In August and September
+, the forecast for 2026 was $213.9 billion (+6.1% YoY), and $242.8 billion for 2029.
+A word from our sponsor
+You found the right contractor, and they said yes. Now there’s a contract to draft, an NDA to sign, and a cross-border payment to set up. Mellow handles all of it in one flow — contracts with IP and NDA clauses, compliant payments, and every document in one place.
+See how it works →
+The forecast was raised mainly because of China. Chinese publishers’ first-half results came in well ahead of expectations, and the RMB strengthened against the dollar. Expected growth for the Chinese market in 2026 rose from 6.3% to 12.6% (+$3.4 billion).
+The forecast for Europe, North America, and the rest of the world was raised slightly. Japan (weaker yen and a mobile decline) and South Korea, by contrast, were downgraded.
+The number of spenders will reach 1.65 billion by the end of 2026 (+4.7% YoY), and ARPPU will grow 2.8% to $131. In September, Newzoo expected ARPPU to grow only 1.4%, to $129.6.
+PC will earn $47.4 billion in 2026 (+8.8% YoY), and console $47.3 billion (+6.0% YoY). PC will overtake console in revenue for the first time since 2016, if only by a little.
+PC got the biggest upgrade: in August, Newzoo expected $45.9 billion in revenue (+5.3% YoY). Console expectations rose from $46.9 billion to $47.3 billion. In the new iteration, mobile games will earn $122.1 billion (+7.7% YoY), against $121.1 billion in the August forecast.
+According to Newzoo, the Chinese market will grow 12.6% to $61.5 billion, adding $6.9 billion. China accounts for about 45% of all global market growth.
+Nearly half of that growth comes from the RMB exchange rate (+5.7 percentage points). But even without it, the Chinese market would grow by $3.8 billion, more than any other country.
+❗️Analysts’ estimates for China differ sharply.
+In September, Niko Partners
+expected the market to grow 4% in 2026, to $53.9 billion.
+CADPA
+, meanwhile, counted 12.17% growth in yuan in H1’26 based on official data. The difference may come down to methodology: Newzoo and Niko Partners model player spending, while CADPA relies on Chinese platforms’ and developers' revenue.
+The European market will grow 7.5%, and the North American market 5.8%.
+The Japanese (-1.9%) and South Korean (-0.3%) markets will decline slightly in dollar terms, mostly because of weaker local currencies. At constant currency, Japan grows 4.3%, and Korea 1.3%.
+Mobile is the weak spot in both markets. In Japan, revenue is falling at The Pokémon Company and Aniplex; in Korea, 4X strategy games aren’t doing as well as they have recently. On PC in Korea, Dungeon & Fighter declined.
+Newzoo now expects the next generation of PlayStation and Xbox in late 2028, because of rising memory and component prices. In September, the company modeled their launch in late 2027.
+In 2027, console growth is forecast to slow to 3.3%, because GTA VI raises the base sharply in 2026. Through 2029, PC will grow fastest of all segments (5.7% a year, against 5.2% in the September forecast), and console will grow slowest (2.6% a year).
+PC and Console
+On PC, Chinese publishers drove most of the growth. NetEase and Tencent grew in the first half on Where Winds Meet, Delta Force, and Valorant.
+In the US and Europe, overhauled live-service games came back. From January to September, Overwatch’s PC revenue grew 107% after its February relaunch, and Diablo IV’s rose 151% on the Lord of Hatred expansion.
+The recovery is narrow, though. Of the 239 live-service titles Newzoo tracks, only 80 grew on PC from January to September, down from 95 in 2025.
+Console growth rests on full-game sales. GTA VI will lift that revenue by 24% (in August, Newzoo expected +17.5%). Nintendo’s game revenue grew 36% in the first half, driven by first-party releases.
+Console in-game revenue (microtransactions, DLC, and in-game subscriptions), however, will fall 15.4%. Fortnite, Call of Duty, and annual sports titles are declining. In the US and Europe, from January to September, Fortnite’s revenue fell 16% across PC and console; Call of Duty’s fell 10.6% on PC and 11.8% on console.
+Console microtransactions will fall 17% in 2026 and, per the forecast, return to growth in 2027 (+5.6%). Newzoo assumes GTA VI’s online mode will launch that year, and expectations for it are high. For scale, GTA V still had 14.9 million MAU on PlayStation and Xbox across 37 markets in September 2026.
+GTA VI
+GTA VI pre-orders opened on June 25 and brought in about $180 million in digital sales across six Western markets in the first week. That is the strongest pre-order start Newzoo has ever tracked.
+In July, Newzoo projected that the game would earn $3.25 billion to $5.2 billion by the end of launch week (
+digest
+). Take-Two later reported $3.79 billion in day-one retail sales and 32.5 million copies sold before release. So the game landed within Newzoo’s range in a single day.
+GTA VI reshaped the release calendar. Only two AAA titles launched on PlayStation or Xbox in the six weeks before its release, against 10 in the same window in 2025 and 8 in 2024.
+By age, the pre-order audience matches premium game buyers overall. Women, however, make up less than 15% of it, compared with 27% of all premium game buyers.
+84% of pre-order buyers had bought another premium game in the previous year. The other 16% had not, which is one reason Newzoo expects GTA VI to help grow the market rather than simply redistribute player spending.
+The Mobile Market
+Mobile games will grow 7.7% to $122.1 billion. China will account for 56% of that growth, or $4.9 billion in absolute terms.
+Outside China, puzzle games drive most of the growth, led by titles released since 2024.
+Growth markets (Latin America, the Middle East and Africa, and Central, Southern, and Southeast Asia) bring in 81% of new mobile spenders, but only 20% of revenue growth.
+In Q3’26, D2C revenue grew 31-58% YoY at four of the five publishers Newzoo tracks, while store revenue fell at all five. In September, Newzoo wrote that by Q1’26, D2C brought in at least 39% of gaming revenue at four of the five tracked publishers.
+Store rules are loosening too. Eight markets changed them between May 2025 and October 2026, several adding new payment options. More changes are scheduled through 2027.
+Acquiring new players is getting more expensive. According to AppsFlyer, the average cost per install for Android games rose from $0.45 in Q1’25 to $0.77 in Q3’26. Both paid and organic installs are falling.
+Playtime
+In H1’26, premium live-service games logged 13.3 billion hours on PC and console (+13% YoY), even as total playtime fell 4%.
+On PC, people played these games 31% more, and on console 5% more. That is despite total console playtime falling 10%.
+In 2025, premium live-service games accounted for 24.1% of all time spent on PC, PlayStation, and Xbox (25.6 billion hours). It is one of three categories that have gained share since 2021, along with Roblox and other premium games.
+That growth comes from sequels, not new IP. Six franchises added 4.1 billion hours in 2021-2025, and only one of them, ARC Raiders, is a new IP. PvE and extraction games accounted for more than 90% of the premium live-service category’s net growth.
+A year after launch, premium live-service games keep about twice the audience of other premium games and three times that of F2P titles. At the end of its first year, the median title still holds 35% of its launch-window peak audience.
+Roblox
+Roblox was the most-played game on PC and console by hours from January to October 2026: 7.38 billion hours (+7.1% YoY) across 37 markets, excluding China and India.
+In H1’26, growth was +15% YoY (
+Newzoo’s Roblox report recap
+). So from July to October, people played Roblox on PC and console about as much as a year earlier.
+Trends on the platform get picked up very quickly. According to Kotaku and RoWatcher, 26 clones of Meccha Chameleon appeared on Roblox within three weeks of its June release.
+A certain segment of Roblox players spends money on games more often. 80% of Roblox players aged 16 and over spent money on games in the past six months, compared with 59% of those who don’t play Roblox.
+Players and Prices
+According to the Global Gamer Study 2026 (36 markets), 80.6% of the online population aged 10-65 plays games. Only 48.3% of players call themselves gamers, though.
+48.2% of players are women. 76.9% of players play on mobile, 45.4% on PC, and 45.3% on console. 45.6% of respondents watched gaming live streams in the past year.
+A word from our sponsor
+You found the right contractor, and they said yes. Now there’s a contract to draft, an NDA to sign, and a cross-border payment to set up. Mellow handles all of it in one flow — contracts with IP and NDA clauses, compliant payments, and every document in one place.
+See how it works →
+The most-played genres are adventure (44.2%), puzzle (38.6%), and shooter (37.1%).
+Most often, premium PC and console games are bought after waiting for a good offer or discount: 38% of buyers do this. 31% buy a bundle at launch, and 28% pre-order.
+New Releases and Friendslop
+From January to September, games released in 2026 accounted for 30.4% of digital PC and console revenue across six Western markets. A year earlier, the new-release share for the same period was lower, at 27.0%. Total revenue was nearly flat over the period (+1.0%), and GTA VI pre-orders drove part of the growth.
+Revenue spread across more games. The top 20 titles’ share fell from 43.1% to 38.1%.
+Tomodachi Life: Living the Dream was the top-earning new release of H1’26. It’s important to note, though, that the sales data covers only six markets.
+On PC, Forza Horizon 6, Subnautica 2, and Crimson Desert led new releases from January to September. In September, its launch month, Wardogs narrowly beat Fortnite to become the month's highest-earning PC game.
+181 new PC releases earned more than $1 million from January to September, up from 156 a year earlier, despite fewer launches this year.
+❗️Newzoo defines friendslop as low-cost, PC-first co-op games built to play with friends: Lethal Company, R.E.P.O., PEAK, Schedule I, and Meccha Chameleon. There is no industry definition, so the company tracks a basket of 24 titles.
+From January 2024 to October 2026, these games earned about $690 million in digital revenue across six Western markets.
+In 2025, friendslop games earned $339 million with an average MAU of 9.5 million. In the first ten months of 2026, they earned $237 million, still well below last year’s full-year total. Average MAU, meanwhile, grew to 10.6 million, with a record 19.6 million in August.
+Nine of the 24 titles Newzoo tracks launched in 2026. Schedule I, R.E.P.O., and PEAK account for nearly half of the revenue.
+A typical title earns about 60% of its total revenue in its first three months.
+According to Newzoo, people play friendslop games with the same group of friends. As of August 2026, 58% of PEAK players on Steam had also played R.E.P.O., and about half the players of PEAK, R.E.P.O., Schedule I, and Chained Together had played Lethal Company. Normally, popular PC games share 8.5% of their audience.
+Source
+Games and Numbers (December 2 — December 15, 2026)
+GTA VI
+According to Alinea Analytics, Rockstar Games' GTA VI sold 60 million copies in 21 days
+. GTA V took 869 days to reach this milestone. Rockstar hasn't updated its official figures since the first day of sales.
+A word from our sponsor
+The right artist for your game rarely lives down the street. Mellow takes distance out of the equation: contracts with IP and NDA clauses, cross-border compliance, and payments, all in one flow. Hire for talent, not for location.
+See how it works →
+According to Circana, GTA VI has become the best-selling physical game of 2026 in the US
+. It took just three days. This is the country's biggest physical launch since The Legend of Zelda: Tears of the Kingdom in 2023, both in copies and in revenue. And there's no disc in the box, only a download code.
+According to Sensor Tower, the daily audience of all other games fell by 38% on PlayStation and by 25% on Xbox in the 11 days after GTA VI's release
+. Call of Duty lost 56% of its players on PlayStation and 48% on Xbox.
+PC/Console games
+HITMAN World of Assassination by IO Interactive has surpassed 28 million copies sold and reached 88 million players
+. The studio's next goal is 100 million players.
+Capcom's Street Fighter 6 has sold over 8 million copies
+. The game came out in June 2023, and the latest million copies took about half a year to sell.
+Crimson Desert by Pearl Abyss has surpassed 7 million copies sold
+. The game came out in March 2026, and 2 million copies were sold in the first 24 hours.
+Drunken Goddess Reflux by Alliance Arts and WHO YOU sold over 2 million copies in four days
+. It's Russian roulette with a demoness for $4.99. By release, the game had gathered one million wishlists.
+Onimusha: Way of the Sword by Capcom has been bought over 2 million times
+. The game came out in September 2026. It's the first full-fledged entry in the series in 20 years.
+Professor Layton and the New World of Steam by LEVEL5 sold over 500 thousand copies within a day of release
+.
+Mobile games
+According to Sensor Tower, Candy Crush Saga by King has earned over $15 billion from in-app purchases
+. It took a little over 14 years. Among games, only Honor of Kings had passed this mark before.
+According to AppMagic, Infinity Nikki by Infold Games generated $67.9 million in net mobile revenue over two years
+. China accounted for 61% of it. The estimate does not include the PC and PS5 versions or the web shop.
+Tools and platforms
+According to COREBLAZER, over 50 million people in China use Steam every month
+. During major holidays, the audience approaches 100 million. COREBLAZER is Hypergryph's investment arm.
+Events
+Drake's concert in Fortnite drew over 19 million concurrent players
+. Epic Games calls it the biggest event in the game's history. The previous record was 15.3 million at the Galactus event in 2020.
+Sulka Haro: Steam Sales Have Become 66% Less Effective Since 2020
+Sulka Haro collected the full Steam price history (via IsThereAnyDeal) for 602 paid games released between January 2017 and May 2025
+. Every game in the sample has at least 1,000 reviews. The author measures the effect of discounts by the growth in new reviews (as an indirect marker of sales growth) and in average concurrent players from SteamCharts, relative to the game’s normal level. The sample includes 25,135 discounts.
+How Discounts Work
+During Steam seasonal sales, 90%+ of games in the sample are discounted. That figure hasn’t changed since 2019. On ordinary days, however, discounts have become more common: in 2017-2018, 6% of games were discounted on a regular day; in 2026, already 19%.
+A word from our sponsor
+If a contractor drew it, the answer depends on the contract — and without one, it might not be you. Mellow contracts cover IP rights and NDAs from day one, so every asset belongs to your studio and your project stays confidential. Payments and compliance run in the same flow.
+See how it works →
+Valve has also moved the Autumn Sale. Until 2024, it ran around US Thanksgiving; in 2025 and 2026, from late September to early October. Late November now only has Black Friday deals.
+The bigger the discount, the more sales, but with diminishing returns. A two-week 20% discount adds ~35% to the month’s new reviews; 40% adds ~40%; 70% adds ~50%; and 80%+ adds ~80%. Concurrent players follow the same pattern, but about a third weaker.
+During the sale itself, daily sales grow 1.8x at 20% off and 2.7x at 84% off. At 20% off, a game earns ~40% more per day than at full price. At around 40% off, revenue is about the same as without a discount. At 50% off or more, the game earns less: a third less at 68% off, and less than half at 84% off.
+❗️The author assumes that discount buyers leave reviews as often as full-price buyers. If people who buy a game at a big discount review less often, those discounts actually work better than these numbers show.
+Haro notes that SteamSpy’s old claim that “50-79% discounts work best” doesn’t hold for the games in the sample today.
+A big discount doesn’t build a lasting audience. A discount of more than 75% lifts concurrent players by ~48% in the sale month, and a discount of up to 25% by ~26%. But by the next month, the difference is gone: in both cases, players are only ~7% above normal. By the second month, everything is back to normal.
+New reviews stay higher after big discounts (+15% the next month vs. +4% after small ones). But the author isn’t entirely sure what this is related to.
+Discounts Have Become Less Effective
+For games aged 1-3 years, a two-week 40% discount lifted concurrent players by 84% in 2018, 95% in 2019, and 74% in 2020. In 2021, it was just 26%, and since then the figure has stayed in the 20-32% range.
+The drop happened over about a year. In the first half of 2020, the post-discount player lift was 75-86%; in the second half, 56%; in H1’21, 42%; and from H2’21 on, around 20%.
+The author rechecked the results, controlling for game age and sample selection, and separately for reviews and players. The picture doesn’t change.
+Big games were hit hardest. Before 2021, a discount lifted players by 117% for AAA games and by 136% for the biggest launches. Now the lift is 21-28% for games of any size. For small projects, it fell from 49% to 24%.
+By discount size, discounts of 26% to 75% lost the most. They used to lift players by 73-101%; now you can expect 25-29%. A 20% discount gives almost the same result.
+The effectiveness of seasonal-sale discounts and of developers’ own discounts fell by the same amount: from an 85% player lift to +29%, and from 75% to +25%, respectively.
+The most popular explanation is simple: the drop in effectiveness comes from growing supply. From January to October 2026, 23,565 games were released on Steam, and ~28,000 are expected for the full year. October 2026 set a record with 4,026 releases.
+But the author found no link between the number of releases and the drop in discount effectiveness. Besides, most of the growth in new releases came after effectiveness had already fallen.
+More discounts outside seasonal sales don’t explain the drop either: the number of other games on sale on the same days has no effect.
+Looking at changes to Steam, the personalized pages for the 2020 Autumn and Winter Sales launched around the same time as the drop. But they exist only during seasonal sales, so they don’t explain the drop in discount effectiveness outside events. Steam also launched a new recommendation algorithm in March 2020.
+Growing supply is even clearer in Steam Next Fest. The 2022 festivals had ~630 to ~1,000 demos; October 2026 had 7,240 games (65% more than June). Most of the growth came in 2024 and later, so it doesn’t explain the drop in discount effectiveness either.
+Because of the flood of games, Valve canceled the February 2027 Next Fest. The next festival will take place in June.
+When and How to Discount
+Seasonal sales don’t lift players for games that aren’t discounted. Haro looked at 31 Summer, Autumn, and Winter Sales since 2017. In sale months, players were, on average, 1.8% lower than in neighboring months in 2017-2020, and 4.3% lower in 2021-2026.
+Reviews are a different story: in 2018-2019, their number grew by up to 320% in sale months. But this is largely due to Steam quests. For example, to level up the Steam Awards 2019 badge, you had to nominate a game, play it, and write a review.
+If a game is discounted during a seasonal sale, it gets about the same lift as from a discount of the same size outside a sale (+43% vs. +37% in reviews). So a seasonal sale mostly decides when a game gets the lift, not how big the lift is.
+The median game first cuts its price 64 days after launch (not counting launch discounts). Of 599 games, 459 did so within the first three months, 109 after 3-6 months, and only 31 later. So this data can’t tell when the first discount works best.
+The younger the game, the better a discount works. In the first five months after launch, a discount increases new reviews by 71%; after four years, it increases them by only 22%.
+The first discount works better than later ones. It brings ~28% more reviews (and 15% more players) than subsequent discounts of the same size.
+If a discount makes the game cheaper than ever before, reviews grow 63%. If the game has already sold at that price, reviews grow by only 34%. Each additional discount in the previous 12 months reduces the next one's effect by about 1.8 percentage points.
+An own discount shortly before a seasonal sale (within 60 days) doesn’t hurt. Such games got a 41% player lift during the sale, vs. +36% for games without a recent discount. So the difference is within the margin of error.
+Haro also tested several popular pieces of advice. Discounts don’t train players to wait for sales: sales don’t dip before a discount. Players who bought a game at a discount, however, rate it slightly worse. In sale months, the share of positive reviews is on average 0.6 percentage points lower.
+Small projects get more out of discounts than big ones: player lift is +40% for small projects vs. +22% for big projects. Indie games get +33%, and AAA games +19%.
+For big and mid-sized projects, a discount in the first months after launch lifts players by ~60%; a discount between six months and four years raises players by ~30%; and after that, by only 5-9%. For small games, it’s the opposite. In the first months, discounts have almost no effect; from six months to four years, +29%; after four years, +44%. The author suggests that almost everyone hears about a big game at launch, while a small one keeps finding new audiences for years.
+In the first year, publishers most often run their first discount 1-3 months after launch (163 games) or discount at launch (158 games). A separate group is 127 games that came out of Early Access. 91 games kept full price for more than three months, including Elden Ring, Baldur’s Gate 3, Helldivers 2, and Black Myth: Wukong. Haro notes that these are mostly the year’s top hits, which can afford to do so.
+Publishers now hold full price longer. Among AAA games released in 2017-2018, 73% dropped to half price within their first year. Among 2023-2024 releases, 42% did. The median time to a 50% discount grew from 8 to 13 months.
+Launch brings an ever-larger share of the audience. For games released in 2017, the audience that arrived in the first two months after launch accounted for 15% of total players over the first two years, and 62% including the audience that came through discounts. For 2024 games, it’s 47% and 31%, respectively.
+Launch discounts have become the norm for indie and AA games. In 2017-2018, ~40% of indie games launched with one; in 2024-2025, already ~70%. For AA, the share grew from about 25% to almost 66%. AAA games almost never do it. The median launch discount is 15%.
+Games that left Early Access with a discount grew their players 5.1x vs. Early Access in the month of their 1.0 release. Without a discount, 2.8x.
+But a launch discount (without Early Access) doesn’t seem to have a noticeable effect. Games with and without a discount sell about the same over two years.
+The author’s recommendations: don’t expect a discount to help a bad game, don’t hold full price too long, keep most discounts at 50% or less, and with each new discount, drop the price below the previous discount to maximize the effect.
+Source
+AppsFlyer: Mobile Marketing Trends in 2026
+AppsFlyer analyzed 67 billion paid installs (January–October 2025 and January–October 2026), 108 billion retargeting conversions, and 45,000 apps.
+2026 spend is a projection: actual data from January 1 to November 20, plus an estimate for the rest of the year based on the same days in 2025. AppsFlyer calculates the total market size based on its market share (using Sensor Tower data).
+User Acquisition Spend
+UA spend across all mobile apps will reach $102 billion in 2026 (+20% YoY). iOS will account for $51.5 billion, and Android for $50.6 billion.
+A word from our sponsor
+You found the right contractor, and they said yes. Now there’s a contract to draft, an NDA to sign, and a cross-border payment to set up. Mellow handles all of it in one flow — contracts with IP and NDA clauses, compliant payments, and every document in one place.
+See how it works →
+Games will spend $41 billion on user acquisition (+32% YoY), and non-gaming apps will spend $61.1 billion (+12% YoY).
+❗️In its
+January report
+, AppsFlyer estimated games’ UA spend in 2025 at $25 billion. The company now uses a new methodology, which puts 2025 at ~$31 billion. So the numbers from the two reports can’t be compared directly.
+Games’ ad spend is growing at nearly the same rate on both platforms. In 2026, it will reach $22.6 billion on iOS (+31.5% YoY) and $18.36 billion on Android (+32.49% YoY).
+Lifestyle & Puzzle (+46% YoY) and Casino (+37% YoY) drove the growth in games. However, Action & Strategy marketing budgets fell 4% YoY.
+One of the main reasons for the growth in spend is more expensive traffic. On a like-for-like basis, CPI grew 37% YoY in games and just 4% in non-gaming apps. Average CPI across all apps rose from $1.12 to $1.41 (+26% YoY).
+CPI in games is growing faster than marketing spend. Most likely, games will get no more paid installs for this money than last year. For comparison,
+Adjust
+reports that CPI in games had already grown 30% in 2025.
+❗️Meanwhile, games’ store revenue is declining. According to
+Sensor Tower
+estimates, mobile games’ IAP revenue fell 6.9% YoY in Q3’26, and downloads fell 8% YoY. However, Sensor Tower doesn’t count D2C payments or ad revenue.
+AppsFlyer also links the growth in UA spend to AI: apps have become easier to make, and competition for users has intensified. Sensor Tower estimates that ~560,000 new apps were released on the App Store in H1’26, twice as many as a year earlier. Downloads grew just 2% over the same period.
+❗️The country numbers cover all apps, not just games.
+Among the 15 countries in the report, companies spend the most on UA in the US: $41.4 billion. Japan is second ($6.1 billion), and Germany is third ($4.27 billion).
+Spend is growing fastest in Mexico (+91.37% YoY on iOS and +41.63% YoY on Android) and Brazil (+83.75% YoY and +41.53% YoY, respectively). In the US, spend grew 39.26% YoY on iOS and 12.39% YoY on Android.
+On iOS, Canada saw the biggest drop (-29.39% YoY). On Android, spend fell in India (-12.79% YoY), the Philippines (-12.54% YoY), and Vietnam (-10.83% YoY).
+AppsFlyer expects UA spend to keep growing in 2027, but more slowly than in 2026.
+Retargeting
+Retargeting spend across all apps will reach $40.3 billion in 2026 (+51% YoY). Shopping apps account for about half of it ($20.4 billion). AppsFlyer notes that Meta drove most of the growth.
+Games will spend $2.4 billion on retargeting in 2026 (+83% YoY): $1.27 billion on iOS (+122.57% YoY) and $1.14 billion on Android (+52.31% YoY).
+Despite the rapid growth, retargeting accounts for less than 6% of games’ total marketing spend. For non-gaming apps, it’s ~38%.
+ChatGPT Ads
+ChatGPT ads opened to advertisers in February 2026. AppsFlyer has been collecting data on them since July.
+Installs from ChatGPT ads grew 182% in October vs. September and 2,095% vs. August. But this growth comes from a very low base. Ads account for only ~9% of ChatGPT installs; the remaining ~91% are organic.
+Software accounts for 42.2% of installs from ChatGPT ads (I’m not quite sure what AppsFlyer includes in this category). Jobs & Education (9.8%) and Finance (9.8%) apps follow.
+Games account for only 1.1% of installs, the lowest share among the categories in the report. AppsFlyer suggests that ad formats are the reason. Games buy traffic mostly through video and playables, and ChatGPT doesn’t offer them yet.
+By country, the US (27.2%), India (24.2%), and Brazil (10.1%) lead.
+Cross-Platform Players and Web
+AppsFlyer defines cross-platform users as those active on more than one platform: mobile apps, web, CTV, PC, or console.
+In games, cross-platform users make up 9.2% of the audience but generate 32.2% of revenue. In non-gaming apps, they make up 6.9% of users and generate 18.5% of revenue.
+APAC has the highest share of cross-platform players (11.4%) who generate 37.7% of revenue. In North America, 6% of players generate 25.7% of revenue; in EMEA, 6.5% of players generate 25.6%. The report has no gaming data for LATAM.
+❗️The most engaged users are more likely to play on several platforms. They might have paid more than others anyway.
+The conversion data below covers October 6 to November 4, 2026.
+In mobile games, 59% of conversions are new users from paid traffic, and 36% are new users from organic. Retargeting accounts for just 4.9%.
+On the web, however, retargeting accounts for 58.2% of games’ conversions. Organic brings in 27.8%, and paid traffic 14%. The picture is the same in APAC, North America, and EMEA.
+AppsFlyer suggests that existing players return on the web through web shops, CRM campaigns, and login links. Mobile devices bring in most of the new users.
+AI Agents
+AppsFlyer looked at which AI agents users create in its Agent Hub service.
+Marketers most often create agents for retention and funnel analysis (18.4%), executive reports (15.8%), geo and market analysis (13.2%), and anomaly detection (13.2%).
+~32% of agents monitor metrics and send an alert if something goes wrong. Another ~12% recommend which channels to scale and which to cut.
+AppsFlyer expects agents to start changing bids and campaign settings on their own in 2027. eMarketer forecasts that ad buying through AI agents in the US will exceed $5 billion in 2027.
+Source
+Sensor Tower: Gaming Market Predictions for 2027
+Sensor Tower released a report with seven predictions for 2027, covering AI, mobile apps, and games. As usual, I’m focusing on games and will only briefly touch on the other segments.
+2026 figures include Sensor Tower’s projection through the end of the year.
+PC and Console
+Data from Video Game Insights (Sensor Tower). Only premium games on Steam, PlayStation, and Xbox are included.
+In November 2026, when GTA VI launched, premium games on consoles earned $5.77 billion, 289% more than in October. PlayStation accounted for $4.36 billion, and Xbox for $1.41 billion.
+A word from our sponsor
+The right artist for your game rarely lives down the street. Mellow takes distance out of the equation: contracts with IP and NDA clauses, cross-border compliance, and payments, all in one flow. Hire for talent, not for location.
+See how it works →
+Premium games on Steam earned $915 million in November, down from $1.08 billion in October. But GTA VI isn’t available on Steam.
+Steam’s share of premium game revenue will fall to 41% in 2026 (from 46.1% in 2025). Sensor Tower expects GTA VI console sales to decline in 2027, bringing Steam’s share up to 48%.
+By units sold, Steam’s share grew to 62% in 2026 from 57.9% a year earlier. The forecast for 2027 is 65%.
+❗️It seems that Steam’s revenue share was calculated without Xbox, even though the chart lists all three platforms. Based on the monthly revenue in the same report, Steam had 43% in Q2’26, while the chart shows 53.3%. That number is valid only by comparing Steam with PlayStation.
+Mobile Game Web Shops
+Sensor Tower tracks 343 mobile game web shops in the US. All revenue below is monthly and comes only from US web shops. Web shop revenue data is based on the company’s own methodology.
+Sensor Tower estimates that 124 mobile games earned between $100,000 and $1 million through web shops in October 2026. In January 2024, 45 games earned that amount.
+Another 44 games earned between $1 million and $5 million, and 15 games earned more than $5 million. In January 2024, there were 10 and 3 such games, respectively.
+By December 2027, 228 games are forecast to earn more than $100,000 a month through web shops (+20% YoY). Growth will slow down: in 2026, the number of such games will grow 56%, from 122 to 190.
+Most of the growth will come from the middle segment. The number of games earning between $100,000 and $1 million will reach 158, up 29 from December 2026. The number of games earning more than $1 million will grow by 9.
+More than a third of the games earning over $1 million a month through web shops are casino games. There were 22 of them in October 2026, up from 11 a year earlier.
+RPG and Puzzle follow (8 games each), and Strategy is third (7 games). In early 2024, none of them were puzzle games.
+Mobile Game and App Releases
+In 2026, 3.55 million new apps and games will be released on the App Store and Google Play, 2.5 times as many as in 2025 (1.43 million). In 2027, Sensor Tower expects 6.75 million releases (+90% YoY).
+Looking back to 2012, the previous record was set in 2017, with 2.72 million releases. AI is the main driver of growth in the number of apps.
+In 2026, ~674,000 games will be released, more than three times as many as in 2025 (~205,000). The forecast for 2027 is ~1.6 million.
+Games are the largest category by release count on both stores. On Google Play, game releases will grow 261% in 2026, the fastest growth among the top 15 categories. On iOS, it will grow 215%.
+❗️That hasn’t led to more downloads, though. According to Sensor Tower data, mobile games were downloaded 40.6 billion times in January–November 2026 (-9.7% YoY). And the number of new games with more than 1 million downloads is almost the same as a year ago: 870 vs. 875.
+Beyond Games
+People will spend 99.5 billion hours in generative AI mobile apps in 2026, twice as many as in 2025 (47.7 billion hours). Growth is forecast to continue in 2027, reaching 168 billion hours (+69% YoY).
+By the end of 2027, generative AI apps will account for 3.3% of all time spent in non-gaming apps. Only social networks and utilities will have a larger share. Social networks’ share, meanwhile, will fall below 70%.
+Gaming companies don’t advertise much on ChatGPT yet. In 2026, they account for 1.3% of ad spend on the service in the US. For comparison, games account for 6% of all digital ad spend in the country. Sensor Tower expects their ChatGPT share to grow to 2.1% in 2027.
+In October 2026, prediction market apps (Kalshi, Polymarket) were opened 432 million times in the US, almost 8 times as many as a year earlier. The forecast for 2027 is more than 8 billion sessions. That is about a third of all sportsbook and prediction market sessions, up from 15.9% in 2026.
+However, sportsbook apps are opened less often: 1.83 billion sessions in October 2026 vs. 2.47 billion a year earlier.
+By US downloads, Kalshi and Polymarket overtook all sportsbook apps in 2026. According to Sensor Tower data, Kalshi was downloaded 18.6 million times in January–October, Polymarket 8 million times, and DraftKings 5.2 million times.
+Source

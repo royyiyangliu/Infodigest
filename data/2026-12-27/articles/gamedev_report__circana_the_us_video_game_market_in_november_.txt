@@ -1,0 +1,55 @@
+Source  : GameDev Report
+Title   : Circana: The U.S. Video Game Market in November 2026 | GameDev Reports is powered by Mellow
+Date    : 2026-12-21 13:40 UTC
+Link    : https://gamedevreports.substack.com/p/circana-the-us-video-game-market-f7d
+────────────────────────────────────────────────────────────
+
+Circana data on the U.S. market. Mobile numbers provided by Sensor Tower.
+Market
+In November 2026, Americans spent $7.135 billion on games (+31% YoY). That’s an all-time November record; the previous one was set in 2020 ($6.97 billion). The main drivers of this success were GTA VI and The Legend of Zelda: Ocarina of Time.
+A word from our sponsor
+You found the right contractor, and they said yes. Now there’s a contract to draft, an NDA to sign, and a cross-border payment to set up. Mellow handles all of it in one flow — contracts with IP and NDA clauses, compliant payments, and every document in one place.
+See how it works →
+Americans spent $5.656 billion on content (+27% YoY).
+Console game spending grew 140% YoY. The growth was partially offset by an 18% drop in mobile game spending, according to Sensor Tower.
+❗️I’ll note again that part of mobile revenue is missed because of D2C’s growing popularity. The real picture for content is likely better than these numbers show.
+The U.S. market declined for five months in a row, from June to October. In November, it returned to growth for the first time since May.
+Over the first 11 months of 2026, Americans spent $52.418 billion on games. That’s almost the same as in the same period of 2025 ($52.515 billion). After October,
+the gap was 4%
+.
+Over 11 months, Americans spent $45.7 billion on game content (-0.5% YoY). After October, the gap was also 4%.
+❗️In February, Circana
+forecast
+that the U.S. market could beat its all-time record from 2021 ($61.7 billion) in 2026. To get there, Americans would need to spend more than $9.28 billion on games in December. In December 2025, they spent $7.765 billion. So the record will most likely stand.
+Hardware and Accessories
+In November, Americans spent $1.075 billion on gaming hardware (+56% YoY).
+In November 2025
+, hardware spending was at its lowest since 2005.
+Over 11 months, Americans spent $4.337 billion on gaming hardware (+3% YoY). After October, the gap with last year was 8%, so the segment moved into positive territory in just one month.
+Nintendo Switch 2 dollar sales grew 82% YoY, PlayStation 5 26%, and Xbox Series 207%.
+Nintendo Switch 2 led in both units and dollars in November and over the first 11 months of 2026. PlayStation 5 ranked second by both metrics, and Xbox Series third.
+After 18 months on the market, the Nintendo Switch 2 installed base is 19% ahead of the original Nintendo Switch over the same period.
+It is now the fifth-fastest-selling platform in U.S. history, behind Wii, Game Boy Advance, Game Boy Color, and PlayStation 2. At the end of 2025, Switch 2
+was the fastest-selling home console
+in the country’s history.
+Accessories spending grew 22% YoY in November to $403 million. Over 11 months, Americans spent $2.381 billion on accessories (+2% YoY).
+Piscatella separately compared
+the average selling price of a new home console in the U.S. (excluding portables). In November 2003, an Xbox sold for $176 on average, a PlayStation for $157, and a Nintendo console for $97.
+In November 2026, the average price of an Xbox was $655, a PlayStation $628, and a Nintendo console $498.
+Even adjusted for inflation, console prices have at least doubled. Adjusted for inflation, November 2003 prices in 2026 would be $321 for an Xbox, $286 for a PlayStation, and $177 for a Nintendo console. As we can see, real prices today are much higher.
+Game Sales
+❗️Circana uses a methodology that combines projected estimates with actual sales. Mobile games and DLC are not included in the charts.
+GTA VI was the best-selling game of November in the U.S. According to Circana, it was the biggest video game launch in the country’s history in dollar sales.
+The game launched on November 19, but it has already become the best-selling game of all time on both PlayStation 5 and Xbox Series (in dollar sales).
+❗️GameDiscoverCo
+estimates
+that GTA VI sold 58.5 million copies worldwide in November: 45.5 million on PlayStation and 13 million on Xbox.
+The Legend of Zelda: Ocarina of Time remake took second place. Nintendo itself
+reported
+that the game sold 5.2 million copies in its first four days.
+Only two new releases made November’s top 10; in October, six did. Call of Duty: Modern Warfare 4 dropped from first to third.
+In the November chart, Donkey Kong Bananza climbed from 34th to seventh. GTA V rose from 18th to ninth, most likely on the back of the GTA VI launch.
+GTA VI immediately took the top spot in the year-to-date ranking for 2026. NBA 2K27 and Resident Evil: Requiem follow.
+The Legend of Zelda: Ocarina of Time debuted at fourth for the first 11 months. Call of Duty: Modern Warfare 4 climbed from 13th to fifth, while 007 First Light dropped from third to sixth.
+Source
+To receive new posts and support my work, consider becoming a free or paid subscriber. Paid subscribers have access to the GameDev Reports MCP & a set of additional features.
