@@ -1,0 +1,21 @@
+Source  : GameDev Report
+Title   : GameDev Reports Premium (21.12.26 - 27.12.26) - Destiny: Rising is sunsetting soon
+Date    : 2026-12-27 10:30 UTC
+Link    : https://gamedevreports.substack.com/p/gamedev-reports-premium-211226-271226
+────────────────────────────────────────────────────────────
+
+Hey everyone! I hope you are having a great holiday season with your important and loved ones. This is the last Premium issue of the year, and I want to thank you for supporting GameDev Reports. I want you to know that I value each and every one of you who are subscribed, and I am honestly humbled by the amount of support I’m getting. Thank you! I'll share a dedicated letter with the year’s results, where I’ll be more explicit about this year’s results (I know!) and plans for next year.
+Destiny: Rising - the numbers behind the shutdown
+NetEase’s Destiny: Rising closes on February 21, 2027
+, and
+Level Infinite and Gameloft’s Gangstar Mirage City on February 22
+. Both were first shown in October 2024; each has a Chinese giant behind it (NetEase and Tencent), and neither has delivered what companies expected.
+I played a bit of Destiny: Rising at release. I think it’s well-built, at least. So I wanted to dive deeper into the game’s financial performance and see what data drove this decision.
+NetEase developed it under license from Bungie (NetEase also invested $100M+ in Bungie back in 2018), and development reportedly started in 2019 or 2020.
+Naavik estimated the development cost at “well over $100 million”
+. While it is hard to confirm or deny, given the game's size and development timeframe, this number might be somewhat accurate. If so, $21.4M of net store revenue covers about a fifth of it at best, before any marketing. The game launched worldwide except mainland China on August 28, 2025.
+September 2025 went fine with $10.5M in IAP net revenue. However, the game declined significantly very quickly; the first two months (through October) brought 76% of all the revenue the game ever made. For comparison, Diablo Immortal made ~$347M in its first 15 months, 16 times more than Destiny: Rising in the same period (Sensor Tower).
+Players were fairly positive, but
+there was little reason to spend
+: the gap between payers and free players was small, and duplicate characters didn’t provide much value in some endgame activities. Season 2 (November 2025) flopped, and the China version (Destiny: Stars), which launched on October 16, 2025, brought only ~$0.7M on iOS.
+Read more
