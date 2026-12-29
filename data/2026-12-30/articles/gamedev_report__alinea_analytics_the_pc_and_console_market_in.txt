@@ -1,0 +1,85 @@
+Source  : GameDev Report
+Title   : Alinea Analytics: The PC and Console Market in 2026 | GameDev Reports is powered by Mellow
+Date    : 2026-12-29 16:31 UTC
+Link    : https://gamedevreports.substack.com/p/alinea-analytics-the-pc-and-console
+────────────────────────────────────────────────────────────
+
+All numbers are Alinea Analytics estimates for Steam, PlayStation, and Xbox. Revenue is gross (before platform fees, taxes, and refunds). For paid games, they count only base game sales, excluding DLC; for F2P games, they include all revenue.
+❗️The data covers January 1 through December 7-16, 2026. The cutoff date varies by slide, so numbers for the same game may differ slightly.
+Top Games of the Year
+❗️Call of Duty: Modern Warfare 4 is not in the chart. It ships as part of Call of Duty HQ, so its actual sales are hard to calculate.
+GTA VI is the best-selling new game of 2026. By December 16, it had sold 61.8 million copies and earned over $5.4 billion. PS5 accounted for 76.5% of revenue.
+Around 1.2 million people have spent more than 100 hours in GTA VI. And the online mode and the PC version aren’t out yet.
+A word from our sponsor
+If a contractor drew it, the answer depends on the contract — and without one, it might not be you. Mellow contracts cover IP rights and NDAs from day one, so every asset belongs to your studio and your project stays confidential. Payments and compliance run in the same flow.
+See how it works →
+Meccha Chameleon is second (20 million copies), and EA Sports FC 27 is third (15.1 million copies). Meccha Chameleon’s developer
+reported 20 million copies back in August
+.
+Forza Horizon 6 sold 9.1 million copies and earned $595 million. This includes 1.3 million Game Pass subscribers who paid for early access ($81 million in total).
+9.4 million people played Forza Horizon 6 through Game Pass, making it the year's most popular subscription game. It comes to PS5 in Q1’27.
+According to Alinea Analytics, GTA VI reached 60 million copies in 21 days. GTA V took 869 days to reach a similar result.
+By peak MAU, Fortnite leads on both PlayStation and Xbox. GTA VI is second on both platforms, and Roblox is third.
+❗️
+Sensor Tower
+, by contrast, has GTA VI ahead of Fortnite (51.3 million MAU vs. 39.2 million). Sensor Tower uses average MAU across PC and consoles combined (for GTA VI, only the post-launch period), while Alinea Analytics uses the best month on each platform separately.
+On Steam, Counter-Strike 2 and PUBG hold the top two spots. Three 2026 releases made the Top 10: Meccha Chameleon (#3), Rob Run (#5), and How to Fish (#8).
+Among new indie games, Slay the Spire II earned the most on Steam: over $150 million. Meccha Chameleon is second, and Windrose, made by a studio from Uzbekistan, is third.
+At The Game Awards 2026, GTA VI won 8 of the 26 categories, including Game of the Year.
+GTA VI was watched for 246.7 million hours on Twitch. That’s 31% of all hours watched across the Top 20 new games of the year. Wardogs and EA Sports FC 27 follow.
+The most popular demos of the year are Bombanana! (9.1 million downloads) and Burglin’ Gnomes (8.8 million downloads). Marathon is third with 2.5 million downloads. In
+2025
+, Mecha Break led, with over 2 million people playing its demo.
+The Bombanana! demo came out on June 15, during Steam Next Fest. The game had 70,000 wishlists at the time, and by the day before release, the number had grown to 1.2 million. In its first 100 days, the game earned $11.9 million on Steam.
+Genres
+Noticeably more new Steam games now have the Cozy tag: their share grew from 3.3% in 2025 to 8.1% in 2026. The share of games with the Automation and Resource Management tags doubled.
+The share of games with the Artificial Intelligence tag grew 1.8x. Alinea Analytics notes that, along with AI, tags for genres well suited to AI-assisted development are growing too.
+3D fighters (-40%), Souls-likes (-37%), and VR games (-35%) lost the most share. However, the number of new games in these genres is about the same as a year ago. Overall, there are 60% more releases on Steam.
+Friendslop games did well again. In their first 100 days, Meccha Chameleon ($5.99) earned $90.8 million on Steam, and How to Fish ($7.99) earned $60.9 million. They rank 10th and 14th by revenue among all new games of the year.
+The rest earned much less. Gamble With Your Friends and Shift at Midnight each made just over $20 million in their first 100 days, and Machine Party made $15 million.
+New indie games are played primarily on Steam. There, 64% of people who played new releases launched them, compared with 18% on Xbox and 4% on PlayStation.
+Racing and sports remain console genres. New racing games were played by 33% of players on PlayStation, 32% on Xbox, and just 3% on Steam.
+RPGs, however, are now more popular on Steam (25% of players) than on PlayStation (12%) and Xbox (11%). A year ago, it was the other way around. Alinea Analytics attributes this to the releases of Aion 2, Heroes of Might & Magic: Olden Era, and Windrose.
+The Market
+By December 11, 2026, 34,017 games had been released on Steam. That’s 60% more than in all of 2025 (21,247 games). Most new releases don’t even sell 10,000 copies.
+PlayStation, however, had fewer releases: 2,267 games vs. 2,741 in all of 2025 (-17%). Alinea Analytics attributes this to Sony’s crackdown on low-quality games.
+❗️According to
+GameDiscoverCo
+, the number of PS4/PS5 releases in 2026, on the contrary, grew by 36% to 1,830 games. Without a clear understanding of the methodology, it’s hard to say why the numbers differ so much.
+By December 11, Steam had earned around $20 billion in 2026. That’s about the same as in all of 2025, and the winter sale isn’t included yet. In 2016, the platform’s revenue was around $4 billion.
+Steam’s peak CCU grew from 7 million in 2017 to 14.5 million in 2026.
+❗️Alinea Analytics counts only users who are playing, not everyone who is online. In April,
+Valve reported
+a peak of 42 million concurrent Steam users, 13.9 million of them in games.
+1,725 games released on Steam in 2025 sold more than 10,000 copies in their first year (+16% YoY). 49 games sold over a million copies. That’s a record for Steam, but only 0.2% of the year’s releases.
+On PlayStation, 352 games released in 2025 sold more than 10,000 copies in their first year, and 25 sold over a million. In 2016, almost half of the platform’s releases (48%) passed the 10,000 mark; in 2025, only 13% did.
+Countries
+Developers from the US earned the most from new Steam games in 2026 (~20% of revenue). Japan is second, and the UK is third.
+Sweden dropped from first place to seventh. In 2025, it also accounted for ~20% of new game revenue, with Battlefield 6, ARC Raiders, and R.E.P.O. contributing the most.
+Denmark rose from 19th to 9th, and South Korea from 11th to 5th. IO Interactive’s 007 First Light helped Denmark, and Crimson Desert and Aion 2 helped South Korea.
+Cyprus and Uzbekistan weren’t in last year’s Top 25, and now they rank 12th and 14th. This likely reflects Heroes of Might & Magic: Olden Era by Cyprus-based Unfrozen and Windrose by Uzbekistan-based Kraken Express.
+New games from Japanese developers earned $667 million on Steam. More than half of that ($342 million) came from four Capcom games, primarily Resident Evil Requiem ($213 million). Meccha Chameleon earned $93 million.
+Japan has ranked among the Top 3 developer countries on Steam every year since 2022.
+China’s median share of sales among the Top 25 new Steam games in 2026 is 11%. For some games, though, it’s much higher: Phantom Blade Zero (60%), Probably Stolen (50%), and Slay the Spire II (32%).
+After Black Myth: Wukong launched in August 2024, Simplified Chinese briefly overtook English in Steam user count. Its share is now back to 22%, the 2019 level. English is at 40%.
+❗️A year ago,
+Alinea Analytics
+called China Steam's largest market and emphasized the importance of the Chinese audience. Now the company writes that China shouldn’t be ignored, but its importance may be overstated. This is very different from the market narrative of recent years, and that’s interesting.
+Wishlists and Most Anticipated Games
+In 2026, a game needs ~410,000 wishlists to make Steam’s Top 100 by wishlists. In 2025, ~320,000 was enough, and in 2023, ~190,000.
+❗️At the same time, wishlists now convert to sales worse. According to
+How To Market A Game
+, 2020-2022 games sold a median of 0.45 copies per wishlist in their first month, while 2023-2025 games sold just 0.22.
+Three-quarters of the year’s Top 100 new games by revenue were in the wishlist Top 100 at launch. The exceptions include annual franchises (EA Sports FC 27), friendslop games (Gamble With Your Friends), and games released without a prior announcement (Librarian).
+Onimusha: Way of the Sword spent 21 months building wishlists and had 1.5 million by launch. Its demo was downloaded 2.5 million times. In the week after the demo came out, the game gained another 199,000 wishlists.
+The game sold 1.8 million copies, ~60% of them on PlayStation. Around 30% of its PlayStation and Steam players also played the demo, the highest share of any game. Capcom
+reported
+over 2 million copies sold, but Alinea Analytics doesn’t count Nintendo Switch 2 sales.
+Among 2027 games, God of War Laufey has earned the most from PlayStation pre-orders (~$20 million). Forza Horizon 6 and Final Fantasy VII Revelation follow. Fable is fifth, so the Top 5 has two Xbox Game Studios games.
+The previous game in the series, God of War Ragnarök, sold 20.1 million copies on PlayStation and earned $1.4 billion. The Steam version added another $71 million.
+Deadlock, Ark II, and Light No Fire have the most wishlists among unreleased Steam games. Games from EMEA account for 46% of the Top 100, the Americas for 30%, and Asia-Pacific for 20%.
+❗️The Witcher 4 isn’t on the chart yet, although Alinea Analytics writes in
+its newsletter
+that the game has over 1.6 million wishlists on Steam. That’s more than enough for the Top 100.
+Source
+To receive new posts and support my work, consider becoming a free or paid subscriber. Paid subscribers have access to the GameDev Reports MCP & a set of additional features.

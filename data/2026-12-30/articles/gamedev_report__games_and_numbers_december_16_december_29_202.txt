@@ -1,0 +1,38 @@
+Source  : GameDev Report
+Title   : Games and Numbers (December 16 — December 29, 2026) | GameDev Reports is powered by Mellow
+Date    : 2026-12-29 12:10 UTC
+Link    : https://gamedevreports.substack.com/p/games-and-numbers-december-16-december
+────────────────────────────────────────────────────────────
+
+PC/Console games
+ARK: Survival Ascended by Studio Wildcard has surpassed 7 million copies sold
+. The game came out in late 2023.
+IO Interactive's 007 First Light has sold over 5 million copies
+. The game came out on May 27, 2026. None of the studio's previous games sold this fast.
+A word from our sponsor
+The right artist for your game rarely lives down the street. Mellow takes distance out of the equation: contracts with IP and NDA clauses, cross-border compliance, and payments, all in one flow. Hire for talent, not for location.
+See how it works →
+Capcom's Pragmata sold over 3 million copies in eight months
+. The first 2 million copies were sold in 16 days.
+Mortal Shell II by Cold Symmetry and Playstack has sold over one million copies in the four months since release
+. According to Gamalytic, Steam accounted for slightly more than half of the sales.
+Queen's Domain by Freshly Baked Games sold 500 thousand copies in 48 days
+. It's a fantasy action RPG from a small indie team.
+CD PROJEKT RED's The Witcher IV has been wishlisted over 2 million times
+. It gathered the first million in less than 24 hours after the new trailer at The Game Awards.
+Persona 4 Revival by ATLUS and SEGA has surpassed 2 million wishlists
+. The game comes out on February 18, 2027.
+Stranger Than Heaven by RGG Studio and SEGA has been wishlisted over 1.5 million times
+. That's a pre-launch record among all of the studio's games. It comes out on January 15, 2027.
+The BioShock remake by Lightkeeper and Certain Affinity gathered one million wishlists within a week of its announcement
+. The release is planned for early 2028.
+Saber Interactive's Star Wars: Knights of the Old Republic remake also gathered over one million wishlists in a week
+. The game doesn't have a release date yet.
+Exodus by Archetype Entertainment has been wishlisted over one million times
+. The demo was downloaded over 650 thousand times in a few days. The game comes out on April 7, 2027.
+According to Open World, Rockstar Games' GTA VI accounted for 55% of its players' gaming time in the third week after release
+. In the first week, it was 72%. Call of Duty has won back only 25% of this audience's hours, while Rainbow Six Siege has won back 99%. Not everyone returned to Siege, though: it has about a third fewer players, but each of them spends ~50% more time in the game.
+Events
+The Game Awards 2026 drew a record 205 million global livestreams
+. That's 20% more than in 2025. Peak concurrent viewership on Western platforms reached 5.7 million.
+To receive new posts and support my work, consider becoming a free or paid subscriber. Paid subscribers have access to the GameDev Reports MCP & a set of additional features.
