@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T00:30:31.072944+00:00",
+  "stats": {
+    "tweets": 3,
+    "podcasts": 0,
+    "articles": 3
+  },
+  "tweets": [
+    {
+      "author": "Aaron Levie",
+      "handle": "levie",
+      "summary_zh": "Box 首席执行官 Aaron Levie 提出“智能体苦涩教训”（agent bitter lesson）：为让 AI 智能体有效运作而搭建的脚手架，其半衰期之短前所未见，智能体架构大约每 **3-6 个月**就会发生根本性变化，因为最新模型能力会让许多“拐杖式”设计变得多余。他指出，**2 年前**的工作重心是约束智能体精确完成指定任务，而如今方向恰好相反——在安全前提下大幅扩展智能体的能力边界，才是多数智能体团队的新课题。他的建议是保持高度灵活的架构、对过往设计毫不留恋，一旦模型让某些耗费数个季度乃至数年构建的组件变得不必要，就应立即舍弃，否则几乎必然拖累智能体表现。"
+    },
+    {
+      "author": "Swyx",
+      "handle": "swyx",
+      "summary_zh": "Latent Space 联合创始人、AI Engineer 大会发起人 Swyx（@swyx）指出，Hacker News 的单机架构在过去 **10 年**完全未变，如今仍支撑着每日 **7000 万**次来自人类与 AI 智能体的访问。其硬件仅为一台 Intel Xeon E5-2637 v4（**3.5GHz**，**2 路 × 4 核 × 2 线程**）的 FreeBSD 服务器，数据用镜像 SSD、日志用镜像机械硬盘，是“极简架构亦可承载大规模流量”的典型案例。"
+    },
+    {
+      "author": "Peter Yang",
+      "handle": "petergyang",
+      "summary_zh": "产品经理、创作者 Peter Yang（@petergyang）认为，Claude Projects 非常适合编写应用和游戏，因为它支持同时并行开发多个功能；但对于知识型工作他并不看好，因为这类工作往往需要在单一线程上深入挖掘。他还批评 Reddit 上不少游戏玩家坚称“AI 做不出好东西”，认为这是一种近乎卢德主义的否认心态。"
+    }
+  ],
+  "podcasts": [],
+  "articles": [
+    {
+      "source": "GameDev Report",
+      "title": "Circana: NEX Playground Outsold XBOX During Black Friday Week | GameDev Reports is powered by Mellow",
+      "date": "2026-12-28 14:31 UTC",
+      "link": "https://gamedevreports.substack.com/p/circana-nex-playground-outsold-xbox",
+      "chars": 1996,
+      "summary_zh": "据 Circana 美国市场数据（截至 2026 年 11 月 28 日的黑五周，按销量份额计）：Nintendo Switch 2 是黑五周最畅销主机，占游戏硬件销量的 **45%**，较 2025 年的 **24%** 大幅提升；PlayStation 5 排名第二，份额 **21%**，而去年同期索尼以 **47%** 居首，份额大幅流失。\n\n主打体感、面向家庭的 NEX Playground 连续第二年位列第三，份额 **13%**（去年 **14%**），黑五周销量超过排名第四的 Xbox Series；初代 Switch 远居第五。需注意，Circana 硬件口径除任天堂、索尼、微软主机外，还包括即插即用设备（如 NEX Playground）、零售渠道 PC 掌机、Android 设备及街机，PlayStation Portal 计为配件。\n\nCircana 分析师 Mat Piscatella 认为 NEX Playground 的成功源于相对亲民的价格，消费者多将其作为给孩子和孙辈的礼物；他同时指出，今年供给约束对销量的影响远大于去年。\n\n从 11 月全月看：PS5 销量同比下降 **4%**，Switch 2 同比增长 **73%**，Xbox Series 同比增长 **147%**。对 PS5 和 Xbox Series 而言，《GTA VI》发售周的销量高于黑五周，部分买家可能提前购机而非等待折扣。11 月全月 Xbox Series 销量排名第三、领先 NEX Playground，与 2025 年 11 月的排序相反。\n\n投资视角：Switch 2 在美国旺季份额翻倍、PS5 份额腰斩，任天堂硬件周期强势；《GTA VI》带来的提前购机效应拉动了 Xbox 与 PS5 的 11 月需求，但也透支了黑五促销需求；低价家庭体感设备持续占据两位数份额，显示价格敏感型细分市场的存在。"
+    },
+    {
+      "source": "GameDev Report",
+      "title": "Ampere Analysis: More Than 350,000 PS4 Owners Upgraded to PS5 in the 12 Days After GTA VI's Release | GameDev Reports is powered by Mellow",
+      "date": "2026-12-28 08:30 UTC",
+      "link": "https://gamedevreports.substack.com/p/ampere-analysis-more-than-350000",
+      "chars": 2727,
+      "summary_zh": "GameDev Reports 援引 Ampere Analysis 数据，评估《GTA VI》对 PS5 换机的拉动效应（统计口径为激活 PS5 并开始游玩的 PS4 老用户，不含首次购买 PlayStation 的新用户）。\n\n**换机拉动有限，玩家多已提前换机**：GTA VI 发售后约 **12 天**内，超过 **35 万**名 PS4 用户升级到 PS5，比 **2024 年、2025 年**同期均高出 **70%**。黑五因素下，往年 11 月下旬换机量较 10 月 15 日–11 月 12 日约翻倍，而 2026 年增长超过 **3 倍**。但往年同期本就有约 **20.6 万**人换机，说明这 35 万中有一部分即便没有 GTA VI 也会升级。同时主机价格处于历史高位：Sony 于 **2026 年 4 月**全线上调 PS5 售价，基础版定价 **649.99 美元**（首发时 **499.99 美元**）。过去一年共有超过 **210 万** GTA VI 玩家从 PS4 换到 PS5，其中大多数在游戏发售前完成；这 210 万人中 **70%** 曾在 PS4 上玩过 GTA V 或 GTA Online。对比来看，GTA VI 首发 **4 天**内 PS5 玩家即超过 **3900 万**，35 万不足其 **1%**，印证了 S&P Global Market Intelligence 的判断：PlayStation 上的 GTA 用户大多已提前购入 PS5。\n\n**召回流失用户、高度挤占时长**：35 万换机用户中，**63%** 自 2026 年 8 月起未再玩过 PS4，**40%** 在此前 **12 个月**完全未在 PS4 上游戏，显示 GTA VI 把流失玩家拉回了 PlayStation。PS5 上的 GTA VI 玩家中，**三分之一**在前两周没有玩其他任何游戏；首发周玩家次周（11 月 23 日起）回访率达 **90%**；前两周 GTA VI 占 PS5 全部游戏时长的 **三分之二**。Circana 数据则显示首周 GTA VI 占 PS5 与 Xbox 游戏时长的 **40%** 以上，差异可能源于 Ampere 统计的是全部 PS5 用户还是仅 GTA VI 玩家这一口径。此外，2026 年 1–10 月 GTA V 与 GTA Online 在 PlayStation 上月均玩家达 **1100 万**，仅次于 Fortnite 与 EA Sports FC 26。\n\n投资视角：GTA VI 对 Sony 硬件销量的边际增量有限（换机需求多已前置），但对平台活跃度、用户召回与时长的提升显著，同时意味着对同期其他游戏的时长挤出效应明显。"
+    },
+    {
+      "source": "GameDev Report",
+      "title": "GameDev Reports Premium (21.12.26 - 27.12.26) - Destiny: Rising is sunsetting soon",
+      "date": "2026-12-27 10:30 UTC",
+      "link": "https://gamedevreports.substack.com/p/gamedev-reports-premium-211226-271226",
+      "chars": 2200,
+      "summary_zh": "GameDev Reports 年末付费刊（12.21–12.27）聚焦两款由中国大厂支持的手游关停事件：网易《Destiny: Rising（命运：群星）》将于 **2027 年 2 月 21 日**停服，腾讯旗下 Level Infinite 与 Gameloft 合作的《Gangstar Mirage City》将于 **2 月 22 日**停服。两款游戏均于 **2024 年 10 月**首次曝光，均未达到公司预期。\n\n《Destiny: Rising》由网易获 Bungie 授权开发（网易曾于 **2018 年**向 Bungie 投资 **1 亿美元以上**），据报道 **2019 或 2020 年**启动研发。Naavik 估算其开发成本“远超 **1 亿美元**”，作者认为考虑到体量和周期该数字可能大致准确；若如此，该游戏累计 **2140 万美元**的商店净收入最多只覆盖约 **五分之一**的研发成本，尚未计入营销费用。\n\n收入轨迹：游戏于 **2025 年 8 月 28 日**在除中国大陆外全球上线，**2025 年 9 月**内购净收入 **1050 万美元**，表现尚可，但随后迅速下滑——前两个月（至 10 月）贡献了生命周期总收入的 **76%**。对比来看，《暗黑破坏神：不朽》首 **15 个月**收入约 **3.47 亿美元**，是《Destiny: Rising》同期的 **16 倍**（Sensor Tower 数据）。\n\n失败原因：玩家口碑尚可，但付费动机不足——付费玩家与免费玩家差距小，重复角色在部分终局玩法中价值有限；**2025 年 11 月**的第二赛季遇冷；**2025 年 10 月 16 日**上线的国服版《Destiny: Stars》iOS 收入仅约 **70 万美元**。\n\n投资视角：大 IP 授权 + 高研发投入并不能保证手游商业化成功，付费设计与长线运营能力才是关键；该案例对网易海外 IP 合作项目的投入回报构成负面参考。（原文后续内容为付费墙，未获取。）"
+    }
+  ]
+}
