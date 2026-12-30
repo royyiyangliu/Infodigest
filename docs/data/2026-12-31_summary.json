@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-30T23:32:35.691631+00:00",
+  "stats": {
+    "tweets": 3,
+    "podcasts": 1,
+    "articles": 0
+  },
+  "tweets": [
+    {
+      "author": "Swyx",
+      "handle": "swyx",
+      "summary_zh": "Latent Space 创始人、AI 工程师社区意见领袖 Swyx（@swyx）抛出一个大胆论断：“人类水平的实时智能”是 AGI 的充分必要条件，慢速的 AGI 只能算人工智能而非“人工生命”。他认为 CoT/循环推理虽然每代都更高效，但对大众用户和深度同步协作而言是条死路；Codex、Claude Code 等编程智能体至今仍存在的“阻塞输入式上下文压缩”是必须在 2027 年淘汰的反模式，并认为本月 SkyDive、Thinky Interaction、Gemini Live 等发布标志着行业重新转向实时交互的正确方向。"
+    },
+    {
+      "author": "Guillermo Rauch",
+      "handle": "rauchg",
+      "summary_zh": "Vercel 首席执行官 Guillermo Rauch（@rauchg）判断个人计算正进入“Gentoo 式时代”：过去从源码编译整个系统因耗时过长只停留在小众，如今编程智能体可以为每个用户构建、加固并验证个性化软件，这不仅“酷”而且将成为必需——基础组件仍来自开源，但“最后一公里”的软件组合会让电脑更快、更定制、比不透明的第三方二进制更安全。他还观察到，令他印象深刻的 AI 成果几乎 100% 出自资深工程师之手，非专家往往卡在性能与可用性等“最后一公里”，AI 对专家呈现“强者愈强”效应。"
+    },
+    {
+      "author": "Garry Tan",
+      "handle": "garrytan",
+      "summary_zh": "Y Combinator 总裁兼首席执行官 Garry Tan（@garrytan）反驳“AI 让创始人过时”的观点，认为恰恰相反：AI 将在创业的大量工作上胜过人类，从而降低聚集资源与智力的门槛，催生更多创始人——只要足够在意一个问题，就离解决它、进而为他人解决它（即创业）只有一步之遥。他同时为 Scale AI 创始人 Alexandr Wang 辩护，称《纽约时报》标题断章取义，删去了 Wang 话中把自己也包括在内的“我们”。"
+    }
+  ],
+  "podcasts": [
+    {
+      "source": "Latent Space",
+      "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+      "date": "2026-12-29 21:57 UTC",
+      "duration": "",
+      "link": "https://www.youtube.com/@LatentSpacePod",
+      "summary_zh": "Latent Space 本期嘉宾为 Daily 联合创始人兼 CEO、开源实时 AI 编排框架 Pipecat 的作者 Kwindla Hultman Kramer。Daily 刚被 Deepgram 收购（两家同为 **2016 年** YC 冬季批次），他现任 Deepgram 开源负责人。主持人开场提到，Google、Thinking Machines、OpenAI 在 **3 天**内相继发布实时多模态/交互模型，实时交互竞赛已经开打。\n\n**行业与商业化**：Daily 的客户包括 Epic（远程医疗）、Adobe（播客）、Indeed（视频面试）及 Mercor 等数据标注公司。嘉宾称，硅谷 VC 认为企业语音是 LLM 中增速**第二快**的可变现场景，仅次于编程 agent，主要落在客服。但因偏企业端，在创业圈不太显眼。每期约**三分之一** YC 公司带语音 AI 成分。AWS、Nvidia、ServiceNow、Cisco、Salesforce 已统一采用 Pipecat；Pipecat 约 **9 个月前**采用量陡增，成为事实标准，现有约 **200** 个插件、**400+** 名贡献者。\n\n**模型层的缺口（核心观点）**：GPT-4.1 仍是生产环境语音中使用最广的模型（将于 2 月下线），因为它是最后一个非推理的 SOTA 模型。新模型即使关闭推理也常比它慢。语音要求首个回答 token 的 P95 延迟在 **1,500 毫秒**以内。大厂把 RL 资源押在推理、长任务和编程 agent 上，推理服务商也称“除编程 agent 外顾不上别的”，长多轮对话中的工具调用准确率训练数据不足。因此语音场景比其他场景更依赖开源权重模型：Deepgram 正对 Nemotron 3、Gemma 做后训练，已发布开源模型 Phone LLM；另看好 ServiceNow 的“音频输入、文本输出”路线。端到端 speech-to-speech 模型在指令遵循、工具调用、延迟、成本、可观测性上目前仍不及工程化的多模型管线，生产中很少用。\n\n**架构判断**：语音主循环绝不能阻塞，其余推理（大模型、护栏分类器、企业系统）在后台并行；thinker-talker 只是迈向模块化的一步。他新推“实时上下文标准”（RCS），用于在多个模型间共享上下文。他还批评所有通用公开基准“弊大于利”，企业落地靠前线部署工程师（FDE）和定制评测。\n\n**未来软件五大方向**：语音优先输入、大量子 agent/并行推理循环（模型取代正则等函数）、超长上下文、持续学习、生成式 UI。他认为语音领域提前踩过的坑（如非阻塞压缩）后来才被编程 agent 补上。\n\n**其他**：Deepgram 历史累计约 **600 亿**次转写推理请求，GTM 团队约 **150 人**；收购的关键条件是 Pipecat 保持开源、厂商中立，并将成立独立的 Pipecat 基金会。小型音频模型仅**数十亿**参数，用消费级 GPU 即可开展研究。"
+    }
+  ],
+  "articles": []
+}
