@@ -1,0 +1,67 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2026-12-31T23:32:34.932934+00:00",
+  "stats": {
+    "tweets": 9,
+    "podcasts": 1,
+    "articles": 0
+  },
+  "tweets": [
+    {
+      "author": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "summary_zh": "OpenAI Codex 负责人 Thibault Sottiaux 以自嘲式“道歉”回顾 OpenAI 12 月的密集发布：几周内连续推出 GPT-6.3 Astra、原生音频与视频理解、Codex Persistent 模式、Skydive、GPT-Live-1.2 和 GPT-Ada。他称为 Astra 提供了 **3 倍**使用额度，并多次亲自手动重置用户的速率限制，还调侃说宣布“年内最后一次重置”时其实已经排好了下一次。这条推文获得约 **2.9 万**点赞，反映出 OpenAI 年底仍在用发布节奏和慷慨的额度争夺开发者。"
+    },
+    {
+      "author": "Swyx",
+      "handle": "swyx",
+      "summary_zh": "Latent Space 主理人、AI Engineer 大会联合创始人 Swyx 公开批评 AI 文本检测工具 Pangram，称其误报率“高得惊人”，并质疑它宣传的“句子级检测”：要对一句话给出 **100%** AI 生成的置信度，需要的信息量远远不够，何况还得事先知道是哪个模型写的。他承认这门生意可能不错（a16z 也这么看），甚至可能是业内最好的，但认为大家太相信营销了，不该拿一个有缺陷的工具去围攻个人。另外，2027 年首场 AI Engineer 大会（伦敦）的分会场主题已经确定，包括 Evals、Graphs、安全、前沿 AI、主权 AI、Context（MCP）、Outcome Engines、可验证系统、System One 模型、产品工程和技术领导力。"
+    },
+    {
+      "author": "Amjad Masad",
+      "handle": "amasad",
+      "summary_zh": "Replit 首席执行官 Amjad Masad 直言，许多 AI 从业者“明确厌恶人类”，想摧毁普通人珍视的一切。他说这也是他为英伟达 CEO 黄仁勋辩护的原因：黄仁勋是少数坚持 AI 应当是人类控制、人人可用的工具，并认为 AI 安全是可解决的技术问题的领导者。他还认为，黄仁勋之所以被当成替罪羊，是因为政治建制派同样站在厌恶人类的立场上。"
+    },
+    {
+      "author": "Aaron Levie",
+      "handle": "levie",
+      "summary_zh": "Box 首席执行官 Aaron Levie 认为，编程是少有的、很难找到专家想回到过去的职业：过去写代码的大部分时间花在客户几乎感受不到价值的繁琐工作上，AI 让时间分配几乎完全倒了过来，人可以把精力集中在有意思的部分。软件交付给客户的速度也大大加快，反馈周期从以“月”计缩短到以“天”计。他说不是每个职业都能同样受益，但他已听到不少医生、建筑师、律师讲出类似经历，这些职业都有大量重复和长尾的事务性工作。"
+    },
+    {
+      "author": "Guillermo Rauch",
+      "handle": "rauchg",
+      "summary_zh": "Vercel 首席执行官 Guillermo Rauch 用可视化图表展示 Vercel 平台的 PR 合并量（每粒沙代表一个已合并的 PR），称 2026 年出现“巨大加速”，并预测 2027 年会更快。他还说已在相关安全指南页面更新最新建议，P-256/Ed25519 现已正式弃用。"
+    },
+    {
+      "author": "Dan Shipper",
+      "handle": "danshipper",
+      "summary_zh": "Every 首席执行官 Dan Shipper 在视频中逐条复盘自己一年前对 2026 年 AI 的预测，包括：2026 是“agent 原生软件”之年；AI 订阅会像手机流量套餐一样普及；知识工作者会离开终端；一个公司级 agent 胜过人手一个的个人 agent；AI 会创造更多工作而不是造成大规模失业。他也承认，关于 Cursor 的那条预测没说中。"
+    },
+    {
+      "author": "Peter Yang",
+      "handle": "petergyang",
+      "summary_zh": "产品经理、AI 产品类 Newsletter 作者 Peter Yang 提出与主流相反的看法：对大多数普通用户来说，“智能”远没有业内以为的那么重要，大家更想要智能“够用”但个性出色的 AI。这意味着消费级 AI 的竞争重点可能从基准分数转向产品体验和人格设计。"
+    },
+    {
+      "author": "Madhu Guru",
+      "handle": "realmadhuguru",
+      "summary_zh": "Google 产品负责人 Madhu Guru 提出，衡量 AI 对医疗影响的一个领先指标，可能是患者用 AI 研究病情后带去问医生的问题质量。他最近看了两位医生，带去 AI 辅助整理的研究资料，两位医生都认为其中一些意想不到的假设有道理，也认可建议检查项目的创造性，还要了他的详细笔记做后续跟进。他认为 AI 目前的影响主要在就医前段（患者自查、医患沟通、诊断探索），对健康结果的规模化影响需要更长时间才能衡量。"
+    },
+    {
+      "author": "Matt Turck",
+      "handle": "mattturck",
+      "summary_zh": "FirstMark Capital 合伙人 Matt Turck 指出头部机构的自我强化循环：常春藤名校录取最“预先验证过”的学生，顶级 VC 挑选履历最“好读懂”的创始人，顶级投行选择最可能被收购的公司。他认为这种“注定的成功”反过来又强化了机构品牌，如此循环往复。"
+    }
+  ],
+  "podcasts": [
+    {
+      "source": "Latent Space",
+      "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+      "date": "2026-12-30 22:38 UTC",
+      "duration": "",
+      "link": "https://www.youtube.com/@LatentSpacePod",
+      "summary_zh": "Commure 联合创始人兼 CTO Dhruv Parthasarathy 做客 Latent Space，从产业结构、AI 落地和公司战略几方面讲美国医疗如何被 AI Agent 改造。\n\n**公司演进**：前身 Athelas 约 9-10 年前成立，最初做 FDA 认证的居家血常规检测设备，服务化疗患者等人群。为让医生能对远程监测收费，公司自建计费系统，之后扩展为覆盖整个诊所运营的平台：计费、病历文档、EHR、接诊。**2023 年 10 月**与 General Catalyst 孵化、面向 HCA 等大型医院集团的 Commure 合并，两家规模接近（Commure 大约 **20%**），算对等合并。\n\n**行业痛点**：独立执业医生占比从 **2012 年约 60%** 降到 **2024 年约 42%**，原因是行政负担过重，加上医院收购门诊来控制转诊\"漏损\"（目标是把 **99%** 的诊疗支出留在自家网络内）。医疗成本的增长主要来自行政开支，医生实际收入经通胀调整后没涨多少。理赔一次通过率在管理良好的机构也只有 **80% 多**，**15%-20%** 的理赔被拒；高复杂度编码最多可拿到 **1.5 倍**支付。Medicare 回款约 **30 天**，商业险约 **15 天**，工伤险约 **60 天**。美国约 **50%** 的个人破产与医疗费用有关。\n\n**AI Agent 落地数据**：Commure 的 Agent 现在承担了大部分计费工作，约 **70%** 的申诉信由 Agent 撰写并发出，约 **90%** 的门户查询判定由 Agent 完成。保险方也在用 Agent 接电话，形成\"双边军备竞赛\"；不少保险合同禁止机器人外呼，所以电话自动化价值有限。真正的钱在于让理赔第一次就干净地提交，一旦进入来回拉扯，回收概率就快速下降。客户没有大规模裁掉计费团队，而是不用再招稀缺的计费人员也能扩张，人力转去前台和获客。\n\n**采购周期判断**：大型医院的采购由咨询公司推动。**2022-2024 年**的热点是 AI 环境病历记录（ambient scribe），这个赛道已被巨头和 EHR 吃下，单点创业公司没有机会了。语音 Agent 约 **18 个月前**才达到可用水平，过去 **6 个月**出现采购热潮。当前热点是 AI 原生计费（目标是计费人员效率提升 **10 倍**）和转诊管理。他预计未来 18 个月最大的采购周期会回到平台层，也就是 EHR：Epic 主要服务学术医疗中心和大医院，约 **50%** 的市场还在老旧 EHR 上，是 Commure 的目标。Commure 自称要做\"医疗界的 Apple\"，提供一体化平台。General Catalyst 收购的 Summa Health 已全面使用 Commure 的环境病历记录，作为前沿示范。\n\n**研发组织**：AI 让团队在错误方向上也跑得更快，坏决策的代价随之上升，所以更多时间花在产品和技术设计上。MVP 一天就能做出来，产品押注的确定性更高；岗位更偏通才。前置部署工程（FDE）团队已运作 **3 年以上**，对标 Palantir，要求把定制需求沉淀回平台，避免变成咨询公司。"
+    }
+  ],
+  "articles": []
+}
