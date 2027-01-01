@@ -1,0 +1,2025 @@
+Source  : Lex Fridman Podcast
+Title   : #508 – AI Breaking Cryptography, Encryption, Security, Hacking, Spying & Privacy
+Date    : 2026-12-31 23:31 UTC
+Link    : https://podcasts.apple.com/us/podcast/508-ai-breaking-cryptography-encryption-security-hacking/id1434243584?i=1000810350073&uo=4
+────────────────────────────────────────────────────────────
+
+[00:00] Speaker0: The following is a conversation with bruce schneier, a legendary cryptographer and security expert, and author of many books including a hacker's mind, and his classic book applied cryptography.
+[00:13] Speaker0: For more than 30 years, he has been studying how systems get broken, and how to make them more secure.
+[00:21] Speaker0: This is the lex friedman podcast to support it.
+[00:23] Speaker0: Please check out our sponsors in the description where you can also find links to contact me, ask questions, get feedback and so on.
+[00:31] Speaker0: And of course, one more thing, happy new year.
+[00:35] Speaker0: It is going to be a wild ride of a year.
+[00:39] Speaker0: The good news is we're in this together.
+[00:42] Speaker0: I love you all.
+[00:45] Speaker0: And now a quick few second mention of our sponsors, check them out in the description or at lex friedman.
+[00:51] Speaker0: com slash sponsors.
+[00:53] Speaker0: It is the best way to support this podcast.
+[00:56] Speaker0: We got give directly for direct cash donations crosby for contract review by ai and by human lawyers finn for customer service, ai agents element for electrolytes.
+[01:09] Speaker0: Blitz for code generation in large code bases and perplexity for curiosity-driven knowledge exploration.
+[01:19] Speaker0: Choose wisely, my friends.
+[01:21] Speaker0: And now, onto the full articles.
+[01:24] Speaker0: I try to make them interesting, but if you skip, if you must, please still check out the sponsors.
+[01:30] Speaker0: I enjoy their stuff, maybe you will too.
+[01:33] Speaker0: And on top of that, on this holiday season, i am grateful for their support.
+[01:38] Speaker0: Anyway, to get in touch with me for whatever reason, go to Lex Friedman dot com slash contact.
+[01:44] Speaker0: All right, let's go.
+[01:47] Speaker0: This episode is brought to you by give directly a nonprofit that lets you send cash directly to people in need.
+[01:54] Speaker0: It's the thing that's over and over and over again shown to actually work.
+[01:57] Speaker0: It is efficient.
+[01:59] Speaker0: No middleman, it's transparent.
+[02:02] Speaker0: The thing is philosophically spiritually, it's a beautiful thing.
+[02:08] Speaker0: It's basically trusting in and leveraging.
+[02:12] Speaker0: The fundamental wisdom inherent to all human beings, especially when it comes to optimizing their own basic, and we're talking about very basic flourishing, the kind of flourishing that is required to be a foundation of a life in which you can build something.
+[02:31] Speaker0: Special and grow as a human being.
+[02:34] Speaker0: As I said, researchers have studied no strings cash hundreds of times in hundreds of places.
+[02:40] Speaker0: Families earn more, eat better, and their kids do better in school and in health, and it lasts for years.
+[02:49] Speaker0: Go to give directly that or slash lex to read some stories and studies and to learn more.
+[02:56] Speaker0: They do amazing work.
+[02:58] Speaker0: Let's give directly that org slash lex.
+[03:01] Speaker0: This episode is also brought to you by crosby, an ai law firm for commercial contracts where ai and human lawyers collaborate.
+[03:12] Speaker0: Each doing what they do best.
+[03:14] Speaker0: This is actually a topic from multiple angles bruce and i talk about in this very episode.
+[03:19] Speaker0: You can think about our legal system.
+[03:22] Speaker0: As having kind of security vulnerabilities that could be exploited.
+[03:26] Speaker0: Your interests need to be defended in the incredibly complex legal framework.
+[03:32] Speaker0: Ai is incredibly good at integrating and assimilating a huge amount of different corners and edge cases of that complexity.
+[03:44] Speaker0: And then of course humans with their expertise and their wisdom and their intuition.
+[03:47] Speaker0: Able to guide the extracted insights after all that complexities are simulated.
+[03:56] Speaker0: Get started with a free consultation today at crosby.
+[04:00] Speaker0: ai slash lex.
+[04:01] Speaker0: That's crosby.
+[04:02] Speaker0: ai slash lex to get your free consultation.
+[04:07] Speaker0: This episode was also brought to you by finn.
+[04:09] Speaker0: The number one ai agent for customer service.
+[04:13] Speaker0: Finn is trusted by a huge amount of top companies, including ai companies, anthropic shutterstock, synthasia, clay, vanta, lovable monday.
+[04:23] Speaker0: com, asana, doordash, and many, many more.
+[04:28] Speaker0: Anthropic, you know, when one ai company, trust another ai company to handle a very important high-value niche for it.
+[04:38] Speaker0: That's how, you know, they're legit is built to handle complex multi-step queries, like returns exchanges and disputes delivering high-quality personalized answers.
+[04:48] Speaker0: It is extremely important for a company to do this.
+[04:51] Speaker0: Well, It is a very difficult problem to get right.
+[04:54] Speaker0: I'm glad finn is on top of it.
+[04:57] Speaker0: They are the best that what they do.
+[04:59] Speaker0: Go to fin ai slash lex to learn more about transforming your customer service and scaling your support team.
+[05:06] Speaker0: That's fin ai slash lex.
+[05:10] Speaker0: This episode is also brought to you by element, my daily zero sugar and delicious electrolyte mix.
+[05:16] Speaker0: I'm drinking it right now.
+[05:18] Speaker0: I would sip it.
+[05:20] Speaker0: And as i say, sip it, i'm reminded of a podcast, you know, i'm a huge fan of podcasts.
+[05:26] Speaker0: I've listened to so so so so so many podcasts over the years from across the political spectrum from across the vibe spectrum.
+[05:34] Speaker0: From across the topic spectrum, every podcast you could think of of listened to, i enjoy, i'm just a fan.
+[05:42] Speaker0: The reason i mentioned the sipping thing and the element thing is mark marin of wtf podcast.
+[05:48] Speaker0: He would do that, you know, the usual long intro talking about his cats and so on, he would take a big long sip of a drink and just with that sipping sound.
+[05:59] Speaker0: And i know it might be.
+[06:01] Speaker0: Of course, annoying all kinds of mic sounds could be annoying to some folks, but i think to a lot of people is endearing, it felt like you were right there, the quirkiness, the weirdness of the person, all on display, and that's what makes podcast magical anyway.
+[06:15] Speaker0: Here i am, just sipping on that element drink, enjoying it.
+[06:18] Speaker0: It's been a big part of my happiness, big part of my health and all the crazy fasting that i do.
+[06:25] Speaker0: It's been the source of electrolytes of sodium, potassium magnesium, which i think is essential, especially when you're doing fasting, get a free account sample pack with any purchase.
+[06:33] Speaker0: Try it to drink element.
+[06:35] Speaker0: com slash lex.
+[06:38] Speaker0: This episode is also brought to you by blitz and ai powered autonomous software development platform.
+[06:43] Speaker0: It is built for huge code basis, huge complex code basis.
+[06:48] Speaker0: We talked over and over and over again with bruce about the.
+[06:52] Speaker0: The security vulnerabilities that are natural across the last three, four, probably more decades, all the different security vulnerabilities that emerged from software code, as it became more and more complex.
+[07:07] Speaker0: As we become more and more reliant on these code bases, as they do more and more things for us, as.
+[07:16] Speaker0: They interact in more different ways with the real world, with the real world full of humans.
+[07:24] Speaker0: So anyway, given the huge increase in ai powered attacks on code bases, it's very important that you have ai on your side when you're building the code, of course.
+[07:37] Speaker0: And it is a special kind of expertise, it is a special kind of effort to build code that's not just a one off toy example for a quick javascript website.
+[07:46] Speaker0: But is an actual large scale enterprise code base that a lot of people rely on, and it has to work, and the agentic system has to deliver everything.
+[07:59] Speaker0: Autonomously.
+[08:00] Speaker0: In a timely manner, make sure it's reliable, resilient, that it detects and remediates vulnerabilities, and all the different things you would expect for sort of an enterprise complex, large scale code base.
+[08:14] Speaker0: Anyway, the future of autonomous software development is here.
+[08:17] Speaker0: Learn more or speak to a member of the team at blitzee.
+[08:21] Speaker0: com slash lex.
+[08:22] Speaker0: That's blitzee.
+[08:23] Speaker0: com slash lex.
+[08:27] Speaker0: And now, dear friends, here's Bruce Schneider.
+[08:47] Speaker0: Bruce, you've worked in cryptography and security for more than 30 years.
+[08:53] Speaker0: So let me ask you how you feel about everything that's going on.
+[08:56] Speaker0: So if we just rewind the clock by about a year, ai has made incredible progress in the space of software engineering programming recently.
+[09:05] Speaker0: Some of the hardest problems in the history of mathematics have been solved and now we're seeing a lot of progress being made.
+[09:11] Speaker0: In the field of cryptography and security in general.
+[09:15] Speaker0: So how does this all feel?
+[09:17] Speaker0: Are you excited?
+[09:17] Speaker0: Are you scared?
+[09:18] Speaker0: What percent excited?
+[09:19] Speaker1: What percent scared?
+[09:21] Speaker1: It's overwhelming.
+[09:22] Speaker1: The that's the sheer magnitude of the changes and how fast they're coming.
+[09:27] Speaker1: Just trying to get a purchase on what this new reality looks like.
+[09:31] Speaker1: I generally write to make sense of the world.
+[09:34] Speaker1: I write essays, i write books and.
+[09:36] Speaker1: It's hard.
+[09:37] Speaker1: It's hard to write something because it changes while you're writing just after you've written.
+[09:43] Speaker0: Yeah, do you find that your intuition that you've sharpened over over decades now about the nature of security from cryptography to the bigger picture security to the bigger picture of technology and society to the bigger picture of human civilization.
+[09:57] Speaker0: But now with ai, everything is moving so much faster that i find.
+[10:02] Speaker0: Some of the world experts in whether we're talking about mathematics or computer science or cryptography, their intuition is a bit broken because it's like you can't.
+[10:11] Speaker0: Quite apply it properly because everything is.
+[10:13] Speaker1: moving so quickly.
+[10:15] Speaker1: You know, i tend to have intuitions about how things interplay with each other and i think a lot of security really is that attacker defender, the dynamics between the two.
+[10:25] Speaker1: So that's still pretty stable.
+[10:27] Speaker1: I'm able to make a sense of is the right word.
+[10:31] Speaker1: I'm able to.
+[10:33] Speaker1: Understand what's happening, but it's the second order effects.
+[10:38] Speaker1: I think I'm much harder to predict.
+[10:41] Speaker1: And our intuitions tend to fail us there, but i'm used to that.
+[10:46] Speaker0: Wait, so the dynamics of attacker and defender, it feels like it's fundamentally different now, in terms of speed and scale.
+[10:53] Speaker0: Like if you look at the number of patches, even just from microsoft, just look at the the set of vulnerabilities that have been released.
+[11:00] Speaker1: I think of it in four different dimensions, speed, scale, scope, and sophistication.
+[11:08] Speaker1: And yes, ai can change one and sometimes all of those things.
+[11:13] Speaker1: And that will change the balance between attacker and defender.
+[11:17] Speaker1: That changing balance isn't new.
+[11:20] Speaker1: We can see that in warfare over the centuries, we see it in computer security.
+[11:25] Speaker1: It's it is going to change again where it'll stabilize.
+[11:28] Speaker1: We don't know what always interests me is when changes in degree become changes in kind.
+[11:34] Speaker1: Now hackers have always been able to reverse engineer.
+[11:38] Speaker1: Exploits from patches.
+[11:40] Speaker1: It used to take a long time and weeks months.
+[11:43] Speaker1: Now it's minutes possibly faster and yes that changed the dynamics.
+[11:49] Speaker1: Of patching.
+[11:50] Speaker1: What's interesting to me is, does patching work anymore, right?
+[11:56] Speaker1: The way we used to do software is we'd basically do a mediocre job writing it, throw it out there, people would find problems, we would fix them, we would update the systems, right, and restore security.
+[12:11] Speaker1: And that only worked in that slower cadence.
+[12:15] Speaker1: If you have a faster cadence.
+[12:18] Speaker1: Patching fails as a security paradigm because, as you said, there just isn't the time anymore.
+[12:23] Speaker1: So now we have to go back up the stack.
+[12:27] Speaker1: And spend a better time writing the software.
+[12:30] Speaker1: And here's where ai both takes away and gives.
+[12:33] Speaker1: Ai is really good at finding vulnerabilities in the development process.
+[12:39] Speaker1: So we can imagine a future where sure the ai is finding vulnerabilities quickly and there's no time to patch.
+[12:47] Speaker1: But now we're releasing software with far fewer, you know, possibly none to some.
+[12:52] Speaker1: Hand wave, a definition of that vulnerability in the first place.
+[12:57] Speaker1: So that that particular dynamic, right?
+[12:59] Speaker1: That's one minor aspect but important of computer security.
+[13:04] Speaker1: Patching and updating and vulnerability finding is changed by ai and we don't know the new equilibrium.
+[13:11] Speaker0: I don't know if it's possible to even with ai develop software without vulnerabilities.
+[13:16] Speaker0: It feels like the real world is sufficiently complex.
+[13:19] Speaker0: There's as you know, just innumerable edge cases that are only discovered once you ship the thing, even unless it's somehow provably correct as a piece of software.
+[13:32] Speaker0: So it seems like another paradigm which you've kind of spoken to is.
+[13:35] Speaker0: Kind of like the biological organisms, you just ship the thing, and in real time, without human in the loop, self heal, self modify, as it discovers the vulnerabilities, in real time, in seconds.
+[13:49] Speaker0: That's another paradigm potentially of what software becomes.
+[13:52] Speaker0: Maybe it needs to be like super ultra dynamic instead.
+[13:57] Speaker1: and that's a possibility.
+[13:59] Speaker1: So you think about vulnerabilities, it's not all of them but we can imagine that an ai of a given complexity will find some class of vulnerabilities, right?
+[14:09] Speaker1: So the question really is who gets to find them first?
+[14:13] Speaker1: Does the attacker find them first, or does the defender find them first?
+[14:17] Speaker1: So, in this notion of the ai testing software before it's released, the software creator will be using the ai to find all the vulnerabilities that the attacker would be able to find using the same ai.
+[14:32] Speaker1: And we can imagine patching those.
+[14:34] Speaker1: I think of that as being part of the development process.
+[14:37] Speaker1: We could also imagine a world where the best models.
+[14:40] Speaker1: I mean, what's happening today?
+[14:42] Speaker1: Anthropic OpenAI restrict the best models to the companies and everyone else, the attackers get a less good model.
+[14:50] Speaker1: So in that world, The defender has an advantage because they're using a model that's more sophisticated, simply finds more vulnerabilities than the attackers do.
+[15:01] Speaker1: This notion of what i think of as a self-healing network, i think is super fascinating.
+[15:06] Speaker1: So i read an essay by jacob sandbury, the ceo of spawn a gaming company.
+[15:12] Speaker1: And what he's writing about, he's one of the biggest cloud users on the planet.
+[15:17] Speaker1: He has a massive compute budget.
+[15:20] Speaker1: He's having the ai make real-time changes to his game live while millions of people are using it, which is just would be freaking crazy six months ago.
+[15:32] Speaker1: And you know, gaming is kind of a vanguard here because it both matters and it doesn't matter.
+[15:38] Speaker1: There are things you can do to get in a gaming software, you couldn't do for banking or airlines.
+[15:43] Speaker1: But he's showing us a world where the ai can do that where you can have a self-healing network where there's some kind of homeostasis.
+[15:53] Speaker1: I also think about a world where software becomes cheap where it's easy to make where if i'm running an ai agent and needs a spreadsheet, doesn't go download it from microsoft, it writes a spreadsheet.
+[16:06] Speaker1: and if it needs a ten minutes later, just writes another one in that world where software is ephemeral.
+[16:14] Speaker1: Do vulnerabilities matter?
+[16:16] Speaker1: There's a piece of software that only i use for the space of a few minutes.
+[16:21] Speaker1: I think anybody cares how many vulnerabilities are in it because it's never going to be attacked.
+[16:25] Speaker1: There's no time.
+[16:26] Speaker0: So it's more akin to biological systems in that case because we're all.
+[16:32] Speaker0: Humans, but i just the entire ecosystem of living organisms on earth.
+[16:36] Speaker0: They're all like individual amalgamations of a bunch of code, but it's all different and it adjusts in real time and itself heals and there's redundancy, but it's all like a giant mess.
+[16:49] Speaker0: And the mess is actually a feature, not a bug.
+[16:51] Speaker1: I think the biological metaphors will matter more here.
+[16:55] Speaker1: Now, in years ago, we would write about the problems of of software monopoly, like the fact that a single operating system was used by everybody, and a vulnerability in that operating system affected everybody.
+[17:09] Speaker1: But we're postulating in this world of ephemeral software and a self-healing network, like true biological diversity in software.
+[17:19] Speaker1: Where each instance of the operating system is unique, where you're right, that a vulnerability in one doesn't necessarily affect another.
+[17:30] Speaker1: Now we can imagine still these viruses, we call them class breaks, right?
+[17:35] Speaker1: It breaks the entire class of systems, but still there's gonna be this genetic diversity in software.
+[17:43] Speaker0: So maybe you can educate me here in different.
+[17:48] Speaker0: Channels of security that we're talking about.
+[17:50] Speaker0: So we kind of been talking about vulnerabilities, sort of bugs in software.
+[17:56] Speaker0: That's one.
+[17:57] Speaker0: There's another avenue that you talk a lot about, which is vulnerabilities and bugs in humans, like social engineering, the flaws and the peculiarities of us humans in our mind, and how we could be manipulated outside the software code.
+[18:11] Speaker0: And then there's cryptography, which is kind of more formal mathematical components of software that you can like solidly prove something about and rely on for very sensitive important stuff.
+[18:27] Speaker0: That feels like three buckets.
+[18:29] Speaker0: Are they is there some overlapping or my bucketing things incorrectly here?
+[18:33] Speaker1: Now there's always overlap in security.
+[18:36] Speaker1: Everything affects everything else because attackers often don't take one direct route.
+[18:42] Speaker1: I would add vulnerabilities in societal systems, right?
+[18:45] Speaker1: So the bigger things that are happening collection of humans collections of humans but also collections of humans and systems through which they operate.
+[18:54] Speaker0: Oh like legal systems.
+[18:55] Speaker1: like like legal systems right now.
+[18:57] Speaker1: Ten people standing around, but an organization with organizational structure or a tax code, um.
+[19:04] Speaker1: you know in security we're always looking at context because in the end security is about people.
+[19:13] Speaker1: It's someone who wants to do something there shouldn't do, they're not allowed to do, which means there's some other people who are deciding a set of rules, what they shouldn't shouldn't do, and we have a lot of different techniques for ensuring people don't do what.
+[19:31] Speaker1: They might want to do.
+[19:33] Speaker1: Some of them are social, right?
+[19:35] Speaker1: A social embarrassment, if someone behaves inappropriately.
+[19:39] Speaker1: Legal systems, someone breaks a rule that society somehow imposes, and then technical systems, right?
+[19:47] Speaker1: Door locks, burglar alarms.
+[19:50] Speaker1: Software login pages, cryptography, i mean these are all mechanisms to keep people from like misbehaving in in in some hand wavy way, and and they all work, and ai is affecting all of them, because ai is affecting everything.
+[20:08] Speaker0: And people are.
+[20:11] Speaker0: have been freaking out on the cryptography side of things.
+[20:15] Speaker1: and we know this through decades of systems.
+[20:19] Speaker1: Cryptography is really hard to get right.
+[20:21] Speaker1: A lot of people get it wrong.
+[20:23] Speaker1: But as bad as the cryptography might be in some system, there's a software bug that's worse.
+[20:29] Speaker1: And the nsa even says this these days, right?
+[20:32] Speaker1: They they will say that they exploit software and you mentioned people.
+[20:39] Speaker1: they exploit people because often exploiting people leaves less trace.
+[20:46] Speaker1: So a bunch of years ago, rob joyce, he's since retired, but he was the nsa's chief hacker at the time.
+[20:53] Speaker1: He's giving a talk.
+[20:55] Speaker1: At a usenix conference.
+[20:57] Speaker1: It basically says, you know, there's lots of software bugs, lots of vulnerabilities.
+[21:03] Speaker1: We tend to do credential stealing.
+[21:06] Speaker1: Now, it's the nsa wheels within wheels.
+[21:09] Speaker1: Is he saying that because it's true because he wants us to believe that?
+[21:13] Speaker1: But i think it's largely true when you look at cyber criminals.
+[21:17] Speaker1: It's much easier and more fruitful.
+[21:20] Speaker1: To steal someone's credential.
+[21:23] Speaker1: Then it is to exploit a software bug.
+[21:24] Speaker0: Can you explain credential stealing?
+[21:26] Speaker1: So someone steals your login, your password, right?
+[21:29] Speaker1: And and they're able to impersonate you and get into a network.
+[21:32] Speaker0: but they don't do it by breaking cryptography.
+[21:35] Speaker0: They don't do it by taking advantage of a software vulnerability.
+[21:39] Speaker0: They do it through social engineering.
+[21:40] Speaker0: You mean like fishing?
+[21:41] Speaker1: Yeah, they more likely do it through fishing and we'll see that even the government attacks even when we see.
+[21:47] Speaker1: You know, north korea engaging in cyber attacks to steal money.
+[21:51] Speaker1: Largely, it starts with someone stolen credential.
+[21:53] Speaker1: Now, there are sort of vulnerabilities that become part of that.
+[21:58] Speaker1: And i might want to install a malicious piece of software on your phone, on your laptop, so i can eavesdrop on you entering a credential.
+[22:05] Speaker1: That's how i steal it, or i might fool you.
+[22:08] Speaker1: Into going to a fake website, typing in your data.
+[22:11] Speaker1: I mean, this is kind of the the sea of cyber crime that we all live in every day.
+[22:17] Speaker1: But it really is the mundane things.
+[22:21] Speaker1: That are are the vulnerabilities right now.
+[22:23] Speaker1: Now, ai might change that because the speed scale scope sophistication, the immense scale of what ai can do.
+[22:32] Speaker1: Will allow them to do these kinds of exploitations in ways we've never seen before.
+[22:38] Speaker0: You know, it is true that there's a huge number of things in society that we rely on cryptography for banking messaging.
+[22:45] Speaker0: A lot of stuff we do online, basically things that protect our privacy.
+[22:50] Speaker1: not just your privacy, right?
+[22:51] Speaker1: It's it's your data, right?
+[22:53] Speaker1: Banking is less about privacy and more about where's my money.
+[22:57] Speaker1: It's protecting the integrity of your system, like to make sure there aren't unauthorized changes protecting availability.
+[23:06] Speaker1: So if something stays up, it doesn't go down often cryptography is apart.
+[23:11] Speaker1: So we might think about cryptography in terms of privacy in terms of secret codes, but really it is a fundamental building block.
+[23:20] Speaker1: For all of internet security and you sort of we know now that everything is a computer and when i started doing this in the in the 1980s.
+[23:32] Speaker1: Cryptography was really about messages.
+[23:34] Speaker1: We had a very much radio view of the world.
+[23:39] Speaker1: There's a sender, there's a receiver, there's an eavesdropper, and cryptography protects that communications channel.
+[23:46] Speaker1: But today is much more sophisticated cryptography underpins pretty much everything we do.
+[23:53] Speaker1: It's it's a minor technology, it's hidden but it's critically important.
+[23:59] Speaker1: And and without it, lots of things fall apart.
+[24:03] Speaker1: I mean, you logging into a website falls apart.
+[24:06] Speaker0: So how screwed are we, Bruce?
+[24:09] Speaker0: This changes on a day-by-day basis, but in the space of cryptography, there's been a lot of up and down in terms of people having all kinds of feelings.
+[24:19] Speaker0: Some people are living in denial one day and then freaking out that everything the world of cryptography RSA is going to be broken, elliptic curves are going to be broken, everything is going to be broken.
+[24:31] Speaker0: You know, I can throw a million quotes at you.
+[24:33] Speaker0: So in December 5th, Anthropic and OpenAI said in a joint statement, in recent months, quote.
+[24:39] Speaker0: While testing unreleased models, researchers at anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet.
+[24:49] Speaker0: The weaknesses are in the underlying mathematics.
+[24:53] Speaker0: So if there's weaknesses in the underlying mathematics, given the progress has been made in the space of mathematics.
+[25:00] Speaker0: At least me, it makes me sweat.
+[25:02] Speaker1: How do you feel?
+[25:03] Speaker1: I feel okay.
+[25:05] Speaker1: I mean, i'm excited a little bit.
+[25:08] Speaker1: Okay.
+[25:09] Speaker0: lay it out.
+[25:10] Speaker0: Okay.
+[25:11] Speaker1: And there's there's a lot here.
+[25:13] Speaker1: Okay, i mean, cryptography we cryptographers are used to things being broken.
+[25:19] Speaker1: All the time.
+[25:21] Speaker1: This is inherently an adversarial science, unlike paleontology or anything else, where there are theories, and we discuss, and we debate theories, and theories get disproved, and there are new theories.
+[25:34] Speaker1: Cryptography is all about attacker and defender.
+[25:38] Speaker1: Individuals propose things, and then the community.
+[25:42] Speaker1: Attacks it.
+[25:44] Speaker1: And then if it survives, we use it.
+[25:48] Speaker1: I mean, when i said earlier, there's very little proof in cryptography.
+[25:51] Speaker1: That's what's going on.
+[25:53] Speaker1: We don't get to say i can prove this is secure.
+[25:57] Speaker1: What we say is i can't break it and all those other smart people over there can't break it either.
+[26:03] Speaker1: And because we have some confidence that all those smart people are pretty smart, we think that it is secure, but always in cryptography, there are super intelligent aliens, and those are the intelligence services.
+[26:21] Speaker1: Right, so the nsa, in the united states, counterparts in other other parts of the world.
+[26:26] Speaker1: Have their own secret.
+[26:27] Speaker1: Cryptography.
+[26:29] Speaker1: And we're always unsure or suspicious that the nsa can break things that we can't write that they know tricks that we don't.
+[26:39] Speaker0: Can we explain that just to take that tangent the nsa and maybe other intelligence agencies?
+[26:45] Speaker0: They want to break.
+[26:47] Speaker0: Encryption.
+[26:49] Speaker0: And not tell anybody so they can do spying more effectively.
+[26:53] Speaker0: I guess that's their that's the correct.
+[26:54] Speaker1: I mean, i say has two missions.
+[26:56] Speaker1: One is to spy on everybody and the other is to protect american military.
+[27:03] Speaker1: Communications networks computers so that nobody can spy on them.
+[27:06] Speaker1: So they do both making and breaking.
+[27:08] Speaker0: How can that possibly go wrong?
+[27:10] Speaker1: Hey, that is that is what we've been saying for decades.
+[27:13] Speaker1: So in this adversarial science one, we assume things will get broken and we learned from all those breaks.
+[27:23] Speaker1: So the exciting part of all of these ai announcements, Is we're learning a lot of new cryptography, like we are learning how to build better systems.
+[27:32] Speaker1: Every single break teaches us how to do it better next time.
+[27:37] Speaker0: Okay, but that's from a scientific perspective.
+[27:41] Speaker0: You're talking about that the process of cryptography developing algorithms and discovering vulnerabilities is a scientific process.
+[27:49] Speaker0: That's beautiful.
+[27:50] Speaker0: There's a lot of fascinating structural mysteries within numbers themselves.
+[27:57] Speaker0: That we should discover to make stronger algorithms and so on that said, we the negative, the scary part for people.
+[28:05] Speaker0: And i'm sure for you as well, but for the community and for all humans, is that there's already systems that are running that are relying on the kind of assumption that.
+[28:16] Speaker0: This these cryptography algorithms work and they're very hard.
+[28:20] Speaker0: There's a lot of assumptions underlying cryptography like factoring is very hard.
+[28:26] Speaker0: Or it's kind of assumed p is not equal np.
+[28:30] Speaker0: Now, if you have a lot of breakthroughs in mathematics, they're completely shocking.
+[28:35] Speaker0: For example, riemann hypothesis, what if there's breakthroughs in mathematics that discover some kind of.
+[28:43] Speaker0: Very strong and generalizable structure within prime numbers that allows you to do some funky mathematical stuff that breaks some of the algorithms that rely on prime numbers not having a pattern or factoring being extremely difficult.
+[28:59] Speaker1: So that would be bad.
+[29:01] Speaker1: But but but okay, what are the odds of that happen?
+[29:03] Speaker1: But what are the odds of that happen?
+[29:04] Speaker1: But so let let me sort of step back.
+[29:07] Speaker1: Right, so i was talking about this, the the mathematics, right?
+[29:11] Speaker1: The beauty of making and breaking designing and and analyzing, but you're right, eventually things are fielded into real world systems.
+[29:20] Speaker1: Where they matter.
+[29:22] Speaker1: So cryptographers are an incredibly conservative bunch.
+[29:27] Speaker1: When we say this is secure and good enough to use in the real world.
+[29:32] Speaker1: there's an enormous security margin that we built into these systems, and it's things like well to break this will require.
+[29:41] Speaker1: You know, a computer running for four times the age of the universe, or the a computer that is as many atoms as in the universe, and these are not made up numbers, these are actual security margins that we build in.
+[29:54] Speaker1: Because for exactly that reason.
+[29:57] Speaker1: Now, we expect that we don't know everything.
+[30:01] Speaker1: We expect our assumptions will fall.
+[30:04] Speaker1: We expect attacks to get better.
+[30:07] Speaker1: And what we want is when the attack gets better, oh, this will now take one tenth the age of the universe to break, which is an enormous advance in the science.
+[30:17] Speaker1: But no one's reading anybody's email.
+[30:19] Speaker1: So often our systems are built with a lot of redundancy, a lot of security margin, so that we can take what was the normal pace of human cryptanalytic advancements, and over my career, i have seen multiple times.
+[30:38] Speaker1: We've replaced algorithms because attacks are getting better.
+[30:42] Speaker1: We replaced our encryption functions.
+[30:44] Speaker1: When i was starting, it was dez and then became idea and aes.
+[30:49] Speaker1: We've replaced our hash functions from md4 to md5 sha sha 1, sha 56, our public key algorithms.
+[30:58] Speaker1: We've increased the key size, right?
+[31:00] Speaker1: We mentioned rsa in factoring.
+[31:02] Speaker1: So the modulus size has gotten bigger 512 768 124 to 48 elliptic curves.
+[31:10] Speaker1: They've gotten bigger.
+[31:12] Speaker1: And and the hope is right that we can outrun the attacks, and there's a lot of reason to believe why we can.
+[31:18] Speaker1: I love to talk about the inherent difference between attacker and defender, which matters a lot here.
+[31:23] Speaker1: But what we're talking about here is the possibility of fundamental changes.
+[31:30] Speaker1: The nature of how we think of of this mathematics.
+[31:34] Speaker1: So, you know, the recent anthropic OpenAI announcement was against elliptic curves of a particular size and it's a size that nobody recommends using anymore.
+[31:45] Speaker1: From a couple of years ago, well before ai has capability.
+[31:49] Speaker0: you're talking about p256.
+[31:50] Speaker1: right?
+[31:50] Speaker0: P256, but a lot of systems rely on.
+[31:53] Speaker1: you know, i'd love to talk about the difficulty of of companies and organizations upgrading their cryptography.
+[32:00] Speaker1: That's really important back in the 90s 2000s when microsoft had to update from md5 to shah.
+[32:09] Speaker1: It took them a decade to do it to get it out of every place in their software.
+[32:13] Speaker1: That's totally unacceptable in this world of fast-moving cryptanalytic advances.
+[32:19] Speaker0: right?
+[32:19] Speaker0: So we should be very clear like what we say.
+[32:22] Speaker0: P two fifty six, you know that's not recommended.
+[32:26] Speaker0: That kind of implies like nobody's using it a little bit like loosening the minds of people but it.
+[32:32] Speaker1: actually huge.
+[32:35] Speaker1: It is unfortunate and surprising.
+[32:36] Speaker0: as and you as a student of human nature and humanity and society and software over all these years, you know how slow it updates will be especially which is crazy on the systems that humanity relies on most banking any of the infrastructure stuff.
+[32:54] Speaker0: They just move, they move slow and this is the challenge.
+[32:58] Speaker0: This is the fundamental challenge.
+[32:59] Speaker0: This is i think why people are.
+[33:02] Speaker1: scared and this is bigger than cryptography.
+[33:05] Speaker1: If there's a software of all and we've seen some of this in the past few years where vulnerability is found in one of the systems we use on the internet, it's very common and.
+[33:17] Speaker1: Even worse, it's a vulnerability that has to be patched in unison.
+[33:23] Speaker1: That it can't be i patch my system and i don't care about you that if we all have to patch it or it's not going to work and the patch can't be backwards compatible.
+[33:31] Speaker1: So we need this agility, not in this world of fast-moving ai.
+[33:39] Speaker1: Hackers cryptanalysts.
+[33:42] Speaker1: You know, mathematicians.
+[33:44] Speaker1: We're going to need to be more agile in our security.
+[33:47] Speaker0: Yeah, and you're big on agility.
+[33:49] Speaker0: I just have, i have to linger on this because you're full of optimism today and i appreciate that.
+[33:57] Speaker1: we can get to the pessimism.
+[34:00] Speaker0: But, you know, i do think many of our.
+[34:04] Speaker0: and many of our institutions.
+[34:07] Speaker0: That we rely on banking and so on, lack the agility required to deal with the kind of stuff that seems to be coming, which requires.
+[34:19] Speaker0: I believe there will be significant mathematical breakthroughs which challenge cryptography.
+[34:25] Speaker0: And it's can only be dealt with by updating software extremely quickly across all these systems.
+[34:31] Speaker0: As you're saying, not on the scale, i saw like south korea, something like five years.
+[34:37] Speaker0: There's just this language and time scale that is from.
+[34:43] Speaker0: A generation in a time that's before this agentic ai era, which is fundamentally different time to be alive as for software engineers.
+[34:52] Speaker1: I think that's right.
+[34:53] Speaker1: So let's talk about a possible breakthrough and and what that might mean.
+[34:58] Speaker1: So you mentioned rsa and that gets a security from the difficulty of factoring.
+[35:03] Speaker1: Of of breaking a large number into its primes, and so, taking two big numbers and multiplying them is easy, reversing that is very very hard.
+[35:14] Speaker1: And that asymmetry is what we use to build a cryptographic system.
+[35:20] Speaker0: And nobody knows the factoring is hard.
+[35:22] Speaker1: Nobody knows the factoring is hard.
+[35:23] Speaker1: Again, very few proofs in my world, all we can say is.
+[35:27] Speaker1: I can't do it and all those smart people over there who've been trying for decades, they can't do it either.
+[35:32] Speaker1: And by the way.
+[35:33] Speaker0: the smart people he's referring to are the very smart people that have been in shock or the past couple of months about breakthroughs like the quasi ream hypothesis or the general hypothesis or navier stokes or you need games or any of the other mathematical problems have been cracked by ai.
+[35:53] Speaker0: And so there is a state of shock a little bit in the mathematics community.
+[35:57] Speaker0: Of course, mathematics community is different than the cryptography community, cause cryptography and security folks are used to the the chaos of the attacker and defender exactly as you articulating.
+[36:08] Speaker0: So, i feel like they're more nimble, agile, and used to this, but the rate of progress is scary insanely fast.
+[36:17] Speaker1: which is right, and and.
+[36:18] Speaker1: Over the decades, factoring has gotten easier for four basic reasons.
+[36:23] Speaker1: One computers have gotten faster, right?
+[36:25] Speaker1: So this the same calculation might be 10 times as fast, 100 times as fast as was a few decades ago.
+[36:32] Speaker1: Two, there's more networking which in is another speed thing about the hardware, just enables the calculation to happen faster.
+[36:40] Speaker1: The third is that the factoring algorithms get more efficient.
+[36:44] Speaker1: So we tweak them over the years factor of two here, factor five there, factor of 10 there and that makes factoring faster.
+[36:51] Speaker1: And the fourth is occasionally, there are fundamental advances in the mathematics of factoring.
+[36:57] Speaker1: And all those together mean that the key lengths.
+[37:02] Speaker1: You know, that i recommended in my 1993 book.
+[37:07] Speaker1: Are no longer true.
+[37:08] Speaker1: And and over the the years, we've increased our key sizes as factoring has gotten easier.
+[37:16] Speaker1: Now, we have in in recent decades, moved away from simple rsa and we've done it not because of ai, but because of quantum computers, which again, this is an example of us being conservative.
+[37:32] Speaker1: We don't know how to build, don't exist, yet we want to make sure our algorithms are resistant to them.
+[37:40] Speaker1: So, yes, there's always a lot of legacy, and legacy is a problem.
+[37:44] Speaker1: In software and vulnerabilities, and in cryptography, but a lot of our good systems have moved away from the older stuff.
+[37:54] Speaker1: Now, the newer stuff could also be vulnerable.
+[37:57] Speaker1: There's some ways i am actually more worried about the newer things than the older.
+[38:02] Speaker0: things because they're less well tested.
+[38:04] Speaker1: right?
+[38:04] Speaker1: Remember the rule, i can't break it and all those smart people can't either.
+[38:08] Speaker1: Well, the algorithms new all those other smart people haven't had a lot of time to to analyze it.
+[38:14] Speaker1: So some of these post-quantum algorithms, and i'm sure we'll talk about those and we saw one anthropic result against them a couple of weeks ago.
+[38:24] Speaker1: I think they're more worrisome, but again, that's good.
+[38:30] Speaker1: We have new post-quantum standards.
+[38:32] Speaker1: Never occurred to me for a minute that they would last, right?
+[38:35] Speaker1: But they give us targets, and targets focus research, and research helps us develop new targets, so the cycle continues.
+[38:44] Speaker0: But it feels like we're in a new era.
+[38:48] Speaker0: Where there could be legitimate leaps in, on the mathematical aspect of things that could make big big leaps, as we've been s- speaking about on factoring and so on.
+[39:01] Speaker0: What do we do in a situation where there is a significant something like p256 elliptic curves or rsa or one of the encryption algorithms that asymmetric encryption?
+[39:14] Speaker0: Public private key or symmetric.
+[39:16] Speaker0: Something is broken by broken.
+[39:18] Speaker0: I mean not the cryptographic broken.
+[39:20] Speaker0: I mean like in a conventional sense of like.
+[39:24] Speaker0: There's a pretty low cost efficient way of breaking in and stealing people's private information or or being able to falsify sort of banking transactions, something like this.
+[39:39] Speaker0: Are we ready for something like this?
+[39:41] Speaker1: If you think about it, we have a lot of experience with something called a similar and that's there's a software of vulnerability in a major operating system.
+[39:49] Speaker1: That renders all computers open to attack.
+[39:54] Speaker1: We had one a few weeks ago, right?
+[39:56] Speaker1: Microsoft issued a a rare for them out of band patch.
+[40:01] Speaker1: Because a vulnerability was discovered and being exploited, that was incredibly significant.
+[40:08] Speaker1: Now microsoft is good at this, right?
+[40:09] Speaker1: They are good at releasing patches, pushing them out.
+[40:14] Speaker1: Most people have automatic updates turned on, and the world didn't end, most people didn't realize this happened, it was a extraordinarily significant.
+[40:26] Speaker1: If this happens in cryptography, it is, i think harder to fix because it isn't just one piece of software, one vulnerability.
+[40:35] Speaker1: So imagine that elliptic curves get broken to a point where the actual parameters that we're using operationally are no longer secure.
+[40:46] Speaker1: I mean, that's the kind of catastrophic you're looking at, not that elliptic curves are broken.
+[40:50] Speaker1: But that a particular implementation of elliptic curves that has been a government standard recommended.
+[40:57] Speaker1: There are thousands of applications out there.
+[41:00] Speaker1: They are deep embedded in our systems and suddenly there is a known weakness.
+[41:08] Speaker1: Remember that weakness is already there.
+[41:10] Speaker1: It's been there since the beginning.
+[41:12] Speaker1: And we don't know if anybody knew about it beforehand, but now suddenly, it's public or it's secret, but it's been protected by a company who has terrible network security and other governments are going to to rush in there and grab it.
+[41:29] Speaker1: You know, it that it's out there.
+[41:33] Speaker1: you know, depending on on how this goes.
+[41:37] Speaker1: they're going to be insecure applications and maybe things are turned off.
+[41:41] Speaker1: I mean, we've seen this.
+[41:43] Speaker1: We've seen when there are big internet vulnerabilities discovered, there are sites that go down.
+[41:50] Speaker1: And then eventually patch and come back up again.
+[41:54] Speaker1: We can imagine this happening.
+[41:56] Speaker1: There's going to be a mad scramble to patch to update the system with some larger key size, maybe another algorithm, right?
+[42:07] Speaker1: Hopefully that's enough.
+[42:09] Speaker1: You know, if we're really catastrophizing, may more major changes might be required.
+[42:14] Speaker1: We find in breaches, major breaches, we've seen already.
+[42:18] Speaker1: That if the communication system doesn't work, then you can't even coordinate a defense.
+[42:23] Speaker1: So i'm thinking about sony the attack by north korea against sony.
+[42:28] Speaker1: It was a major attack on their entire network and the people, the humans who had to respond.
+[42:35] Speaker1: Couldn't use their email, couldn't use their, their messaging platforms had to go out and buy extra phones and they had post-it notes on on boards.
+[42:45] Speaker1: That the infrastructure necessary to coordinate a response was down.
+[42:51] Speaker1: So if we're catastrophizing, you know, let's assume that that collapses as well.
+[42:57] Speaker1: Now, i mean, i don't find this as likely.
+[43:00] Speaker1: My guess is we're going to see advances.
+[43:04] Speaker1: That the AI will accelerate what has been this human process of finding vulnerabilities, improving systems.
+[43:14] Speaker1: It'll accelerate it to a rate that's going to be hard to keep up.
+[43:18] Speaker1: And this is true in cryptography and then conventional computer security.
+[43:23] Speaker1: And we're going to struggle.
+[43:24] Speaker1: But ai is going to help us on defense as well.
+[43:28] Speaker1: So even as we struggle, we're going to put in better systems in place.
+[43:33] Speaker1: So i mean, in general, i am short-term pessimistic long-term optimistic.
+[43:37] Speaker1: I think the endgame is the defense has a huge advantage here.
+[43:41] Speaker1: But the interim is gonna be absolute mess, cause the attackers are more nimble.
+[43:46] Speaker0: So, i i should say from a computer science perspective that i have, and perhaps this is something you feel as a cryptography expert, i have a general excitement about the rate of progress on the defense side.
+[43:59] Speaker0: It's an overwhelmingly intense excitement, but i'm trying to put that aside.
+[44:05] Speaker0: And not forget the catastrophic events.
+[44:08] Speaker0: And i think i probably agree with you that the catastrophes that await us are less likely to be on the cryptography side.
+[44:15] Speaker0: They're more and more likely to be on other aspects that involve humans.
+[44:20] Speaker0: I'll give you one small case if it's okay.
+[44:23] Speaker0: A friend of mine's google gmail got hacked.
+[44:26] Speaker0: They sent out emails, they tried to blackmail them and this probably happens to a large number of people.
+[44:31] Speaker0: Even at this early stages of ai, it's just because you mentioned the communication system, if you take over somebody's communication system, you can do so much psychological damage and financial damage and you could just take over another person's life.
+[44:46] Speaker0: And if you can do that scale across multiple people, that doesn't require cryptography, that doesn't require even software vulnerabilities, that's just basic social engineering.
+[44:55] Speaker1: and an email is particularly bad because you're if you think about it, your email is your authentication system.
+[45:01] Speaker1: There are lots of systems where we have to log in, you respond to an email.
+[45:05] Speaker1: So someone can take over your gmail.
+[45:08] Speaker1: They can get your social media, your banks, sort of everything, so it gets really bad.
+[45:14] Speaker1: It there's a really important asymmetry in cryptography that makes it.
+[45:21] Speaker1: More gives the defender a better advantage than in normal software vulnerabilities.
+[45:27] Speaker1: So if you think about software, software has bugs, some bugs are vulnerabilities, some of those are exploitable.
+[45:33] Speaker1: And there is this sort of arms race between the attacker finding them and exploiting them, and the defender finding them and fixing them.
+[45:41] Speaker1: And then arms race is pretty even.
+[45:44] Speaker1: Right, both sides will use smart vulnerability finding tools now increasingly ai.
+[45:50] Speaker1: And we can imagine as ais get better, more subtle vulnerabilities can be discovered by both the attacker and defender.
+[45:58] Speaker1: So cryptography doesn't work that way.
+[46:03] Speaker1: Cryptography, there is a huge inherent advantage to the defender.
+[46:08] Speaker1: So, in cryptography, we deal with keys, right?
+[46:12] Speaker1: These gonna be secret numbers that make the cryptography work that are unique to each instance.
+[46:18] Speaker1: So, we all might use a save algorithm, we talk about rsa, i mentioned des, but everybody will use a unique key.
+[46:25] Speaker1: This is really important because it allows us to analyze the math in general.
+[46:29] Speaker1: But, everybody can have their own private communication.
+[46:33] Speaker1: So that's that's separating algorithms from key is was invented like the 1400s as a way to make cryptography better.
+[46:44] Speaker1: So sort of hand waving a little bit, the amount of effort to encrypt is proportional to the key length.
+[46:52] Speaker1: So i might use and this is a common key length 128 bits.
+[46:57] Speaker1: If i want to increase the security, let's say i add 10 bits to the key instead of 128 138.
+[47:03] Speaker1: The speed drops, you know, by 8%, it's a little bit slower to encrypt because encryption takes longer.
+[47:12] Speaker1: But i have increased the work to break by a factor of 1,000 and that inherent asymmetry is all through cryptography.
+[47:21] Speaker1: Little improvements in security mean there are massive massive costs.
+[47:28] Speaker1: To attack.
+[47:29] Speaker0: And even if you have breakthroughs on the mathematics, oftentimes at least in the human era, the the breakthroughs on the mathematics have been shortcuts that increase the efficiency, but it's very difficult to to beat that thousand that you've just.
+[47:46] Speaker1: added the thousand or i might add, you know, a billion.
+[47:50] Speaker1: We're a billion billion.
+[47:52] Speaker1: I mean, we took our key lengths from 64 bits, 128 bits.
+[47:57] Speaker1: We added a crazy amount of difficulty and we're going to double it again because of we're already by quantum computers.
+[48:03] Speaker1: There's a cryptographer, a british cryptographer name is ian castles and he once said that cryptography is a mix of math and muddle.
+[48:12] Speaker1: And this is important.
+[48:14] Speaker1: And we've been talking about the math and breakers in the math.
+[48:18] Speaker1: Very often, it's the muddle.
+[48:21] Speaker1: That keeps you secure.
+[48:23] Speaker1: And in normal symmetric photography, like workhorse algorithms are used every day.
+[48:27] Speaker1: Have a lot of muddle.
+[48:29] Speaker0: Can you explain model?
+[48:32] Speaker1: So i'm going to stay with conventional cryptography.
+[48:35] Speaker1: We call it symmetric photography.
+[48:36] Speaker1: These are encryption algorithms that are encrypting vast amounts of data.
+[48:40] Speaker1: So they're encrypting your, your voice.
+[48:45] Speaker1: Exchanges on your phone, they're encrypting movies as they're going across the internet.
+[48:50] Speaker1: They're encrypting your web traffic and these algorithms are really complex.
+[48:56] Speaker1: They involve bits moving around.
+[48:58] Speaker1: We can put a block diagrams on them and they're really not explainable with math.
+[49:05] Speaker1: So aes, which is the current standard.
+[49:10] Speaker1: Someone was able to write down the mathematical equation for it, and cryptographers were aghast.
+[49:15] Speaker1: Like, what do you mean you can write down the math?
+[49:17] Speaker1: And most cryptography is much more complex than that.
+[49:22] Speaker1: So, almost doesn't matter how the math improves, the muddle protects you.
+[49:28] Speaker1: Now, of course, not entirely.
+[49:30] Speaker1: They're always advances in cryptanalysis.
+[49:33] Speaker1: But largely they are protected by muddle.
+[49:36] Speaker1: Public key cryptography really what we've been talking about elliptic curves rsa has a lot more math than muddle, right?
+[49:45] Speaker1: So the math muddle ratio is much higher and that makes them more vulnerable.
+[49:51] Speaker1: To these mathematical breakthroughs, if someone can factor efficiently, they can break RSA.
+[50:01] Speaker1: because someone knows a new way to think about numbers, it's really hard for that to translate to these symmetric algorithms, and that's a very deep thing.
+[50:13] Speaker1: So i can imagine losing public cryptography.
+[50:17] Speaker1: I think it's unlikely.
+[50:19] Speaker1: I'd be super surprised, but i can imagine it.
+[50:23] Speaker1: It's really hard to imagine losing symmetric photography.
+[50:27] Speaker1: Because it means math is fundamentally different like fundamentally different than what we think it is.
+[50:33] Speaker0: So symmetric cryptography so far as we understand as safe as.
+[50:37] Speaker0: Going to perplexity here aes as you've been describing illustrates the the combination.
+[50:45] Speaker0: Of math and model.
+[50:47] Speaker0: It is a precisely specified mathematical algorithm while the term model informally evokes its repeated transformations of the data aes 128, aes 192 and aes 256 apply 10 12 and 14 rounds respectively.
+[51:02] Speaker0: Those operations that are deterministic and reversible with the key, not random damage to the message.
+[51:08] Speaker0: So the useful reading is precise rules can create complicated scrambling.
+[51:13] Speaker1: Scrambling is a good as a good word, right?
+[51:15] Speaker1: I mean, factoring isn't scrambling, but aes these algorithms are scrambling and you mentioned rounds.
+[51:21] Speaker1: I mean, there's another parameter that we can change like.
+[51:25] Speaker1: We know aes is is a mathematical primitive.
+[51:29] Speaker1: We know how to make it insecure have very few rounds.
+[51:32] Speaker1: We know how to make it secure have a 1000 rounds.
+[51:35] Speaker1: That's easy.
+[51:37] Speaker1: But what we try to do because we have to deal with the real world is to have an instance of it.
+[51:44] Speaker1: That is both secure and.
+[51:47] Speaker1: Not too expensive to run, given me enough compute.
+[51:52] Speaker1: I can easily create a secure algorithm, but i'm always in a constrained environment.
+[51:56] Speaker1: I have to worry about speed or latency or maybe i'm an iot device.
+[52:01] Speaker1: I don't have as much memory or my cpus really small.
+[52:06] Speaker1: And in those constrained environments, we're always making trade-offs.
+[52:09] Speaker1: Between security and performance security and size and that's where it gets interesting.
+[52:15] Speaker1: That's one of the reasons cryptography so interesting but that's where vulnerabilities can creep in if our if we're running too close to the edge for performance reasons.
+[52:24] Speaker0: So i hate to ask you this but just looking forward into 2027.
+[52:29] Speaker0: What do you think are the odds of a break of any of the public key cryptography algorithms?
+[52:35] Speaker0: Anything from a little elliptic curves rsa, maybe lattices, you know, there's prediction markets on this.
+[52:40] Speaker1: There are and we should talk about lattices because i think that's another interesting example of how this is all flowing.
+[52:47] Speaker1: I think the odds are one that there will be new crap crypto analytic results in all of them.
+[52:54] Speaker1: right there are things out there that we humans don't know yet, that's pretty low hanging fruit.
+[53:00] Speaker1: the ais will figure out, so there will be advances one hundred percent.
+[53:04] Speaker1: The real question ask is, will those advances threaten the key sizes, the implementations that we use today?
+[53:16] Speaker1: And there, it really depends on the details.
+[53:21] Speaker1: I think factoring.
+[53:23] Speaker1: we'll be okay.
+[53:25] Speaker1: I think elliptic curves.
+[53:27] Speaker1: I mean, i i'm not gonna lie, i've always been suspicious of them.
+[53:32] Speaker1: You know, and elliptic curves.
+[53:35] Speaker1: Yeah, the idea was we can get by with shorter key lengths.
+[53:38] Speaker1: Remember better performance with elliptic curves, then with conventional diffie-hellman key exchange because a bunch of the shortcuts for diffie-hellman were not available in the elliptic curve field.
+[53:50] Speaker1: And that always struck me as optimistic, but it held true for decades.
+[53:56] Speaker1: Maybe it's not true, maybe we need to up our key lengths in elliptic curves.
+[54:00] Speaker1: Because those tricks that work in normal diffie-hellman work in elliptic curves, we don't know.
+[54:06] Speaker1: So, the odds are higher that there will be these tricks that'll force us to increase our key lengths.
+[54:12] Speaker1: Lattice systems, talk a bit about lattice systems.
+[54:15] Speaker1: They are old, they are not new.
+[54:17] Speaker1: They've pretty much never been used, cause the other stuff is more efficient, and lattices were more complex, and therefore harder to study.
+[54:26] Speaker1: So we cryptographers are more suspicious of them.
+[54:28] Speaker1: So, given that something is simpler and more elegant, we went with that.
+[54:34] Speaker1: Fast forward into the 1990s and we conceive of the notion of a quantum computer.
+[54:41] Speaker1: So a quantum computer is a different way of doing computation than normal computer.
+[54:48] Speaker1: So normal computers have von neumann architecture.
+[54:51] Speaker1: And they work in a certain way.
+[54:53] Speaker1: Quantum computers in theory allow superposition of computation, and they enable computations that are not possible.
+[55:02] Speaker1: With conventional computers, so quantum computers.
+[55:05] Speaker1: exist right now only in toy versions.
+[55:09] Speaker1: There is no useful working quantum computer in existence, and.
+[55:14] Speaker1: When I teach this, what I'll say is that going from today to a working quantum computer is hard.
+[55:23] Speaker1: And when i say hard, i don't know if it is land a person on the surface of the moon level of hard, or land a person on the surface of the sun level of hard, like both are hard, but they're very different levels of hard.
+[55:39] Speaker1: But even though this computer doesn't exist, we can hypothesize about how it works.
+[55:44] Speaker1: We can simulate it, we can study it.
+[55:47] Speaker1: And in the 1990s, peter shore, invents an algorithm using a quantum computer that makes factoring easy.
+[55:54] Speaker1: And we're all saying, oh, right, this computer that doesn't exist could break our algorithms.
+[55:59] Speaker1: We better fix them.
+[56:01] Speaker1: because like we are conservative and and what we want is the math to be ahead of the physics.
+[56:07] Speaker1: we like changing our algorithms when there's no emergency.
+[56:11] Speaker1: So, we have come up with these algorithms that are in theory secure against quantum computers.
+[56:18] Speaker1: They are all relatively new, they are all much less studied, and a few years ago, a few became standards.
+[56:28] Speaker1: Now, if i were betting well before ai, my guess was that all those will fall.
+[56:34] Speaker1: Right, because now that their standards a lot more smart graduate students are going to study them and we're going to learn a lot about them, but i think this is great because that's how we develop better ones.
+[56:44] Speaker1: And let's do this now before quantum computers exist.
+[56:48] Speaker1: So, ai is here and i think ai will give us breakthroughs in these post quantum algorithms.
+[56:56] Speaker1: They're much less studied and i think there's more space.
+[57:01] Speaker1: For, for new for low-hanging fruit in cryptanalysis.
+[57:06] Speaker1: So i expect them to.
+[57:08] Speaker1: To fall with the parameters we're using.
+[57:11] Speaker1: Maybe some will fall with all parameters.
+[57:15] Speaker1: And that we're going to have to resecure them, but now something we're going to have to do because of this increased speed.
+[57:23] Speaker1: Is we're going to have to increase the parameters even more.
+[57:26] Speaker1: So when i started, you know, in the 1990s rsa 512 512 bit modulus was was normal.
+[57:33] Speaker1: People are saying, you know, that's kind of dicey.
+[57:35] Speaker1: Go to 768.
+[57:37] Speaker1: Some of the saying go to 1024, we've increased to 2048, maybe next time we don't double, maybe next time we quadruple.
+[57:45] Speaker1: Maybe we'll be a factor of eight because if the speed of analysis, the speed of attack starts increasing, we are jumps to be bigger.
+[57:57] Speaker1: and that's probably something we'll do in defense, and if we're going to make people change their algorithms, we don't want to make them change it again in six months, we want to be good for a bunch of years.
+[58:06] Speaker0: And we'll talk about the role of companies and governments in all this, but i'll just, i'll just mention that a lot of the prediction markets.
+[58:17] Speaker0: Kind of agree with you on elliptic curves.
+[58:20] Speaker0: Ranging about over the next year about 70% chance that 256 bit elliptic curves get broken.
+[58:27] Speaker1: So you know, there's a result last week.
+[58:29] Speaker1: So, uh, two human cryptographers.
+[58:33] Speaker1: using ai.
+[58:35] Speaker1: Came up with new results against p256 still not practical.
+[58:42] Speaker1: And it's interesting that then we talked about whether it's a theoretical break or practical break, you read the paper and the reason the attack doesn't work is not because of the.
+[58:54] Speaker1: the.
+[58:55] Speaker1: the complexity of the computation, but there's a very large constant term.
+[59:00] Speaker1: Right, so just the way to implement the algorithm makes it infeasible.
+[59:06] Speaker1: Again, shows you that just because you have a mathematical breakthrough doesn't necessarily translate to a practical breakthrough.
+[59:12] Speaker0: But i think what else in parallel to all of this with graduate students and all this kind of stuff.
+[59:17] Speaker0: Companies are scrambling, a company by companies, i mean anthropic and OpenAI, and ai companies are scrambling to figure out like what are the procedures, what are the protocols we should be using here internally.
+[59:29] Speaker0: You could already feel like trying to figure out as they aggressively push for breakthroughs, what do we do when they come up with breakthroughs?
+[59:38] Speaker0: How do we share that information properly?
+[59:42] Speaker0: And it's a weird world.
+[59:44] Speaker0: They've already messed up how they shared mathematical breakthroughs.
+[59:47] Speaker0: It's just messy.
+[59:49] Speaker0: And but you can't afford to be messy when you have cryptographic systems, real world systems that people rely on, right?
+[59:56] Speaker1: You know, here i'm really not impressed with the companies, right?
+[60:00] Speaker1: In cryptography, we're used to large government agencies, secret agencies that want this information.
+[60:08] Speaker1: Anthropic versus I don't know the Russian intelligence service, totally not a fair fight.
+[60:14] Speaker1: There is just no way a commercial company without military grade security is gonna keep that information secure from.
+[60:25] Speaker1: The top dozen countries in the world.
+[60:27] Speaker0: Okay, I gotta take that tangent really.
+[60:30] Speaker0: So okay, this you gotta educate me here.
+[60:33] Speaker0: Who is better?
+[60:36] Speaker0: At.
+[60:37] Speaker0: Ai anthropic or the most powerful intelligence agency in the world, whatever that is.
+[60:43] Speaker1: It's not ai.
+[60:45] Speaker1: It's the network security, right?
+[60:46] Speaker1: So do you believe that i'll make this up the chinese military isn't already in anthropics networks.
+[60:55] Speaker1: If their ai comes up with something, It's going to be what minutes before that information is known.
+[61:01] Speaker1: Like you can't protect your secrets against a military grade adversary.
+[61:07] Speaker1: That's just it is not a fair fight.
+[61:10] Speaker1: So i assume that as soon as anthropic discovers something, it is known by different intelligence agencies around the world, like maybe not, but you have to assume it.
+[61:21] Speaker0: So nsa knows.
+[61:22] Speaker1: about it in the us.
+[61:23] Speaker1: We hope intelligence agencies are following the law and the law says they're not allowed to spy on american companies.
+[61:30] Speaker1: So, if they are, then the nsa will learn about it.
+[61:34] Speaker1: When anthropic tells them, but other countries are not.
+[61:39] Speaker1: Following US law, of course, and they're going to be spying.
+[61:43] Speaker0: So this goes a little bit into the Edward Snowden direction.
+[61:48] Speaker0: Um, what is the check on power in the NSA?
+[61:52] Speaker0: What, what exactly, if they have this kind of power?
+[61:58] Speaker0: And we'll talk about the kind of power you get if you get increasing control of ai systems.
+[62:05] Speaker0: What what is the check from a government perspective from a structure of society perspective that the nsa has on them not to abuse that?
+[62:12] Speaker1: I mean, i'll give you two answers, and because this is contested, the nsa will say that we are constrained by the law.
+[62:23] Speaker1: We are constrained by judges, sometimes in public, sometimes in secret.
+[62:29] Speaker1: We're constrained by executive orders, sometimes they're public, sometimes they're secret.
+[62:33] Speaker1: And the rules in which we operate are boxed in, and we have a lot of attorneys in our organization to make sure we follow those laws and rules.
+[62:43] Speaker1: That is what they will say.
+[62:45] Speaker1: What pretty much everybody else says is, the nsa is completely unconstrained, that they are pushing those rules all the time, that they are interpreting them in the the most aggressive ways possible, and they regularly do things that break the spirit.
+[63:02] Speaker1: If not the letter of those laws, the spirit, if not the letter of the constitution.
+[63:07] Speaker1: And are immoral and illegal.
+[63:11] Speaker1: And so the real answer is nothing constrains them.
+[63:15] Speaker1: They are incredibly powerful.
+[63:17] Speaker1: Their mandate is to spy on everyone everywhere.
+[63:20] Speaker1: And they have an enormous budget and are singularly capable of doing that.
+[63:26] Speaker1: Whatever whenever we learn about details with the nsa does, we're both, you know, not surprised and surprised.
+[63:33] Speaker1: Like, oh yeah, like every time the nsa is a villain in a movie, they do this sort of thing and then oh my god, what do you mean?
+[63:40] Speaker1: They're doing that sort of thing.
+[63:42] Speaker0: So if something let's say factoring is solved or rsa solved or something like this, would the nsa?
+[63:53] Speaker0: Hold on to that, keep it a secret, and use it.
+[63:57] Speaker1: So we don't know right now that decision is governed by a federal order.
+[64:04] Speaker1: This is known as the vulnerability equities process, and we'll start simple.
+[64:08] Speaker1: Let's say the NSA discovers a flaw in an iPhone.
+[64:12] Speaker1: And think about it, there are two things they can do with it.
+[64:16] Speaker1: One, they can keep it secret, and use it to spy on the people they want to spy on.
+[64:22] Speaker1: Problem with that of course is someone else might know about it, and use it to spy on us.
+[64:28] Speaker1: Or.
+[64:29] Speaker1: they can like make it public, maybe they call the vendor and say hey, you've got this problem, you need to fix it.
+[64:35] Speaker1: And when they do that, they make it so that they can't use it to spy on adversaries, but that no one else can use it to spy on us.
+[64:45] Speaker1: That is known as the vulnerabilities equities debate.
+[64:48] Speaker1: This balancing offense versus defense, and the problem with the debate is you get one of the other.
+[64:55] Speaker1: Right, either everyone gets to spy or no one gets to spy.
+[65:00] Speaker1: So the question we're asking is would the nsa prioritize offense or defense?
+[65:07] Speaker1: What they will tell you, they will prioritize defense.
+[65:12] Speaker1: That if a vulnerability of that magnitude is known, that makes so much of the United States the free world vulnerable.
+[65:22] Speaker1: they will work.
+[65:23] Speaker1: to fix it.
+[65:25] Speaker1: And that will hold true for cryptography as well.
+[65:29] Speaker1: In the real world, we find lots of examples with the nsa doesn't do that with a hold it for attack.
+[65:38] Speaker1: There's a phrase, the nsa uses, it's called nobus.
+[65:42] Speaker1: Stands for nobody but us.
+[65:44] Speaker1: So what there's a little bit of conceit here, right?
+[65:47] Speaker1: We found this vulnerability either a math vulnerability in rsa or a subtle vulnerability in windows.
+[65:53] Speaker1: And we think it is so subtle and so clever that nobody but us could discover it.
+[66:00] Speaker1: Therefore, we the nsa feel safe.
+[66:03] Speaker1: Keeping it secret, using it in the offense, because you know we're protected by this nobus blanket.
+[66:10] Speaker1: Turns out nobus is largely bullshit.
+[66:12] Speaker1: It is not true vulnerability is discovered all the time, multiple times.
+[66:19] Speaker1: And my hope is that if the nsa finds a vulnerability of this magnitude, they realize like it's just three months for some other ai models going to discover it either in china or in public.
+[66:32] Speaker1: We better get ahead of ourselves.
+[66:36] Speaker1: And and and fix and patch and regain security.
+[66:40] Speaker1: But this is this debate has been going on in the intelligence community, in the in the security community for years.
+[66:47] Speaker1: I come strongly on the side of the defense, right, as long as.
+[66:52] Speaker1: Your phone is in, out of the pocket of every government official, and police officer, and judge, and ceo, and nuclear power plant operator, an election official, keeping it as secure as possible is paramount.
+[67:10] Speaker1: And taking vulnerabilities and using them on the offense, leaving us vulnerable.
+[67:16] Speaker1: is very dangerous.
+[67:18] Speaker0: He mentioned to me offline, the shadow brokers, what are the shadow brokers?
+[67:21] Speaker0: And what does it teach you about the nsa?
+[67:22] Speaker1: So this is a story from 2017.
+[67:26] Speaker1: And there's a group called the shadow brokers.
+[67:29] Speaker1: It's a hacker group.
+[67:29] Speaker1: The only knows who they are.
+[67:31] Speaker1: We believe that it was a front for the russian government, but there's no proof.
+[67:36] Speaker1: They release an enormous trove of nsa hacking tools.
+[67:42] Speaker1: That they got somewhere when we got to look at them, we the community, it looks like they were installed on some external server, maybe in germany.
+[67:53] Speaker1: And, They were grabbed somehow.
+[67:57] Speaker1: Some years before and released in 2017, the shadow brokers had some back and forth with extortion.
+[68:03] Speaker1: It didn't make any sense, but this are these are 2012, 2013 attack tools that were released in 2017.
+[68:12] Speaker1: And the neat thing about them is that we were able to look at specific vulnerabilities.
+[68:19] Speaker1: That the NSA had secret.
+[68:22] Speaker1: In 2012, 2013.
+[68:24] Speaker1: And then their status.
+[68:25] Speaker1: Five years later when they released.
+[68:28] Speaker1: So there were eight vulnerabilities total.
+[68:30] Speaker1: They all had cool code names and they say is great with code names when they're i think they're best skills.
+[68:36] Speaker1: And of those eight, three of them were independently discovered and patched.
+[68:42] Speaker1: One of them was discovered by cyber criminals.
+[68:45] Speaker1: In the wild and patched.
+[68:49] Speaker1: Four of them remain secret until the shadow brokers release the NSA tools.
+[68:57] Speaker1: RIGHT, SO IF WE'RE THINKING ABOUT NOBLES, I MEAN THAT'S AT LEAST ONE REAL-WORLD EXAMPLE.
+[69:06] Speaker1: Of independent discovery, it tells me that nobus is not reliable.
+[69:11] Speaker1: And and one of those vulnerabilities, it's called eternal blue, that was the nsa code name, turned out to be a really nasty one.
+[69:19] Speaker1: that.
+[69:20] Speaker1: If i look at that, i would say, wow, this is really important.
+[69:25] Speaker1: We need microsoft to patch this immediately.
+[69:28] Speaker1: But it was one of the ones that the nsa kept for offense until they were forced to tell microsoft about it because of the shadow brokers.
+[69:38] Speaker0: going to perplexity.
+[69:39] Speaker0: Eternal blue is an nsa linked exploit to remotely compromised vulnerable windows computers.
+[69:44] Speaker0: The shadow brokers publicly leaked it in april 2017.
+[69:48] Speaker0: What it did eternal blue targeted in a flaw cve 20170144 in windows implementation of cmb v1.
+[69:57] Speaker0: An older network protocol used for sharing files and printers.
+[70:02] Speaker0: What's interesting to you about eternal blue?
+[70:04] Speaker1: Eternal blue is a really powerful vulnerability and we know that after it was released, but after the patch was issued, it was the key vulnerability into very severe pieces of malware.
+[70:17] Speaker1: Wanna cry and not pet.
+[70:18] Speaker1: You one of them was north korea and so here even after.
+[70:23] Speaker1: The patch they're used by the offense to, to like extraordinary havoc and do major damage.
+[70:29] Speaker0: So these there's all these tools linked to the NSA.
+[70:34] Speaker0: That we have history about.
+[70:36] Speaker0: So you presume that there's a large number of tools today that we don't know about.
+[70:39] Speaker1: the best trove of information we have on the nsa is is from edward snowden and this is a snapshot in 2013.
+[70:50] Speaker1: And we have a lot of information about the capabilities and they were impressive.
+[70:55] Speaker1: I mean, you think about it, it's like cyber criminals.
+[70:58] Speaker1: But with a legitimate budget and a legitimate product roadmap, and they're taking all of the techniques of modern software engineering and applying them to hacking tools, and turns out they do a really good job.
+[71:14] Speaker1: And certainly the nsa hasn't stood still in the past dozen years.
+[71:20] Speaker1: Since snowden and my guess is their capabilities are are equally extraordinary today.
+[71:26] Speaker0: Do you think snowden is a hero and history will remember him as a hero?
+[71:31] Speaker1: I think he will whistleblowers have a lot of trouble in society.
+[71:35] Speaker1: Because whistleblowers betray their cohort for a higher principle.
+[71:41] Speaker1: Whether a corporate whistleblower or government whistleblower, they are betraying their their colleagues because of some greater principle, and as such, they're generally viewed as a betrayer.
+[71:55] Speaker1: Well, people in the us military back in 2013 were angry at him that he betrayed his country.
+[72:04] Speaker1: But he believes he's saving his country.
+[72:06] Speaker1: He's he's revealing things about his country that he wants fixed.
+[72:11] Speaker1: As time goes on.
+[72:14] Speaker1: Right, the people who are angry become less important or they die off, and history generally remembers.
+[72:21] Speaker1: The abuses that the whistleblower has shown.
+[72:25] Speaker1: So if history is a guide, snowden will be remembered as someone who exposed nsa abuses and many of them and that the documents he provided with journalists.
+[72:37] Speaker1: Shined a light, a much needed light on a very secret part of us government that shouldn't be secret that people should know about.
+[72:46] Speaker1: Yeah.
+[72:46] Speaker0: we talked about check on power.
+[72:48] Speaker0: I think that is one mechanism.
+[72:51] Speaker0: That checks the power of the nsa.
+[72:52] Speaker0: So i think what edward snowden did is a heroic action.
+[72:56] Speaker1: at great personal cost.
+[72:57] Speaker0: Yeah.
+[72:57] Speaker1: great personal cost.
+[72:58] Speaker1: Still in russia.
+[72:59] Speaker1: He's not, he's not been able to come home.
+[73:01] Speaker1: Now he's made a life there and he's doing best and, you know, he's internet generation.
+[73:06] Speaker1: So we all make do with where we are if we have power and internet, but it's so a big deal and it's and it's i'm sure it's hard.
+[73:15] Speaker0: It's also hard to be ostracized by your like you said, cohort community, we're social beings.
+[73:23] Speaker0: It's it sounds like a silly thing to say, but you work for a company or you work for a government.
+[73:28] Speaker0: It's hard to walk away from all that knowing that you'll be.
+[73:33] Speaker0: There's an asymmetry of power, so you'll be lied about in the short term a lot.
+[73:37] Speaker0: There's going to be very powerful people that want to destroy your reputation and all that kind of stuff.
+[73:42] Speaker0: And then to put your own principles above all that.
+[73:46] Speaker0: It's it's what i hope there's is as ai gets more and more powerful.
+[73:51] Speaker0: I hope there's heroes like that that walk among us.
+[73:54] Speaker1: I used to have him zoom into my class so we have to talk about it yet.
+[73:57] Speaker1: I of course you did.
+[73:58] Speaker1: I i teach cybersecurity policy at the harvard kennedy school at the university of toronto and.
+[74:05] Speaker1: I would have him zoom into my class and my class was 100 100 students.
+[74:09] Speaker1: It's a graduate class and there was a bunch of military in that class.
+[74:13] Speaker1: And i would tell them, i said, you know, if you for reasons of either ethics or your job, you feel you can't be here.
+[74:23] Speaker1: During this conversation, you're excused.
+[74:25] Speaker1: Please don't feel you have to, but I recommend you stay because whatever your position is, whether you think he's a hero or a villain.
+[74:34] Speaker1: Your opinion will be changed.
+[74:36] Speaker1: By this hour-long conversation, because he's human.
+[74:41] Speaker1: and.
+[74:42] Speaker1: There are good things, there are bad things, there are things he's saying that are rationalizations, there are things he's saying that are that are that are not true.
+[74:51] Speaker1: And then what i told my class is after he's gone, i will stay for another hour, and i will do my best to tell you the truth, and i will answer the questions he wouldn't answer.
+[75:04] Speaker1: I will tell you where i think he was not being totally honest, where he might be fooling himself, and we'll talk about the complicated person that the human is, and not just the caricature of what you might think he is.
+[75:22] Speaker1: Yeah.
+[75:22] Speaker0: that tension.
+[75:23] Speaker0: That tension between.
+[75:26] Speaker0: People that are currently working in government and this simple.
+[75:30] Speaker0: Of.
+[75:32] Speaker0: The flaws of government at a particular moment in history.
+[75:36] Speaker1: It's just we're seeing the same sort of thing play out with the ai companies.
+[75:40] Speaker1: You know, we're seeing people come out as self-proclaimed whistleblowers.
+[75:45] Speaker1: This stuff is happening.
+[75:46] Speaker1: You should be aware of it.
+[75:48] Speaker1: The company's not telling you these things and you know, history will tell us, you know, what of this is true.
+[75:56] Speaker1: What if this was actually worrisome?
+[75:58] Speaker1: What if it was was far-fetched and things we didn't have to worry about.
+[76:02] Speaker1: It's a very tumultuous time.
+[76:04] Speaker0: On the cryptography front on the security front on the nsa front.
+[76:07] Speaker0: There's this concept of harvest now decrypt later.
+[76:10] Speaker0: Can you explain that concept?
+[76:13] Speaker0: because it kind of connects to with the the all the cryptography stuff we've been talking about, all the concerns maybe about the NSA we've been talking about.
+[76:20] Speaker0: This idea that you can gather a bunch of encrypted data, even though you don't know how to decrypt it, and just wait, wait until you know how to decrypt it.
+[76:28] Speaker1: But so think of what we talked about.
+[76:29] Speaker1: We've talked about cryptanalysis getting better, we've talked about things becoming insecure as we learn more.
+[76:37] Speaker1: So it turns out if you have a big enough data center.
+[76:40] Speaker1: You can start collecting things today that you can't decrypt.
+[76:46] Speaker1: That maybe tomorrow you can, maybe next year you can.
+[76:49] Speaker1: And it's funny, like well before all these ai data centers, there was the utah data center.
+[76:55] Speaker1: Utah data center is this massive data center, probably not massive anymore, but back then it really was.
+[77:01] Speaker1: That the nsa built in the middle of utah.
+[77:05] Speaker1: And we were all sure they were using that to collect all sorts of data that they couldn't decrypt, to decrypt later, to do some massive precomputations that maybe will allow them to decrypt things more easy.
+[77:18] Speaker1: But to, you know, do all sorts of things that you need a massive data center to do.
+[77:23] Speaker1: So there is this notion that governments are collecting data today that.
+[77:31] Speaker1: They believe by some, you know, measure of belief that they will be de- able to decrypt sometime soon.
+[77:38] Speaker1: Now you think about it, what sorts of data is that gonna be?
+[77:41] Speaker1: 'cause a lot of our secrets.
+[77:44] Speaker1: Aren't secret for very long.
+[77:47] Speaker1: You know, this year's secret automobile test drives our next year's models, right?
+[77:54] Speaker1: So it's so things like products, even drug discovery in a few years, either becomes public or, you know, it's a new drug or it's not a new drug, then it is a spies.
+[78:05] Speaker1: Well, that's something that needs to remain secret for a long time.
+[78:08] Speaker1: The cia will keep the entities of spies secret until the spy is dead and all their children are dead.
+[78:15] Speaker1: As you can imagine, this could be an 80 year old secret.
+[78:18] Speaker1: So there are some long-term secrets.
+[78:21] Speaker1: And there's a belief that that this harvest now decrypt later is happening.
+[78:26] Speaker1: And we think about it.
+[78:29] Speaker1: That stuff doesn't become public, right?
+[78:32] Speaker1: When the nsa is able to decrypt something that it couldn't decrypt, it doesn't announce it.
+[78:38] Speaker1: It doesn't issue a press release.
+[78:40] Speaker1: It doesn't provide the data.
+[78:41] Speaker1: It keeps it secret.
+[78:43] Speaker1: Now, maybe eventually it releases the data.
+[78:45] Speaker1: So, historical example, the soviet union would use one-time pads in the 1950s to encrypt very sensitive data.
+[78:55] Speaker1: Turns out money was tight and they reused their one-time pad came to time pads ending back cryptography.
+[79:01] Speaker1: That is the single worst thing you could possibly do with a one-time pad.
+[79:05] Speaker1: The nsa figure that out.
+[79:07] Speaker1: I'm not sure how maybe maybe they were told maybe they just checked to see but they're able to decrypt messages and we now know that story.
+[79:16] Speaker1: because it is ancient history, but for harvest now decrypt later.
+[79:24] Speaker1: The agencies are going to keep that stuff private.
+[79:26] Speaker1: So anything that you might be worried about the time horizon of that's long, you need to have a lot of redundancy in your cryptography because you're not just worried about the cryptographers of today.
+[79:40] Speaker1: You're about the photographers of 10 years from now, 20 years from now.
+[79:44] Speaker0: So what's your general view on mass surveillance?
+[79:48] Speaker0: And where things are going, you've been a privacy advocate for a long time.
+[79:53] Speaker0: So we've been talking about nsa.
+[79:57] Speaker0: they are kind of a serious violation or threat at a mass scale to our.
+[80:05] Speaker0: Right human right to privacy.
+[80:10] Speaker1: what we've learned.
+[80:12] Speaker1: Over the decades is that.
+[80:16] Speaker1: Sure, governments will invade our privacy, but corporations do too.
+[80:21] Speaker1: I mean, most exquisite surveillance tool ever invented is your smartphone.
+[80:26] Speaker1: Right, it knows where you are at all times, it knows who you talk to.
+[80:32] Speaker1: It knows when you wake up, when you go to sleep, it's the first and last thing you touch, when you do that.
+[80:38] Speaker1: It knows who you sleep with, because you both have one, and they're next to each other.
+[80:42] Speaker1: And and this device, we willingly put in our pockets every day, we carry it around with us, so we willingly go on facebook, go on google, we give up our privacy for for free internet.
+[80:58] Speaker1: services and.
+[81:00] Speaker1: you know, a couple of decades ago, the nsa realized, you know, we don't have to spy on everybody.
+[81:07] Speaker1: These companies are spying on everybody already.
+[81:09] Speaker1: We just need to get ourselves a copy.
+[81:12] Speaker1: And and one of the revelations from the snowden documents was how much the nsa piggybacks.
+[81:18] Speaker1: Of corporate surveillance.
+[81:20] Speaker1: This is mass surveillance, right?
+[81:23] Speaker1: It's not follow that car, it's follow every car.
+[81:26] Speaker1: It's not, i'm going to put a trap and trace register on your phone because you were a known criminal.
+[81:31] Speaker1: I'm gonna figure out who you call.
+[81:32] Speaker1: It's i'm gonna subpoena verizon and get the call records of everybody.
+[81:38] Speaker1: And it's this mass surveillance.
+[81:41] Speaker1: That is unconstitutional and wrong.
+[81:45] Speaker1: I mean targeted surveillance is something we accept.
+[81:48] Speaker1: We we willingly give the police extraordinary powers.
+[81:53] Speaker1: Of investigation to solve crimes, and we do that because we want less crime.
+[81:59] Speaker1: But to ensure that the police don't violate this.
+[82:04] Speaker1: We have processes, we have a warrant process.
+[82:06] Speaker1: Police goes in front of a judge and says, here's my evidence, i need to wiretap this person, i need to, you know, invade this person's privacy, need to break into their house and look at their documents, whatever it is.
+[82:17] Speaker1: Mass surveillance gets around that.
+[82:19] Speaker1: Right.
+[82:20] Speaker1: It's watching everybody and you know back in the in snowden's decade it was data from from the internet data from from phones today.
+[82:32] Speaker1: It's things like flock cameras.
+[82:35] Speaker1: And other smart technologies.
+[82:38] Speaker1: It is more information from your phone and internet of things.
+[82:43] Speaker1: It's from your car and all of these devices collecting data about the people that are using them.
+[82:50] Speaker1: That is being used to both government and corporate surveillance and and the two very much go hand in hand separately, but interacting in the united states.
+[83:00] Speaker1: country like china where corporations and governments are much more intermingled, it is more ah, it is more direct.
+[83:06] Speaker1: But now we're pretty much under surveillance all the time simply because of the computers we use.
+[83:13] Speaker0: What is the biggest damage you're concerned about with mass surveillance?
+[83:17] Speaker0: So for me, i love america and there's a certain kind of individual freedom.
+[83:23] Speaker0: That is part of the american spirit.
+[83:25] Speaker0: And one of the things that worry about with mass surveillance, one of the many things is that.
+[83:30] Speaker0: A kind of fear permeates the public, where's, where everybody becomes a little bit nervous to speak up.
+[83:40] Speaker0: To speak their mind.
+[83:42] Speaker0: When nobody speaks up, you get this kind of sense that nothing is wrong, and then authoritarian governments or abusive governments or abusive companies.
+[83:54] Speaker0: Can gain more and more power, and you have a sense, well, feels a little wrong, but nobody else around me thinks it's wrong.
+[84:02] Speaker0: So, i guess i'll just kind of ignore it, and life is pretty good, and you just convince yourself of a narrative.
+[84:08] Speaker0: And then, before you know it, you're in north korea.
+[84:13] Speaker1: I mean privacy important for a lot of things, for personal liberty, autonomy, for democracy, business competitiveness.
+[84:20] Speaker1: What you're talking about is something really pervasive, and and and the term is a chilling effect, right?
+[84:27] Speaker1: That if you could be observed, you will watch your speech and actions, and you will conform.
+[84:34] Speaker1: And you will not say things that might be looked upon badly.
+[84:38] Speaker1: You will not do things that some of the authorities might notice.
+[84:42] Speaker1: And and and it is real, and you're right that it doesn't just affect you, but it affects the environment, because you get your cues of what's.
+[84:52] Speaker1: Okay, to talk about by what other people talking about.
+[84:55] Speaker1: And if everyone's worried that if they say something, police are going to knock on their door, they're not going to say it.
+[85:01] Speaker1: And now no one knows what anyone else is thinking.
+[85:05] Speaker1: Everyone is afraid of that.
+[85:07] Speaker1: That does happen.
+[85:08] Speaker1: I mean, that is that chilling effects are documented and they affect social progress.
+[85:13] Speaker1: So i think about, i don't know something like.
+[85:16] Speaker1: An issue that has changed over the decades like gay marriage or marijuana legalization, right?
+[85:22] Speaker1: It goes from immoral and illegal to illegal.
+[85:27] Speaker1: But some people think it's moral to its moral, but it's still illegal to its moral and legal.
+[85:36] Speaker1: But in order for that step to happen to go from immoral and illegal, You need experimentation.
+[85:42] Speaker1: Someone has to try pot once and say, you know, that wasn't that bad.
+[85:47] Speaker1: And then over the years, over the decades, there's more social acceptance, and then the law catches up.
+[85:56] Speaker1: But if you imagine surveillance arresting the first person who tried pot, or people who are engaging in gay sex, then it never becomes socially acceptable, cause it's stamped out in the beginning.
+[86:12] Speaker1: So privacy is necessary for social progress and i think that is the most important value.
+[86:19] Speaker0: but all kinds of like political progress intellectual progress ideological progress 百 分 之 1 0 0 so this you know we sometimes talk negatively about social media there is a lot of crazy people there is so much division there is all kinds of crazy shit being said online but sometimes when i am feeling better about the world i will just look at social media and all these people talking shit and all these conspiracy theories and all.
+[86:42] Speaker0: Craziness and weirdness, the full range of humanity there.
+[86:46] Speaker0: And i say, i'm damn, i'm glad to be in america, you know, like just seeing that you can say you could be extremely critical of the president of the united states.
+[86:58] Speaker0: And it's great.
+[87:01] Speaker1: And we are on messy species.
+[87:04] Speaker1: I am not on any social media.
+[87:06] Speaker1: You're not.
+[87:06] Speaker0: just fascinating.
+[87:08] Speaker1: I know it makes me a freak but i'm makes me highly productive as well.
+[87:11] Speaker0: Yeah, i find that social media can be distracting to clear thinking.
+[87:16] Speaker0: And, you know, slow deep clear thinking is required to understand the world, even when the world is changing as quickly as it currently is.
+[87:26] Speaker0: So we mentioned mass surveillance.
+[87:28] Speaker0: How do you think ai is changing the mass surveillance world?
+[87:31] Speaker0: The threat of mass surveillance and the dynamics of mass surveillance.
+[87:35] Speaker1: So mass surveillance is older than ai, right?
+[87:37] Speaker1: It's.
+[87:39] Speaker1: It's your phone, it's where you are, it's who you're with, it's what you're purchasing, it's who you're calling, it's who you're texting.
+[87:47] Speaker1: and the ability to do that is is decades old, right?
+[87:51] Speaker1: it's collecting the data and analyzing it.
+[87:53] Speaker1: that's big data.
+[87:54] Speaker1: that's not ai.
+[87:55] Speaker1: what we couldn't do.
+[87:58] Speaker1: Was eavesdrop on the conversations.
+[88:00] Speaker1: So, it was very easy to collect data on who's calling who, but to know what they were saying required a person to eavesdrop on the conversation.
+[88:09] Speaker1: And that you couldn't do in a mass way, you had to do it individually, and that's what ai is changing.
+[88:16] Speaker1: Like ai, because it can make sense of things, it can summarize things.
+[88:20] Speaker1: It enables mass spying in the same way that the internet enabled mass surveillance.
+[88:27] Speaker1: So, the internet, you could follow every car, that's not ai.
+[88:31] Speaker1: But listening on every conversation, that is ai, and that's suddenly possible.
+[88:36] Speaker1: And you can imagine a country like they take china.
+[88:40] Speaker1: Eavesdropping on every phone call.
+[88:42] Speaker1: And you know, if something untoward is said forwarding a summary to some human security official who will do whatever they do.
+[88:51] Speaker1: And that's something that that wasn't possible for ai and ai makes possible.
+[88:55] Speaker1: I think that is the thing to worry about that next step to go from surveillance to spying.
+[89:01] Speaker0: before i forget, ah, i have i have to ask, what do you think is going on with all the outages that we're seeing?
+[89:09] Speaker0: The banking system, airplanes, all the systems we rely on all around us, they seem to be going out, to, on a daily basis, sh- shutting down, coming back up.
+[89:22] Speaker0: And then everybody's acting like nothing's going on.
+[89:26] Speaker1: And so there was a week, it was like microsoft, it was the faa, it was some banks and i'm getting a lot of calls on like are these related?
+[89:36] Speaker1: Is this a conspiracy?
+[89:37] Speaker1: Because of course we humans see conspiracies everywhere.
+[89:40] Speaker1: We see patterns everywhere.
+[89:42] Speaker1: It turns out they were all independent.
+[89:44] Speaker1: It was all just a really bad week.
+[89:46] Speaker1: It was all coincidence.
+[89:48] Speaker1: But i think we're seeing in general this increase in volatility, right?
+[89:54] Speaker1: As ai is increasing the pace of everything.
+[89:59] Speaker1: We're updating faster, we're releasing patches faster, we're doing more things and now we're running close to the edge.
+[90:08] Speaker1: So, i think things are getting more volatile.
+[90:12] Speaker0: Because everything is.
+[90:13] Speaker0: Do you think this is a short term thing?
+[90:15] Speaker0: I mean, my hope is this just really software teams that gotten used to the stale slow progress of things are now like speeding up, waking up like figuring out the processes for how to update all the all the software in a rapid rate.
+[90:32] Speaker0: And then obviously through that process, as they develop it, breaking the system.
+[90:36] Speaker0: But this seems like.
+[90:38] Speaker0: Hopefully, a short term.
+[90:40] Speaker0: Phase for all of these systems.
+[90:43] Speaker1: I hope it is.
+[90:43] Speaker1: I mean, ai has the promise to speed up development to make software better, higher quality to make systems more resilient.
+[90:52] Speaker1: If we choose to do that and make resilience and security are our costs.
+[90:58] Speaker1: And they don't pay off immediately.
+[91:00] Speaker1: So lots of companies will skimp on those costs, but potentially ai can do a lot of good here.
+[91:09] Speaker1: Making our systems more resilient making patches.
+[91:13] Speaker1: Better just reducing these failures.
+[91:17] Speaker1: I think near term, it's going to be a lot more volatility.
+[91:19] Speaker1: A good example is windows monthly update.
+[91:22] Speaker1: So if you have a windows machine, second tuesday, every month is patch tuesday and microsoft will release a patch sort of all the things they found in the month before.
+[91:32] Speaker1: You go back a year and a typical patch tuesday would fix between 1500 vulnerabilities.
+[91:38] Speaker1: Because that was the pace of human discovered vulnerabilities.
+[91:42] Speaker1: Uh, november, it was like 1500.
+[91:46] Speaker1: October was like 1200.
+[91:47] Speaker1: I don't remember even know what december is.
+[91:50] Speaker1: And that reflects ai, like ai is a vulnerability finder, but it really shows how the defense wins here.
+[92:00] Speaker1: Because, An attacker finds a vulnerability, they use it to break into systems, and they do it at some rate and some damage.
+[92:08] Speaker1: Microsoft finds it, they patch it, they fix it, and from now until the end of time, that vulnerability is gone.
+[92:16] Speaker1: And one of the things we're going to learn over the coming year or two, is the answer to a debate that has gone on long in cybersecurity is our vulnerabilities sparse or plentiful if they're sparse.
+[92:30] Speaker1: Then if i find five and fix them, i've done, i've done a real good service if they're plentiful, if they're millions, Then finding and fixing five is irrelevant.
+[92:41] Speaker1: The data to watch.
+[92:43] Speaker1: Is how many vulnerabilities are in microsoft patch tuesday every month.
+[92:47] Speaker1: If it continues to go up, if it's 2000 and 3000 and 5,000, we know that the vulnerabilities are plentiful, right?
+[92:55] Speaker1: Ai is finding more and more of them, but if they tail off to 2000 and 1500 and 1200 and 500,We know they're getting harder to find and they're more sparse.
+[93:07] Speaker1: And my guess is that in a year or so, researchers are going to go back to windows 95 windows nt windows ancient.
+[93:16] Speaker1: And look for the vulnerabilities there.
+[93:18] Speaker1: So we're going to learn.
+[93:20] Speaker1: Did we get better?
+[93:21] Speaker1: Did we get worse?
+[93:23] Speaker1: Is gonna be a lot of interesting historical analysis.
+[93:27] Speaker1: Of old software and we're going to learn a lot more about how vulnerabilities work, how we introduce them, how long they stay.
+[93:34] Speaker1: I'm actually really excited about this result because we've been debating this for freaking decades and to have an answer, we pretty cool.
+[93:42] Speaker0: Yeah, so it's fundamental study of the space of vulnerabilities in real world systems in the space of real world systems.
+[93:51] Speaker0: Yeah, it's a really interesting question.
+[93:52] Speaker0: Is basically underlying that question of sparsity is, can we get to the bottom of it?
+[94:00] Speaker0: Basically solve all most vulnerabilities.
+[94:03] Speaker1: and is apple better than microsoft?
+[94:05] Speaker1: Like we could compare the two companies.
+[94:07] Speaker1: We could look at open source projects over the decades is linux better than windows.
+[94:11] Speaker1: All these things we have an oracle that can answer it.
+[94:16] Speaker0: Just looking at your life, I know you're not one to talk about feelings much, but like, how does it feel that.
+[94:24] Speaker0: That's so much of the world is changing before our eyes to where it seems like all the code that's been written, all the great programmers of the past decades that build all these incredible systems.
+[94:37] Speaker0: All of that in a snap of a finger, and now across a few months, i've become kind of.
+[94:43] Speaker0: Obsolete it and revealed as being.
+[94:48] Speaker0: Not that beautiful of code, it can be done that much better and done much better in automated ways.
+[94:53] Speaker0: And it's just sad to lose some so much human created beauty in the realm of engineering software engineering.
+[95:01] Speaker0: Do you feel that?
+[95:02] Speaker1: I mean that's true but you also know that.
+[95:04] Speaker1: Codes pretty ugly that when you dig under the hood of pretty much any piece of software, it's kind of a mess in there.
+[95:12] Speaker1: And we've always on the internet just barely made things work.
+[95:17] Speaker1: And the beauty is the fact that, i mean, this hasn't collapsed yet.
+[95:21] Speaker1: How is that possible?
+[95:22] Speaker1: And we're really good at that, really good at like pedaling just ahead of the chaos and keeping it functioning.
+[95:29] Speaker1: But there's a lot of technical debt.
+[95:31] Speaker1: There's a lot of of things that we know we should fix, if we only had the time or money.
+[95:36] Speaker1: And and programming is gonna change.
+[95:39] Speaker1: You know, programmers have different feelings about it.
+[95:42] Speaker1: I'm excited about the possibilities.
+[95:45] Speaker1: I think a lot about.
+[95:47] Speaker1: The fact that things are going to get more secure, that after this volatility where things are much more dangerous, things are going to get more secure, and and having an ai write the code, being able to step back and talk about what i want.
+[96:04] Speaker1: Rather than how i want it done.
+[96:07] Speaker1: Think will be a huge.
+[96:10] Speaker1: Change and advantage to humanity.
+[96:13] Speaker1: Because that's going to be our ceiling, right?
+[96:17] Speaker1: You know, if i want to build a house, i can only get the best house.
+[96:21] Speaker1: I know how to ask for.
+[96:24] Speaker1: And it's same thing with software.
+[96:26] Speaker1: We're gonna have to learn how to get much better at asking.
+[96:30] Speaker1: because the AI can do whatever we want, but if we don't tell it what we want, it's gonna do.
+[96:36] Speaker1: something kind of random.
+[96:38] Speaker1: And that's where the beauty is gonna be in that.
+[96:43] Speaker1: ideation.
+[96:45] Speaker1: What do I want it to do?
+[96:46] Speaker1: How do I want it to look?
+[96:47] Speaker1: How do I want it to interact with people?
+[96:51] Speaker1: And that's a different skill.
+[96:54] Speaker1: and it's gonna be a hard transition period.
+[96:56] Speaker1: I mean, this is this is as volatile as the industrial revolution.
+[97:00] Speaker1: But i think it's gonna be really interesting and unrecognizable.
+[97:03] Speaker0: Yeah, and there's going to be a lot of social and political turmoil, which is scary, just like the industrial revolution, just just like when the printing press came out.
+[97:10] Speaker0: We remember the printing press is a great invention, and it is absolutely, it's the foundation of modern civilization, but there was a lot of turmoil.
+[97:20] Speaker1: An industrial revolution.
+[97:22] Speaker1: I mean, i think that the ai revolution will be greater than industrial revolution.
+[97:28] Speaker1: So i think the industrial revolution as the first time that we as a species were able to consume calories outside our body at scale and that change made everything modern possible.
+[97:41] Speaker1: Pretty much everything i can see in this room made possible because of industrialization.
+[97:46] Speaker1: Ai is the first time that we as a species can do cognition outside our bodies at scale.
+[97:55] Speaker1: And i think the changes will be equally unrecognizable unimaginable, just like you couldn't.
+[98:04] Speaker1: Take someone pre-industrial revolution and have them predict what it looked like in the 1950s.
+[98:09] Speaker1: You couldn't possibly.
+[98:10] Speaker1: Take one of us to predict what the world will look like after you can do thought computation, right?
+[98:20] Speaker1: Cognition at scale outside our bodies, it's gonna be an unrecognizable world.
+[98:26] Speaker0: Do you think there is some.
+[98:29] Speaker0: threat to human civilization from ai as some folks talk about.
+[98:34] Speaker1: i don't, i am not a a doomer.
+[98:37] Speaker1: i think that's a lot of projection.
+[98:39] Speaker1: i think it's people projecting their fears onto ai, and reality is much more convoluted.
+[98:45] Speaker1: I think what we are going to see are super empowered humans with ai and that's what i worry about.
+[98:50] Speaker1: It's not ai doing things that people with ai doing.
+[98:54] Speaker0: things ai giving a lot of power to humans and humans, abusing power being corrupted by power and abusing that power.
+[99:00] Speaker1: Ai is a power enhancing technology.
+[99:03] Speaker1: And if you want to use it to make the world better, ai will help you to do that.
+[99:08] Speaker1: If you want to use it, make the world worse, ai will help you as well.
+[99:12] Speaker1: It increases the power of the people who are using it.
+[99:14] Speaker1: So here's the problem.
+[99:17] Speaker1: That it makes.
+[99:20] Speaker1: Society more volatile.
+[99:21] Speaker1: So we can imagine a graph of how much damage 10 angry people could do before they're subdued throughout history.
+[99:29] Speaker1: Right?
+[99:30] Speaker1: You can imagine them an ancient history in roman times, the middle ages through the renaissance gunpowder is invented, you know, technology makes them more capable of doing damage to today where we can imagine a group of 10 people creating a large explosive or a bioweapon, right?
+[99:52] Speaker1: Ai will increase the amount of damage those ten people can do.
+[99:57] Speaker1: So i am worried that with this super empowered, intellectual capability given by ai 10 people going to do a lot of damage.
+[100:08] Speaker1: Before they're subdued, and the worry is they can do so much damage, they will affect society.
+[100:14] Speaker1: Now, i thought about this, and i think like, did i just explain the fermi paradox?
+[100:20] Speaker1: Like, did i just explain why no civilization gets beyond this point, because.
+[100:28] Speaker1: The five sigma people could just ruin it for everybody.
+[100:32] Speaker1: I hope that's not true.
+[100:34] Speaker1: My, but this is kind of that nick bostrom way of thinking, that the volatility of people means that we can no longer rely on the fact that you know there's only so much damage you can do.
+[100:48] Speaker1: So, i'm worried about you, but not that much.
+[100:51] Speaker0: Isn't that the bigger philosophy of security?
+[100:55] Speaker0: The dynamics you attacker and defender that may be.
+[101:00] Speaker0: One of the reasons that explains the fermi paradox that we haven't seen aliens is that eventually the attacker wins.
+[101:08] Speaker1: And the attacker wins if they can do so much damage before the defenders respond.
+[101:12] Speaker1: Defense is almost inherently responsive.
+[101:15] Speaker1: At least the way we do it, i mean we can imagine, you know, shackling everybody in chains and keeping them in their house, and and never letting them out, and and nothing bad could happen, but nothing good could happen.
+[101:24] Speaker1: But in a free society, we generally let people do what they want.
+[101:28] Speaker1: If they break the rules, we punish them.
+[101:31] Speaker1: But that only works if the cost of breaking the rules is relatively low, like you murder a few people, that's a tragedy, but it's not you drop a city.
+[101:41] Speaker1: But if the danger is you drop a city, you can't wait for them to do it.
+[101:47] Speaker1: And I think about that primarily in the biosphere.
+[101:51] Speaker1: Like what will happen if bad actors are able to create bio weapons?
+[101:57] Speaker1: 'cause there's gonna be someone out there that just wants to ruin it for as many people as possible.
+[102:01] Speaker1: That's their goal, is is to harm, to cause chaos, to cause death, and we need to figure out how to stop them.
+[102:09] Speaker1: Now.
+[102:10] Speaker1: we need to work on our defenses, they're faster and more agile, so detection response.
+[102:16] Speaker1: we also need to deal with prevention.
+[102:18] Speaker1: And how do we do that without stifling freedom?
+[102:23] Speaker1: and what happens if we move to a world where we can't.
+[102:27] Speaker0: and then if you stifle freedom that has the nineteen eighty four effect potentially.
+[102:33] Speaker0: Where abuse comes the other way and it could be also equally destructive.
+[102:37] Speaker0: When you, when you destroy the human spirit, you can destroy human civilization in a different way by suffocating it.
+[102:47] Speaker1: So we need defense to win.
+[102:48] Speaker1: We need to figure out how defense can win in this back and forth.
+[102:53] Speaker1: insecurity.
+[102:55] Speaker1: How we can either survive what the offense can do by reacting quickly or preventing it in a way that doesn't prevent a bunch of other things at the same time.
+[103:05] Speaker0: One one one one really important thing you said respond.
+[103:10] Speaker0: So.
+[103:11] Speaker0: We have to be in a situation where a single attack.
+[103:15] Speaker0: Can't destroy all of human civilization.
+[103:18] Speaker0: So like nuclear weapons already sneaking up on that.
+[103:23] Speaker0: There could be bio weapons or ai.
+[103:25] Speaker0: So one response to that one way to make it resilient to where attack can't destroy human civilization is of course the the elon propagate throughout.
+[103:36] Speaker0: backups in space, which is.
+[103:41] Speaker0: A very hopeful vision, but of course, the rate at which we can do that is constrained by physics.
+[103:48] Speaker0: Unfortunately, because it's very hard problem.
+[103:50] Speaker0: Maybe that problem is fundamentally harder than the problem of creating cognition outside of our bodies, like you said, and then maybe that explains it for me paradox.
+[104:01] Speaker1: I mean security is prevention detection response, i guess in recovery.
+[104:06] Speaker1: It's a normally.
+[104:07] Speaker1: In our world, we do detection response, right?
+[104:10] Speaker1: I'm not wearing a bulletproof vest.
+[104:12] Speaker1: Someone wants to shoot me, they would shoot me.
+[104:13] Speaker1: But what would happen is they would get arrested and they would get tried and they would get thrown in jail.
+[104:18] Speaker1: And that detection response.
+[104:22] Speaker1: Hopefully has some back channel towards future prevention.
+[104:25] Speaker1: You're not going to do it because you don't want to get caught.
+[104:28] Speaker1: That of course back channel fails with suicide terrorism.
+[104:31] Speaker1: We learned that in 2001.
+[104:34] Speaker1: But it is responsive.
+[104:36] Speaker1: But if the damage the person does is so great, as you mentioned mentioned nuclear weapon, you can mention bio, then we can't rely on detection response.
+[104:46] Speaker1: So there's a long-standing balance that might have to change.
+[104:51] Speaker1: There are some really unpleasant ways to to look at this and they're hopefully to look at this.
+[104:56] Speaker1: It's hard to know what's going to happen.
+[104:59] Speaker1: And i worry that we as society will be very reactionary.
+[105:04] Speaker1: And, you know, cause ourselves harm in an ill-fated attempt to get some near-term.
+[105:10] Speaker1: Security.
+[105:11] Speaker1: We'll sort of see how this plays out.
+[105:13] Speaker0: So emotion like you write about talk about is a part of security.
+[105:18] Speaker1: ocean is very much a part of security.
+[105:20] Speaker1: It is part of security that often touches you first.
+[105:24] Speaker1: I'll write that security is both a feeling and reality.
+[105:27] Speaker1: It's actually a very overloaded word.
+[105:30] Speaker1: Like what is security mean?
+[105:31] Speaker1: It means all sorts of things but you can feel secure when you're not and you could.
+[105:37] Speaker1: Be secure when you don't feel it.
+[105:39] Speaker1: And we know that the united states about people's views of the crime rate, which often varies wildly from what the actual crime rate is.
+[105:47] Speaker1: I first encountered this when a friend of mine had a baby.
+[105:53] Speaker1: And i went to visit her in the hospital and it turns out i didn't know this that nowadays you go to the hospital, they put a an rfid bracelet on the baby's wrist.
+[106:02] Speaker1: they put a corresponding bracelet on the mother's wrist and then when the baby is too far from the mother an alarm goes off.
+[106:10] Speaker1: Night, obvious security measure prevents baby snatching from hospitals.
+[106:14] Speaker1: So of course, i go home and start researching how common is baby snatching from hospitals.
+[106:19] Speaker1: And it turns out, it pretty much never happens.
+[106:22] Speaker1: But if you think about it, if you have a new mother with a baby, and you need to take that baby away to do some medical tests or something.
+[106:31] Speaker1: You want to reassure that mother who might be scared about baby snatching.
+[106:36] Speaker1: So a little bit of what i call security theater.
+[106:40] Speaker1: Goes a long way to make the person feel better, even though it doesn't actually solve for legitimate threat.
+[106:49] Speaker0: Can you explain security theater and.
+[106:51] Speaker0: You're kind of implying that there's a good side, a usefulness, a practical usefulness, and maybe even an ethical usefulness to security theater.
+[107:00] Speaker1: I mean, there is, but i came to that late.
+[107:01] Speaker1: Security theater is a term i invented.
+[107:03] Speaker1: Probably my greatest contribution to popular culture is the term security theater.
+[107:09] Speaker1: And what i mean by it is like that baby bracelet security that looks good but doesn't do anything and i coined the term just after september 11th.
+[107:20] Speaker1: They have the terrorist attacks when we saw a rise of kind of dumb security measures.
+[107:26] Speaker1: So to i remember is that there were national guard troops stationed in airports.
+[107:30] Speaker1: They were often on on rubber rubber match just after security carrying big guns.
+[107:35] Speaker1: Those guns had no bullets because of course he took a 20 year olds at airports.
+[107:39] Speaker1: Don't give them guns with bullets that'd be dumb.
+[107:41] Speaker1: Right, total security theater, but people who are afraid to fly, they might see that soldier and feel better.
+[107:49] Speaker1: Second thing i would see are id checks in buildings.
+[107:53] Speaker1: So you in new york, you walk into a building, you want to see your id.
+[107:56] Speaker1: What do they do with it?
+[107:56] Speaker1: Nothing, they just look at it.
+[107:58] Speaker1: I assure you, every single terrorist has an id.
+[108:00] Speaker1: Like it doesn't do anything, it is security theater.
+[108:04] Speaker1: So this is my term when I'm deriding security measures that we're implementing in this very fearful aftermath.
+[108:13] Speaker1: but that don't actually provide security, and I use it as a term of derision.
+[108:18] Speaker1: But it really was a few years later, actually, when i went to the hospital and saw that baby monitor, that i realized that sometimes, when you're feeling in reality are out of whack.
+[108:30] Speaker1: You need to make the feeling better, so it matches reality.
+[108:34] Speaker1: And there some security theater can be valuable, doesn't do security, it's doing.
+[108:41] Speaker1: Therapy as soon as psychology was.
+[108:43] Speaker0: it's probably recalibrating your feelings.
+[108:45] Speaker1: your natural calibrating is a good way to say it.
+[108:47] Speaker0: Yeah, that's fascinating.
+[108:49] Speaker0: But how you do that?
+[108:50] Speaker0: Well, it's a, it's a difficult optimization problem that perhaps should not be trust.
+[108:55] Speaker0: We shouldn't trust our government to do that optimization problem as perhaps.
+[108:59] Speaker0: I don't know what your feelings are, but i'm guessing us taking our shoes at the airport.
+[109:05] Speaker0: Is not an effective security measure against terrorism.
+[109:08] Speaker1: It is not.
+[109:09] Speaker1: And when i went, i would write about it.
+[109:11] Speaker1: I wrote a ride about the tsa all the time.
+[109:15] Speaker1: Kip holly and i who is the head of the tsa back?
+[109:17] Speaker1: Then he would have debates.
+[109:19] Speaker1: I would call security theater.
+[109:22] Speaker1: Certainly taking your shoes off the liquid band.
+[109:25] Speaker1: Remember the liquid band absolutely ridiculous and i think about it.
+[109:29] Speaker1: I'm thinking if i'm going through airport security and i have a gun with me.
+[109:32] Speaker1: And the tsa finds a gun.
+[109:35] Speaker1: At the very least, they make my day miserable, right?
+[109:38] Speaker1: They call the fbi and i spend the entire day having to explain myself.
+[109:43] Speaker1: If i walk through with a bottle of water equally dangerous, they take it, they throw it into a bin with all the other dangerous bottles of water and let me go through.
+[109:54] Speaker1: And what that means is, there's no cost to trying.
+[109:58] Speaker1: Like, doing a terrorist plot with a gun on an airplane is a non-starter.
+[110:03] Speaker1: You're likely to get caught.
+[110:05] Speaker1: Doing a terrorist plot with a bottle of liquid.
+[110:08] Speaker1: is easy like you try a hundred times and one time you'll get through and now you've done right because the cost of of getting it wrong.
+[110:17] Speaker1: Just wasn't great.
+[110:19] Speaker1: So the theater was in the fact that they just prohibited the bottle of water, but didn't take it seriously when you tried to sneak that bottle in.
+[110:29] Speaker0: And also, of course, it has.
+[110:32] Speaker0: A cost on the efficiency of the the secure interaction in this case, meaning like a regular person going through a tsa, you're talking about millions, whatever it is, tons of millions of people.
+[110:45] Speaker0: They're now experiencing the friction of having to take their shoes off or having to pack in a certain kind of way that they don't bring the things they actually need on the airplane because the tsa does not allow it.
+[110:55] Speaker0: And that creates friction.
+[110:57] Speaker0: And, you know, you could probably make systems extremely secure by just having infinite friction or nobody can get in.
+[111:04] Speaker1: The joke is in computer security is that a secure computer is in case in concrete and dropped in the bottom of the lake, right?
+[111:10] Speaker1: I mean, yes, that is a secure computer, but it's also completely unusable computer and that's always attention and security.
+[111:16] Speaker1: We want this to be secure, they need to be functional.
+[111:20] Speaker1: I mean, i want my house to be secure, but there needs to be doors and windows.
+[111:25] Speaker1: So, i put in a door lock, which is a way to get a door that only i can operate, and others can't.
+[111:32] Speaker1: Or maybe i put bars on the window, so i get light through and air through, but i get no people through.
+[111:39] Speaker1: And we're always playing this this this balance in security, trying to figure out how to make it usable, but also making it secure, and some of it is generational.
+[111:51] Speaker1: I mean, my grandmother did not grow up with locks on her door.
+[111:56] Speaker1: And probably found it really annoying to be forced to carry a metal object and have to stick it in a lock.
+[112:02] Speaker1: Every time i want to go into my house, what are you talking about?
+[112:04] Speaker1: That's ridiculous.
+[112:05] Speaker1: And now it's normal.
+[112:07] Speaker1: But, you know, 10 years ago, we would say the same thing about two factor authentication.
+[112:11] Speaker1: What do you mean?
+[112:11] Speaker1: I have to go to my phone and get a code off off an sms or from a authenticator app and now it's normal.
+[112:21] Speaker1: So we tend to get acclimated.
+[112:23] Speaker1: To these security measures and what we would refuse to do becomes second nature.
+[112:31] Speaker1: Some of the airport security is like that.
+[112:32] Speaker1: I mean, if you fly regularly, you know, the drill you know that you're going to have to.
+[112:39] Speaker1: Take your liquids out, take your laptop out, take your shoes off.
+[112:44] Speaker1: and and you're used to it, it's only when people who don't fly.
+[112:48] Speaker1: Start flying, you realize like not everyone understands what's going on.
+[112:53] Speaker0: Since you mentioned it real quick, two-factor authentication is there is which aspects of the modern security that we all interact with.
+[113:02] Speaker0: and even privacy self cookies.
+[113:05] Speaker0: Uh, that bothers you or you think it's a good idea or a bad idea?
+[113:10] Speaker0: So like two, two factor authentication, good idea, security theater, bad idea.
+[113:16] Speaker0: And what about cookies in terms of privacy and all this kind of stuff?
+[113:19] Speaker1: Two factor authentication is a great idea.
+[113:22] Speaker1: I mean, so the basic problem we have is that uh people are terrible at choosing and remembering passwords.
+[113:29] Speaker1: Yeah, and ha ha ha.
+[113:31] Speaker0: You know.
+[113:31] Speaker1: we saw this three, you know, we saw this through the decades that computers can do password guessing where they just try every possible password and as computers got faster, they were able to guess more and more complex passwords.
+[113:45] Speaker1: Maybe about 10 years ago, the password complexity, the average person could remember.
+[113:51] Speaker1: And the past few complexly, the average computer could guess the lines crossed.
+[113:55] Speaker1: So basically, you cannot remember passwords that are good enough to stop modern computers.
+[114:02] Speaker1: A bunch of caveats there, we'll get to them in a second.
+[114:05] Speaker1: Which means passwords are no longer good enough.
+[114:07] Speaker1: Now, we're doing a lot to replace passwords.
+[114:11] Speaker1: So, two factors is one way to do that, and if you know some websites that even bother ask you for a password.
+[114:16] Speaker1: They just say, i'm gonna send you an email, type this number in.
+[114:19] Speaker1: And and that is a a real time interaction.
+[114:23] Speaker1: That is more secure because it defaults the security of your email account and your phone, right?
+[114:30] Speaker1: Your object, their authenticator apps, which are the same thing.
+[114:34] Speaker1: Go to the app and look at the code and type it in sort of a real-time way to either augment or replace passwords.
+[114:42] Speaker1: Passwords are static.
+[114:43] Speaker1: If i lose it, it's gone forever.
+[114:45] Speaker1: But these tokens are one time, they're either.
+[114:49] Speaker1: Unique for the moment or they change every minute.
+[114:51] Speaker1: They are much more robust ways doing authentication lately.
+[114:55] Speaker1: You'll see paskey right where the computer remembers the credential.
+[115:01] Speaker1: and it's using the fact that you can log into the computer as.
+[115:06] Speaker1: A security mechanism.
+[115:08] Speaker1: I have long recommended a password wallet, password safe is mine, there are others, which where you can get a very large complex random password.
+[115:17] Speaker1: And store it in this secure database, and then that becomes the single thing you have to secure.
+[115:26] Speaker1: And you can protect all your other passwords that way.
+[115:31] Speaker1: A few things caveats here, not all systems you can do brute force password check.
+[115:36] Speaker1: So for example, if you log into your bank, and you get the password wrong a dozen times, your account will lock up, and you probably have to go to the branch and get it unlocked.
+[115:46] Speaker1: So that's to prevent someone from guessing every possible password until they get it right, right?
+[115:52] Speaker1: They get 10 wrong guesses, and they're done.
+[115:55] Speaker1: your phone.
+[115:56] Speaker1: doesn't lock up, it slows down.
+[115:59] Speaker1: So if you type the wrong pin in a dozen times, now it might take a minute before you type another pin in.
+[116:07] Speaker1: Which basically means someone who has your phone trying to guess the pin, it'll take them a lot longer than trying every possible pin quickly.
+[116:17] Speaker0: Yeah, but of course all those things are the ideal form of security, the actual implementation like with the bank and so on.
+[116:25] Speaker0: It just seems like everybody tries to implement.
+[116:29] Speaker0: Their own version of this two-factor authentication thing or their own version of any kind of standard and it's the silly stuff around it that creative a lot of friction and bad experiences and mess and.
+[116:45] Speaker1: and that's the same with so many systems, right?
+[116:47] Speaker1: We get the, we get the core, right?
+[116:49] Speaker1: But stuff around that gets messed up.
+[116:50] Speaker1: We're doing better google authenticator.
+[116:53] Speaker1: Is standard and if you're going to use it using the standard way and that works and google made it good and they probably get it out there.
+[117:01] Speaker1: I guess password rules are different everywhere.
+[117:03] Speaker1: That's super annoying.
+[117:05] Speaker1: We should fix.
+[117:05] Speaker0: that one of my favorite things on the internet.
+[117:08] Speaker0: is when I'll use, I use last pass, I'll generate like a twenty letter password or whatever.
+[117:15] Speaker0: And they'll say the maximum length of the password is 16.
+[117:20] Speaker1: Why is there a maximum?
+[117:21] Speaker1: I know like what are you doing?
+[117:22] Speaker1: Or you can't use this special character.
+[117:24] Speaker1: I use that special character.
+[117:26] Speaker1: Yes.
+[117:27] Speaker1: Unique password worlds are annoying because i try to tell people here's what you should do and they go to website.
+[117:32] Speaker1: Well, i can't do that.
+[117:34] Speaker1: So you always got to remember a few passwords.
+[117:37] Speaker1: That are high secure, maybe to your password wallet, maybe to something that's so secure.
+[117:40] Speaker1: You don't want to put in your password wallet and there are two basic techniques to do that.
+[117:45] Speaker1: There is the xkcd technique and there's a schneider technique.
+[117:50] Speaker1: The xkcd technique is to pick four words and string them together.
+[117:56] Speaker1: I think the cartoon had a horse, something battery staple, right?
+[118:01] Speaker1: And you could remember four words, you type them in, and that is secure.
+[118:06] Speaker1: I'm not crazy about that.
+[118:07] Speaker1: What i like is a sentence.
+[118:10] Speaker1: That you remember a sentence, a phrase, and it's the first letter of each word, with maybe some changes, maybe some punctuation.
+[118:20] Speaker1: And that's very random.
+[118:22] Speaker1: So it could be here's a sentence that you have to remember.
+[118:27] Speaker1: So h i a but the a is an at sign s t t h t r period and maybe i'll put three periods.
+[118:38] Speaker1: So I've just invented a password that can't be cracked, and everybody watching, listening, don't use that one, like I've said it.
+[118:46] Speaker1: Out loud, do your own sentence.
+[118:48] Speaker1: It's probably best if it's a sentence that is slightly risque that you don't want to write down because you're embarrassed.
+[118:55] Speaker1: You're more likely to remember it and you're less likely to write it down.
+[118:59] Speaker1: But come up with a sentence and then a production rule from the sentence to the password.
+[119:04] Speaker1: So that's my mechanism.
+[119:06] Speaker0: What about cookies?
+[119:09] Speaker0: As a privacy advocate, how do you feel about cookies?
+[119:12] Speaker1: Let's talk about cookies.
+[119:13] Speaker1: Cookies have an honorable past.
+[119:17] Speaker1: So the problem with the web is that it's stateless.
+[119:21] Speaker1: And by that, i mean, when you enter in a url, you get a page, you enter in another url, you get another page, the two pages are doing do with each other.
+[119:31] Speaker1: The website has no idea you're the same person.
+[119:33] Speaker1: It's just giving you web pages based on your urls.
+[119:36] Speaker1: And if you think about that, internet shopping becomes impossible because they can't have a shopping cart that persists.
+[119:44] Speaker1: You can't have, i know preferences for your new site that persist.
+[119:49] Speaker1: That everything is is atomic, and nothing goes across the session.
+[119:55] Speaker1: So early days of the web, someone invents a cookie, and a cookie is just a random string of numbers.
+[120:00] Speaker1: And the idea is that when you go to the shopping site, you're given the page, and this random string of numbers, and what you do is the next time you send a request to that site.
+[120:13] Speaker1: You give back that random string of numbers.
+[120:16] Speaker1: So now the site can say, oh, look, it's the same person's last time.
+[120:19] Speaker1: This is their shopping cart.
+[120:20] Speaker1: These are their preferences.
+[120:21] Speaker1: They're looking at the size and the color and delivery.
+[120:24] Speaker1: I'm just making this stuff up, right?
+[120:26] Speaker1: So cookies enable persistence over web interactions.
+[120:31] Speaker1: that's all fine.
+[120:34] Speaker1: But cookies have become unique identifiers of people.
+[120:40] Speaker1: And largely that was ok, when the web was atomic, and this website was that website, and another website was a different website, and they didn't interact with each other.
+[120:49] Speaker1: But at the same time, companies like google are inventing embedded ads.
+[120:56] Speaker1: And so ads that follow you around from website to website, because the website has a blank empty box.
+[121:03] Speaker1: And it sells the right to put an ad in that box, and google buys that right, and in that box, in that code, could be a different cookie.
+[121:14] Speaker1: So now there is a cookie that google can use to identify you as you go from website to website.
+[121:23] Speaker1: So, it was a fine idea that was abused for internet wide surveillance by these large companies that did internet advertising.
+[121:34] Speaker1: That wanted to advertise to the person.
+[121:37] Speaker1: Rather than around the things, the person was seeing.
+[121:42] Speaker0: So which point does that?
+[121:45] Speaker0: Going to the land of abuse of power.
+[121:49] Speaker0: So that's mass surveillance.
+[121:51] Speaker0: But, you know, there's gradations of mass surveillance.
+[121:53] Speaker1: right?
+[121:54] Speaker1: So if you think about it, advertising used to be based on the place, the advertising happened.
+[121:59] Speaker1: So particular television show, it'll go magazine particular intersection.
+[122:03] Speaker1: Advertisers would put their advertisements in places where they thought people who interested their products were likely to be.
+[122:10] Speaker1: So if you had a hunting equipment, you put in a hunting magazine.
+[122:14] Speaker1: If you had a literary stuff, you put in the new yorker.
+[122:16] Speaker1: This television show was viewed by young people, this television show by old people, right?
+[122:21] Speaker1: So advertising was based on where it was being advertised.
+[122:25] Speaker1: Internet advertisers flips that advertising is not based on the place but based on the person.
+[122:32] Speaker1: So because of surveillance.
+[122:35] Speaker1: The advertisers know where you go and they put the ad where you're going to be.
+[122:40] Speaker1: So think of it like a billboard that's programmed to recognize your face.
+[122:46] Speaker1: And then show you an ad tailor to you.
+[122:49] Speaker1: Sure, that's been done in movies.
+[122:50] Speaker1: I think it was done in minority report, right?
+[122:52] Speaker1: That that you can imagine adds tail to the person in the real world.
+[122:57] Speaker1: That's easy on the internet.
+[122:59] Speaker1: So that's when in an advertising changes to become surveillance based to become, i need to know everything about you because i'm not just relying on the fact that you described this magazine.
+[123:11] Speaker1: I'm relying on everything about you to tailor and add directly to you because i can sell that for more money.
+[123:19] Speaker1: Now, you were a more valuable ad target, the more i know about you.
+[123:25] Speaker1: And there's an entire real time auction system.
+[123:27] Speaker1: You go to a website, and that little box, which is gonna show an ad, is auctioned off in real time to people who want to show you an ad.
+[123:39] Speaker0: so i know you have mixed feelings about cryptocurrency, but it's worth at least asking on from the cryptography side if you have concerns about the recent acceleration.
+[123:55] Speaker0: Of cracking different encryptions of of whether bitcoin can withstand this rate of acceleration.
+[124:02] Speaker1: you know, bitcoin uses 256 bit elliptic curve cryptography.
+[124:06] Speaker1: It's not the same curve that everyone else uses.
+[124:09] Speaker1: The designer chose a unique curve but it's no larger.
+[124:13] Speaker0: It's a sec p 256 k1.
+[124:16] Speaker1: Yeah, it's it's on the edge, right?
+[124:18] Speaker1: I mean, where i designing that system, i would not use that curve today.
+[124:23] Speaker1: Where i able to upgrade that to a larger curve, i would do so immediately.
+[124:30] Speaker1: Remember the rule, we want to do the upgrades before it's an emergency.
+[124:35] Speaker1: So, i would and and you know, it it is it is on the edge.
+[124:41] Speaker1: Maybe it'll stand, maybe it won't.
+[124:43] Speaker0: I think there's paths for migration, but the people who own the coins have to take deliberate action.
+[124:50] Speaker0: The concern is somebody like satoshi, there's a large number of bitcoins.
+[124:55] Speaker0: That if you don't upgrade the system, then somebody could sign that basically spend his money.
+[125:02] Speaker1: Yeah, there's enormous number of bitcoins that have never been transacted.
+[125:07] Speaker1: A surprisingly high percentage of of that cryptocurrency is dormant, and we think.
+[125:14] Speaker1: Is unable to be moved.
+[125:17] Speaker1: But you're right that if it suddenly becomes easy to forge transactions, it's easy to steal that dormant currency unless you upgrade, right?
+[125:26] Speaker1: Unless you can require a larger key size.
+[125:32] Speaker1: I presumably they'll find a way.
+[125:33] Speaker1: I mean, this is this is too much value in that to let.
+[125:36] Speaker1: die.
+[125:38] Speaker0: What's your view in general on the future of money?
+[125:41] Speaker0: Is there security issues associated with money?
+[125:44] Speaker0: Because that's probably the financial system is the thing to be.
+[125:49] Speaker0: Attacking if you're if you have financial interests.
+[125:52] Speaker1: it's where the money is.
+[125:53] Speaker1: It's where the money is.
+[125:54] Speaker1: I mean, certainly it all runs on computers.
+[125:57] Speaker1: I mean, money is basically numbers in a database, which is kind of weird.
+[126:02] Speaker1: Like you spend your whole life trying to save up for retirement and what you get is the number six in a column versus a number four and you're happy.
+[126:10] Speaker1: Like why is that a thing which shows you how much of a collective hallucination money is?
+[126:14] Speaker1: But it's also real.
+[126:17] Speaker1: The banking system is really good, not just at security, but at reliability.
+[126:24] Speaker1: They're used to things going down, having to unwind transactions, figure it out.
+[126:30] Speaker1: My hope is that they are s- singularly able to deal with this new world.
+[126:38] Speaker1: I think there is worry that you know we'll lose things.
+[126:42] Speaker1: But I don't think it's a big worry.
+[126:44] Speaker1: I mean, I know the UK government, the Canadian government, have told people to keep cash at home.
+[126:50] Speaker1: I kind of think that's silly.
+[126:51] Speaker1: I don't do it, like I'm not worried about that.
+[126:54] Speaker0: So what we've been talking about.
+[126:57] Speaker0: A cryptographic vulnerabilities.
+[127:00] Speaker0: We've been talking about software vulnerabilities.
+[127:03] Speaker0: What vulnerabilities are there?
+[127:06] Speaker0: In us humans and our human brains and our human societies and.
+[127:11] Speaker0: Institutions we've built as a collective intelligence.
+[127:15] Speaker1: So there's two separate threads there.
+[127:18] Speaker1: The first is is people and you think about social engineering by getting you to divulge your password, getting you to click a link that you shouldn't.
+[127:27] Speaker1: Right?
+[127:27] Speaker1: Those are those are cyber attacks but the cyber attacks against people against the part of us that's hardest to patch which is ourselves.
+[127:35] Speaker1: You think about what we call pig butchering attacks, where someone befriends you on the internet, and eventually convinces you to invest money in something, which basically means they steal it.
+[127:47] Speaker1: Those are social engineering attacks.
+[127:49] Speaker1: We spent a lot of time thinking about those.
+[127:52] Speaker1: Humans are the weakest link, and protecting against either malicious or just forgetful and sloppy humans.
+[128:00] Speaker1: To not to be very, very hard.
+[128:02] Speaker1: I mentioned rob joyce at the nsa saying that they do credential credential stealing more than zero days, right?
+[128:09] Speaker1: They they actively target people more than computers because it's easier and leaves less of a trace.
+[128:16] Speaker1: so people are are.
+[128:19] Speaker1: Are a weak link and something we think about a lot because security involves people.
+[128:24] Speaker1: The other half of your question, which i actually think is fascinating.
+[128:27] Speaker1: Is thinking about the security of our social political and economic systems the systems.
+[128:33] Speaker1: Yeah.
+[128:33] Speaker1: Yeah.
+[128:34] Speaker1: So i did a whole book on this and basically what i'm doing.
+[128:37] Speaker1: Some trying to take cybersecurity thinking and applying it to other types of code.
+[128:45] Speaker1: So the tax code, for example, it's not computer code.
+[128:50] Speaker1: But it's code, right?
+[128:51] Speaker1: It's a series of algorithms, their inputs, their outputs, their the money you made the tax you owe and you you can run those algorithms and that code has vulnerabilities.
+[129:02] Speaker1: We call them tax loopholes.
+[129:04] Speaker1: It has exploits we call them tax avoidance strategies.
+[129:08] Speaker1: It has hackers we call them accountants, we call them attorneys.
+[129:13] Speaker1: And right, it turns out all our thinking about computer code and vulnerabilities and patching and hackers applies to the tax code, applies to any system of rules and regulations, applies to the rules of sports, applies to everything, right?
+[129:30] Speaker1: So the filibuster is a hack.
+[129:33] Speaker1: It was invented actually in ancient rome, so cato the younger, he is a senator, and he realizes, looks around, like the rules say all debate must be completed by sundown.
+[129:47] Speaker1: So he thinks, he says, like if I never stop talking.
+[129:52] Speaker1: We'll never get anything done.
+[129:53] Speaker1: Because sundown happens and we'll close right.
+[129:56] Speaker1: Gerrymandering was a hack invented in massachusetts and these are all hacks of the rules things that follow the rules but subvert their intent sports is full of hacks.
+[130:09] Speaker1: So curving your hockey stick is a hack.
+[130:11] Speaker1: We know the person who invented that you curve your hockey stick, the puck goes much faster, the game changes.
+[130:18] Speaker1: Sometime in the 1970s, as my favorite story, someone shows up on a formula one race track with a six-wheeled car and everyone says, you can't have a six-wheeled car.
+[130:29] Speaker1: And the team pulls out the rule book and says, show me.
+[130:32] Speaker1: Where does it say that a car has to have four wheels?
+[130:37] Speaker1: And it turns out the rule book was silent on the number of wheels of a car.
+[130:40] Speaker1: Now, that was patched, right?
+[130:43] Speaker1: So now you go to the formula one race rule book, and it does say that a car could have no more than four, or no less than, so don't get any ideas.
+[130:50] Speaker1: Four wheels, right?
+[130:51] Speaker1: Hockey, they have changed the rules about curving their hockey stick multiple times, as trying to balance offense and defense in that sport.
+[131:00] Speaker0: As fascinating to think about the loopholes can be ridiculous in sport.
+[131:04] Speaker0: For example, it's pretty stable loophole in soccer.
+[131:07] Speaker0: For example, it seems like the soccer players have figured out that if they dive, if they exaggerate the fall that's committed, they're more likely to get called.
+[131:18] Speaker0: So that's several other sports.
+[131:20] Speaker0: Do that basketball.
+[131:21] Speaker0: Some some sports.
+[131:22] Speaker0: If you exaggerate how much you're hurt, You're going to be more likely succeed and that has this unintended consequence of just ridiculously overacting.
+[131:33] Speaker0: With so you have that's a famous thing with soccer players.
+[131:35] Speaker0: They'll die, you know, they'll get touched and they fall and they, you know, as if everything in their body is broken and it's sad and hilarious at the same time, they tried to penalize that loophole but it's very difficult to find that right balance because you still want to punish actual.
+[131:52] Speaker0: aggressive violent behavior on the pitch.
+[131:56] Speaker0: It's fascinating that these loopholes kind of emerge and when they're ridiculous, it's most clearly visible that loopholes are present in any system, any rule system.
+[132:06] Speaker1: they emerge and they're harder to patch, right?
+[132:08] Speaker1: Microsoft can just patch a vulnerability, right?
+[132:10] Speaker1: They get issue 500 patches in a month because they're in charge.
+[132:14] Speaker1: A sport has a governing body.
+[132:17] Speaker1: That if they see a violation, they can try to fix it.
+[132:21] Speaker1: It's harder with things like the tax code.
+[132:23] Speaker1: It's harder with laws.
+[132:25] Speaker1: We think about the carried interest loophole.
+[132:27] Speaker1: This is the loophole in the united states been around for decades and allows certain kind of investors to get favorable tax treatment.
+[132:34] Speaker1: It's a loophole we've known about and we've been unable to patch it.
+[132:38] Speaker1: because there's a constituency, there's a lobby keeping that loophole.
+[132:43] Speaker1: There's never a lobby for keeping a windows vulnerability open.
+[132:48] Speaker1: The double dutch irish sandwich.
+[132:50] Speaker1: This is another famous tax loophole.
+[132:52] Speaker1: This is the loophole that comes like apple and google use to avoid paying taxes for many years and it involves the interaction of us law.
+[133:00] Speaker1: Dutch law, irish law and offshore tax haven.
+[133:04] Speaker1: Now, a human found that.
+[133:06] Speaker1: Let's think about ai here, right?
+[133:09] Speaker1: We can imagine feeding the entire us tax code or the entire world's tax codes into an ai and say, find the vulnerabilities.
+[133:19] Speaker1: You can find them in computer code, find them here.
+[133:22] Speaker1: How many vulnerabilities will find one 10, 100, 1000?
+[133:26] Speaker1: We don't know.
+[133:28] Speaker1: Just two weeks ago, I saw a researcher in the UK.
+[133:33] Speaker1: Who is feeding the tax code into lean?
+[133:37] Speaker1: So lean is that mathematical proof language.
+[133:40] Speaker1: And what he's doing, he's doing this.
+[133:42] Speaker1: Like this is my worst nightmare and it's awesomely cool at the same time.
+[133:46] Speaker1: He is feeding tax code of the us of eu countries.
+[133:51] Speaker1: Into this proof system.
+[133:54] Speaker1: Trying to prove its correct, prove its complete finding loopholes.
+[133:59] Speaker1: So this turns out to be possible.
+[134:01] Speaker1: and.
+[134:02] Speaker1: you know i'm not worried that you or i going to do this.
+[134:05] Speaker1: it's the big investment banks.
+[134:07] Speaker1: i find a tax loophole, what i save a few thousand dollars.
+[134:10] Speaker1: that's exciting.
+[134:11] Speaker1: Big Bang finds it.
+[134:14] Speaker1: they save billions for their clients.
+[134:17] Speaker1: this kind of vulnerability finding at ai speed and scale in these economic systems could destabilize taxation.
+[134:29] Speaker1: And patching it is hard.
+[134:31] Speaker0: so that then the same kind of dynamic applies attacker and defender.
+[134:36] Speaker0: The folks who develop design and run the tax system need to then.
+[134:39] Speaker1: patch the loopholes.
+[134:41] Speaker1: But patching loopholes are often requires passing a law, and we know how hard that is.
+[134:45] Speaker1: That once a loophole appears, and people taking advantage of it, cause remember a loophole is technically legal, but violates the spirit.
+[134:55] Speaker1: Right.
+[134:55] Speaker1: So the law says i could do this.
+[134:57] Speaker1: You just didn't intend it and you don't like it but too bad fix the law.
+[135:02] Speaker1: But now i'm making so much money.
+[135:04] Speaker1: I'm going to write give campaign contributions to ensure there is a lobbying body, not wanting close loophole.
+[135:12] Speaker1: That's the carry into the loophole problem.
+[135:14] Speaker1: The thing i think about a lot right now, the thing is relatively new, is the relation between money and power, and the way money can be used toto affect policy.
+[135:28] Speaker1: which can create more money and that flywheel.
+[135:32] Speaker1: That is mostly us, the money in politics and income inequality, that that is is self-perpetuating.
+[135:39] Speaker1: Now, we've been here before, this isn't unique in our country.
+[135:43] Speaker1: But getting out of it is hard, because the mechanisms to get out of it are subverted by the very problem we want to solve.
+[135:51] Speaker1: I think about that a lot.
+[135:53] Speaker1: System design in politics is really hard.
+[135:57] Speaker1: Because there's a so many.
+[136:00] Speaker1: People and ways to subvert these systems and so much is riding on on subverting the systems.
+[136:07] Speaker0: I mean, you've you've written quite quite a bit about this and most recently, about politics, about about government.
+[136:15] Speaker0: What, how do you see the future of where we're headed, how we can make for a better democracy, for better political systems?
+[136:24] Speaker1: I think about that a lot, i think about democracy, because democracy is in my view.
+[136:29] Speaker1: An information system, it's a way we take our individual preferences and turn them into a group output.
+[136:39] Speaker1: It's how we figure out what to do, and it is one that we believe is fair.
+[136:44] Speaker1: I mean, we could have a system where like the king gets to decide, which is also a way to figure out like what we do as a group based on what we all think.
+[136:52] Speaker1: Only one person's opinion matters, or it could be the oligarchs who decide, or the money who decides.
+[136:57] Speaker1: We have a system where everyone gets to vote.
+[137:00] Speaker1: And it's got lots of issues.
+[137:01] Speaker1: We can complain about how it works.
+[137:03] Speaker1: That's basically the system of democracy and right, modern technology is is fraying a bunch of it.
+[137:11] Speaker1: We can talk about misinformation.
+[137:13] Speaker1: We can talk about money in politics, all the ways that the system is anti-democratic.
+[137:18] Speaker1: We talk about.
+[137:20] Speaker1: The filibuster gerrymandering or the electoral college, right?
+[137:24] Speaker1: All these systems that are that are kind of failing.
+[137:27] Speaker1: The update system is failing.
+[137:29] Speaker1: So most constitutions in the world are updated all the time.
+[137:33] Speaker1: The united states, we don't our mechanism for repairing our system is itself broken and we don't have a repair mechanism for the repair mechanism.
+[137:42] Speaker1: So we're kind of stuck.
+[137:45] Speaker1: I think about, you know, very broadly, and this is this is back in sort of theoretical land.
+[137:52] Speaker1: The modern constitutional democracy.
+[137:55] Speaker1: Is the best form of government mid 1700s technology can invent, right?
+[138:01] Speaker1: Because travel and communications are hard.
+[138:04] Speaker1: We need to pick all one of us to go all the way over there and pass laws in our name.
+[138:09] Speaker1: no.
+[138:11] Speaker1: Travel communications are easy now.
+[138:13] Speaker1: We don't have to do it that way.
+[138:14] Speaker1: We could pick another way.
+[138:16] Speaker1: It's also a system, but just democracy and capitalism.
+[138:19] Speaker1: Let me talk about them like together that leverages conflict.
+[138:24] Speaker1: To solve problems, both of those systems rely on competition to figure out what the answer should be.
+[138:33] Speaker1: And that made sense in the mid 1700s because cooperation was expensive.
+[138:41] Speaker1: And competition was cheap.
+[138:44] Speaker1: Fast forward to today, and cooperation is way cheaper, right?
+[138:48] Speaker1: Technologies enabling levels of cooperation we've never seen before.
+[138:54] Speaker1: And competition is extraordinarily expensive.
+[138:56] Speaker1: Think of the billions spent in the last us election like and that was just billions wasted to figure out who gets to decide wasn't even to decide anything.
+[139:06] Speaker1: And i wonder, i mean, thinking about your your alien coming down.
+[139:12] Speaker1: How they would invent a democracy for the information age.
+[139:18] Speaker1: I mean, it's not, this isn't a capitalism versus communism debate.
+[139:21] Speaker1: This is a, what is the thing?
+[139:25] Speaker1: That makes sense in this world.
+[139:28] Speaker1: Like it would.
+[139:30] Speaker1: Would it have voting in the same way?
+[139:33] Speaker1: Voting is kind of weird.
+[139:34] Speaker1: I am a very complex individual with all sorts of wants and desires and trade-offs, and the policy space is equally complex with all sorts of trade-offs and things we can do, but i can't affect the policy space.
+[139:48] Speaker1: So my complex preferences have to get shrunk down to through two or three bits.
+[139:54] Speaker1: Who do i vote for?
+[139:55] Speaker1: And then they expand it out again.
+[139:57] Speaker1: That's like woefully inefficient.
+[140:00] Speaker1: Like, can i imagine?
+[140:01] Speaker1: I'm not now.
+[140:02] Speaker1: We're just making this up a society where everybody has a personal avatar.
+[140:07] Speaker1: Trained on their political preferences and 100 million avatars go into a virtual congressional hall and debate.
+[140:13] Speaker1: Directly.
+[140:14] Speaker1: And then decide directly.
+[140:17] Speaker1: Would that be good?
+[140:18] Speaker1: Maybe right.
+[140:21] Speaker1: Do we want to vote once a week instead of once every couple of years?
+[140:25] Speaker1: We can do that.
+[140:26] Speaker1: Is that a better idea?
+[140:28] Speaker1: You know, how can we reimagine how these systems would work?
+[140:32] Speaker1: Now, getting from here to there, i think is impossible.
+[140:35] Speaker1: I mean, we can't even reform the electoral college.
+[140:38] Speaker1: We can't even get rid of gerrymandering.
+[140:39] Speaker1: We can't even do simple things, multi-member districts, and all these reforms that have been talked about for years and decades.
+[140:46] Speaker0: But you can imagine political systems that move faster.
+[140:49] Speaker1: you can imagine that.
+[140:50] Speaker1: And also, if you can think of like a new country appears, I mean, there are the problem with a lot of these systems and whether it's a tax code or politics is that people are invested in the way they work.
+[141:01] Speaker1: Now, like we have developed our retirement plans based on the economics of today, we developed politics, we developed our tax strategies based on the rules, whether they're good or bad and make any changes and they hurt somebody.
+[141:17] Speaker1: Right, way different than if you're microsoft, or at least you don't care that it hurts the cyber criminals when you patch the vulnerability, that because these systems are embedded in society at this great level.
+[141:30] Speaker1: where the answers matter.
+[141:33] Speaker1: And there is a a democracy that decides what the answer should be, that is just not as easy.
+[141:39] Speaker1: If you were a dictatorship, then you just fix it, but that is its own problems.
+[141:44] Speaker0: Yeah, the the difficult thing with complex systems.
+[141:47] Speaker0: Especially ones that include such complex organisms human beings.
+[141:50] Speaker0: Is this very difficult to predict how the ideals of the system actually manifest themselves all the entitled consequences, but it's worth trying.
+[141:59] Speaker1: right?
+[141:59] Speaker1: Also, because it's hard to predict, we need to be agile.
+[142:02] Speaker1: I mean, he gets back to agility.
+[142:03] Speaker1: Like we're never gonna predict everything, but how can we?
+[142:08] Speaker1: Recover repair improve when we see there's a problem and i think that's inherent especially with technology because technology just changes so many things.
+[142:19] Speaker1: You'll never be able to get the answer and say, here's the answer.
+[142:21] Speaker1: We're done.
+[142:22] Speaker1: Now, we're going to do something else.
+[142:24] Speaker1: Whatever we come up with is going to require constant monitoring and vigilance and update.
+[142:30] Speaker1: So we need a system that can self-heal and this we're back to software, right?
+[142:37] Speaker1: This health healing computer network.
+[142:38] Speaker1: I mean, how do we build these systems?
+[142:41] Speaker1: So they maintain homeostasis in the face of all of these, whether they're accidental environmental or malicious human.
+[142:50] Speaker0: perturbations.
+[142:51] Speaker0: what kind of stuff do you hope to see, you know, there's in a couple of years an election coming up in the United States.
+[142:59] Speaker0: In which direction do you hope it gets nudged from a technological perspective?
+[143:03] Speaker0: Like, how how how do we integrate ai, any of this kind of ideas that you're talking about into the into our very slow moving political system, a very divided political system.
+[143:16] Speaker1: I like to see technologies that distribute power rather than concentrate power.
+[143:21] Speaker1: I think the more that a tech will raise the average power of the individual, the better it is.
+[143:29] Speaker1: The more it raises the power of the already powerful, the worse it is.
+[143:33] Speaker1: And in AI, I think we see both examples of it.
+[143:37] Speaker1: So I don't know.
+[143:38] Speaker1: Let's think about AI in the legal profession.
+[143:40] Speaker1: Is enormous number of startups because it's so much money in lawsuits.
+[143:45] Speaker1: There are ais that search legal precedent, their ais that help write briefs.
+[143:52] Speaker1: There's an ai system that analyzes juror facial expressions to see when they're paying attention.
+[143:57] Speaker1: These are all tools that will be integrated into the legal profession to accept.
+[144:02] Speaker1: They make the best attorneys even better.
+[144:04] Speaker1: They increase.
+[144:06] Speaker1: The power differential and that's bad to the extent.
+[144:08] Speaker1: They make the average attorney better, they decrease the differential and that's good like more access to justice and that that's i think it's played out differently in every field law medicine.
+[144:20] Speaker1: I know in customer service agents ai works the other way that it tends to make the average customer service agent better and doesn't do much for the best in programming.
+[144:30] Speaker1: It tends to make the best programmers even better and only.
+[144:33] Speaker1: Raises the average programmer a little bit.
+[144:35] Speaker1: I think that changes.
+[144:37] Speaker1: So i want to see policies.
+[144:40] Speaker1: That distribute ai power and don't concentrate it.
+[144:45] Speaker1: So whether it is reducing the power of the ai tech monopolies, whether is ensuring access to the technology for everybody.
+[144:54] Speaker1: all different policies that allow everyone to.
+[144:59] Speaker1: To get the fruits of this transformative technology, rather than have it just go to a few.
+[145:05] Speaker0: How worried are you in general about backdoors and software?
+[145:08] Speaker1: So a backdoor is just a two different definitions that people will use.
+[145:12] Speaker1: A backdoor is one of these vulnerabilities.
+[145:14] Speaker1: That someone knows about and is exploiting.
+[145:17] Speaker1: Now those are naturally occurring, right?
+[145:18] Speaker1: There was a mistake when the software was being written, and there's a vulnerability can be used to to break into the system.
+[145:24] Speaker1: And someone has it and that's a back door to me.
+[145:27] Speaker1: A back door is something deliberately added.
+[145:30] Speaker1: So we can imagine the nsa going to a company and saying, hey, you know, here's a secret order.
+[145:37] Speaker1: We want you to put a back door in this system or china going to one of his companies and saying the same thing.
+[145:43] Speaker1: Right, we're in charge, you're not.
+[145:45] Speaker1: Here are the rules, you need to put a backdoor in this system.
+[145:49] Speaker1: And a backdoor will allow someone who knows about it to to break in.
+[145:54] Speaker1: Everyone else thinks it's secure, but the person who has the backdoor knows how to break in.
+[145:59] Speaker1: Now the way a backdoor might happen is there might be a rogue employee.
+[146:04] Speaker1: At a company, so a few years ago, there are two twitter employees charged with spying for saudi arabia.
+[146:09] Speaker1: And you can imagine, if they're programmers, they could maybe slip a backdoor into the code that they're working on.
+[146:16] Speaker1: At behest of their government.
+[146:20] Speaker1: So this is bad, right?
+[146:21] Speaker1: I mean, this is, this is like the definition of bad.
+[146:23] Speaker1: It's a vulnerability added into a system deliberately to benefit some actor.
+[146:29] Speaker1: It is bad because one makes a systems insecure and two, it's fragile.
+[146:36] Speaker1: Like, why do you think you're the only one who knows about this?
+[146:39] Speaker1: You can discover this.
+[146:41] Speaker1: So, you know, china and puts a backdoor in a system where the nsa does.
+[146:46] Speaker1: Someone else is going to learn about it.
+[146:48] Speaker1: Someone else is going to figure it out and now you've made a vulnerability that others can exploit.
+[146:54] Speaker1: The goal is, if you're writing a backdoor, you can make it subtle and you can make it such that.
+[147:02] Speaker1: Nobody else will find it.
+[147:05] Speaker1: So, i'll give a couple of examples.
+[147:08] Speaker1: We know how to put backdoors in silicon, in hardware.
+[147:11] Speaker1: We know how to do it in a way that is non-discoverable.
+[147:15] Speaker1: We know that a silicon fab can throw an extra layer into the chip, not tell anybody, and there's a backdoor known by the person who put it in, and not known by the people of whom are getting delivery of the chip.
+[147:30] Speaker1: So there's a fear that that kind of backdoor is in hardware.
+[147:33] Speaker0: So backdoor in general gives you the power to, if you know the code, if you know something, you can get access, you can get private information.
+[147:41] Speaker1: you can get or you could turn things off.
+[147:43] Speaker1: Remember the panic against huawei network equipment, right?
+[147:46] Speaker1: The panic was about eavesdropping, but really was about backdoors.
+[147:50] Speaker1: It does china have a back door in this network equipment where in the event of hostilities diplomatic something they can turn it off.
+[147:59] Speaker1: They can send a code into the switch and it shuts down, right?
+[148:04] Speaker1: That's a real risk.
+[148:06] Speaker1: You know, right now canada is.
+[148:10] Speaker1: Worried about that for the fighter jets that is contracted to buy from the united states.
+[148:15] Speaker1: Is there a back door in this airplane?
+[148:18] Speaker1: Where the us can shut it down, can reduce its performance.
+[148:23] Speaker1: And those are real risks.
+[148:25] Speaker1: There's also possibly back doors and software.
+[148:29] Speaker1: And in cryptography.
+[148:30] Speaker1: So we had a backdoor issue.
+[148:32] Speaker1: I don't know 15 years ago.
+[148:34] Speaker1: It's a random number generator coral dual ec prng.
+[148:39] Speaker1: That's a mouthful, but that was an nsa developed random number generator that made it into a nist federal standard.
+[148:47] Speaker1: It involves elliptic curves and it has a bunch of parameters that no one knows where they came from.
+[148:54] Speaker1: The NSA invented them.
+[148:56] Speaker1: And cryptographers proved that it was possible to put a backdoor in there, such that the nsa who knew the secret would be able to predict the random sequence.
+[149:08] Speaker1: That has all sorts of security implications.
+[149:10] Speaker1: Now, we can't prove there is a backdoor, but we can't prove there isn't.
+[149:15] Speaker1: when which makes it very suspicious.
+[149:19] Speaker0: and there was, i mean, there's a lot of examples of but.
+[149:23] Speaker0: Famously, there's a backdoor in xz.
+[149:26] Speaker0: Somebody slipped a back door into this small compression library that is used across linux.
+[149:31] Speaker0: And that seemed to involve a pretty sophisticated social engineering effort.
+[149:35] Speaker1: Yeah, that was a befriending a loan developer.
+[149:39] Speaker1: We've seen backdoors in juniper firewalls.
+[149:41] Speaker1: We've seen backdoors in cisco routers.
+[149:43] Speaker1: It's a great story of a backdoor that almost but didn't get into linux.
+[149:49] Speaker1: And like, we don't know who's putting these in.
+[149:51] Speaker1: We don't know what country.
+[149:53] Speaker1: We don't know if it's a criminal organization.
+[149:55] Speaker1: We just find them and and get rid of them when we find them.
+[149:59] Speaker0: I mean, how many back doors do you think are out there?
+[150:01] Speaker1: We have no idea.
+[150:02] Speaker1: I mean, it's like how many vulnerabilities are out there.
+[150:05] Speaker1: I think we'll learn.
+[150:06] Speaker1: I think ai will find these sorts of things and we're going to learn a lot about the history of computing, but we don't know.
+[150:13] Speaker0: How hard is it to take down the internet, do you think?
+[150:17] Speaker1: I think what we've learned is the internet surprisingly resilient.
+[150:21] Speaker1: You know, we've seen a bunch of examples of pieces of the internet, go down of key protocols, go down of massive problems and yet it stays up.
+[150:30] Speaker1: Now, the internet really just barely works.
+[150:33] Speaker1: It's held together by by twine and tape, but it is held together.
+[150:38] Speaker0: Is that surprising to you?
+[150:39] Speaker0: Like, just looking from the 90s.
+[150:41] Speaker1: it's totally surprising.
+[150:42] Speaker1: Like, why does this work?
+[150:43] Speaker1: No one has any idea.
+[150:45] Speaker1: My guess is, if you really wanted to.
+[150:50] Speaker1: And were sufficiently resourced, you could probably not for that long.
+[150:57] Speaker1: But you could, that's my guess.
+[150:59] Speaker1: I don't know.
+[151:00] Speaker0: It feels like the more vulnerable aspect of the internet is more like the power grid, the stuff that's underneath it.
+[151:07] Speaker0: Versus the networking.
+[151:09] Speaker1: right?
+[151:09] Speaker1: But remember, the internet is really good at dealing with hardware damage.
+[151:13] Speaker1: I mean, that's the point of the internet was built to survive nuclear war, right?
+[151:16] Speaker1: The bennett was built to deal with hardware outages.
+[151:20] Speaker1: So the power goes out here, the internet just routes around that problem.
+[151:24] Speaker1: If you want to take down the internet as a whole, it's software.
+[151:27] Speaker1: Because it's the same software everywhere.
+[151:30] Speaker0: You've written quite a bit about hacking.
+[151:32] Speaker0: What's the what's the most beautiful hack?
+[151:35] Speaker1: Yeah, i mean, i mean, i mean, good hacks are brilliant.
+[151:38] Speaker1: Good hacks are simple.
+[151:40] Speaker1: Good hacks.
+[151:42] Speaker1: Almost like judo, right?
+[151:43] Speaker1: They subvert the power of the system to do something else in computers.
+[151:48] Speaker1: They're all complex out in the real world, you know, when you see something like the filibuster when you see, right?
+[151:59] Speaker1: Acts where.
+[152:02] Speaker1: You know, this country wants to eradicate rats, so it's going to pay a bounty for rat tails and then people think, well, i'm just gonna breed rats.
+[152:10] Speaker1: That's way easier, right?
+[152:12] Speaker1: Those are the clever hacks because they're people who just want to survive, right?
+[152:18] Speaker1: You go to countries where you know, cheating the tax person is a national hobby and there is a great hack.
+[152:24] Speaker1: I will talk about one.
+[152:27] Speaker1: This is something i do this in my class when i talk about security countermeasures.
+[152:31] Speaker1: So sometimes you'll see a sign in a store.
+[152:35] Speaker1: In front of the register and it will say your purchase free if you don't get a receipt.
+[152:40] Speaker1: Now that is a security measure.
+[152:43] Speaker1: and it's a super interesting one.
+[152:45] Speaker1: So way back in the early days of commerce, only the owner of the store would handle the money, right?
+[152:50] Speaker1: Employees not allowed to.
+[152:52] Speaker1: And in fact, the er- an early cash register was a box, was a lock box that only the owner had the key to.
+[152:58] Speaker1: As stores get more complicated, employees gonna operate the register.
+[153:03] Speaker1: But the employer needs to watch the employee, cause the employee can just steal from the from the cash box.
+[153:07] Speaker1: Early registers just had a bell, that would ring when the drawer was open, so the owner can look over and see what the employee was doing.
+[153:15] Speaker1: then someone invents the register tape, right?
+[153:19] Speaker1: the audit trail of what happened at the cash register.
+[153:22] Speaker1: And the idea is that every time the the drawer is open, the tape knows what the purchase was, what the changes, and you can do a tally at the end.
+[153:31] Speaker1: How much is in the drawer at the beginning of the day, how much is at the end of the day.
+[153:34] Speaker1: And if you worked at a fast food restaurant, you know that any discrepancy might be docked from your pay at the end of the day.
+[153:41] Speaker1: Right?
+[153:41] Speaker1: So, that's all to prevent employee theft.
+[153:43] Speaker1: So now, if you're an employee wants to steal, you need to get.
+[153:47] Speaker1: A transaction off the register, right?
+[153:50] Speaker1: So someone walks up, i want to buy this thing here.
+[153:52] Speaker1: 20 dollars.
+[153:53] Speaker1: Fine.
+[153:54] Speaker1: Go.
+[153:54] Speaker1: I put that in my pocket.
+[153:56] Speaker1: So now the security countermeasure is to make sure things are stay on the register.
+[154:03] Speaker1: On the tape, so the employer could stand there and watch the employee, but that's stupid, cause the whole point is is to have the employer go someplace else.
+[154:10] Speaker1: But there's one person involved in this transaction, who doesn't care at all what happens, and that's the customer.
+[154:16] Speaker1: Customer just wants to buy the thing they bought.
+[154:19] Speaker1: But by putting a sign up on the register that says your purchase free, if you don't get a receipt, the employer is hiring the customer as a guard.
+[154:33] Speaker1: That's right.
+[154:34] Speaker1: Yeah.
+[154:34] Speaker1: So the customer is now watching the employee to make sure that they get a receipt.
+[154:38] Speaker1: There are other ways to do this.
+[154:40] Speaker1: Uh, there's a country, i think it's taiwan, where your receipt is also an entry into a lottery.
+[154:47] Speaker1: So now everybody wants their receipt, cause it's a lottery ticket.
+[154:51] Speaker1: So those are really clever hacks to hire the customer as the guard of the employee.
+[154:58] Speaker1: For the employer.
+[155:00] Speaker0: Yeah, these kind of emergent little like social technologies, right?
+[155:04] Speaker0: That make they keep everybody honest.
+[155:07] Speaker0: That's fascinating.
+[155:09] Speaker0: That's fascinating.
+[155:10] Speaker0: Unint.
+[155:11] Speaker1: ended totally unintended.
+[155:13] Speaker1: I think the world's full of these because people are looking for advantage.
+[155:17] Speaker1: I mean, that's what life is.
+[155:18] Speaker1: We're all looking for an advantage.
+[155:20] Speaker1: And and people don't want to be taken advantage of.
+[155:22] Speaker1: So how do we build systems that enforce this fairness?
+[155:27] Speaker0: Yeah, without a centralized supervising authority, just just kind of on the local scale enforce the fairness.
+[155:32] Speaker1: And this is always a back and forth, right?
+[155:34] Speaker1: This is always.
+[155:36] Speaker1: Attacker versus defender.
+[155:38] Speaker1: It's always an arms race.
+[155:39] Speaker0: So we've been talking from multiple directions about the both exciting and scary world that we're going into here in the upcoming year.
+[155:46] Speaker0: What advice you have to young folks?
+[155:48] Speaker0: You teach about how to take on this world, how to have maybe how to choose their career path, that's one.
+[155:57] Speaker0: so in computer science and security in AI and also how to ah outside of career just how to live a life that can be proud of.
+[156:08] Speaker1: Yeah, i think it's hard.
+[156:09] Speaker1: I think things are changing so much and so fast.
+[156:12] Speaker1: It's hard to give advice that sustains remember when prompt engineer was a job description for like a period of six months.
+[156:20] Speaker1: Yeah, it appears as a job description, it's there and people are hiring it and then suddenly disappears and no more.
+[156:27] Speaker1: And how do you plan a career in a world where jobs appear and disappear within a few months?
+[156:35] Speaker1: I think, you know, people have to be agile.
+[156:37] Speaker1: I mean, i think the skill right now is to be able to adapt.
+[156:42] Speaker1: 'cause changes are happening so fast.
+[156:44] Speaker1: What does a programmer look like last year versus this year?
+[156:47] Speaker1: Let alone this year versus next year, versus in four years or eight years when you've completed.
+[156:52] Speaker1: Your degree, we have no idea.
+[156:54] Speaker1: Like we know they'll be there.
+[156:55] Speaker1: We know server is going to be a thing.
+[156:57] Speaker1: We don't know what it's going to look like.
+[156:59] Speaker1: So when people come to me and ask advice and i do get asked a lot, i say, you know, on the one hand, you have to in some ways not look like pursue the the thing you want to do.
+[157:13] Speaker1: Because that's going to make you happy.
+[157:15] Speaker1: And, and you'll figure out a way.
+[157:17] Speaker1: And second is to take all of the creativity and agility and all the experience you've had with new technologies growing up because you've grown up in the middle of massive technological changes and just know that's going to continue and get worse.
+[157:31] Speaker1: And and learn to ride that learn to enjoy that experiment.
+[157:37] Speaker1: I know a lot of people who are anti-ai.
+[157:41] Speaker1: And i know people who say, you know, i know about ai because i try to chat by once in 2023, you've got to keep using the technologies.
+[157:49] Speaker1: You have to know what they can do.
+[157:51] Speaker1: You have to have experience with them.
+[157:52] Speaker1: You have to be knowledgeable about them.
+[157:54] Speaker1: They're going to change everything.
+[157:56] Speaker1: And you want to be able to ride the wave instead of being left behind by it easy to say hard to do and i think it's going to be a really volatile time but that's the advice i give it's the best i've got.
+[158:08] Speaker0: Yeah.
+[158:08] Speaker0: And it's clear that this this ai revolution is going to reconfigure the different loopholes of our society.
+[158:14] Speaker1: It changes.
+[158:15] Speaker1: Equilibria, that's what it does.
+[158:17] Speaker1: All these balances were used to.
+[158:19] Speaker1: I mean, the balance between submitting and accepting an academic papers or poetry journals, but all the tools that we had to balance that now no longer work.
+[158:32] Speaker1: A representatives getting letters to make constituents is all in balance applying for jobs.
+[158:39] Speaker1: And everything is just changing as some things get easier and times can get harder and we need to really find new balances but things are still changing.
+[158:48] Speaker1: So any new balance we find is only temporary because things are still changing.
+[158:52] Speaker1: Question really is, when is this going to calm down?
+[158:55] Speaker1: Is going to calm down in a year in a few years.
+[158:59] Speaker1: And never.
+[159:01] Speaker1: I mean, those are our options and we don't know.
+[159:03] Speaker0: What do you think is the wildest thing you'll see next year in terms of in space of security progress on rsa?
+[159:10] Speaker1: I think we are going to see advances in cryptography.
+[159:13] Speaker1: I think they will definitely eat at our public key systems.
+[159:17] Speaker1: I think we're going to see a lot more sophisticated cyber attacks.
+[159:20] Speaker1: We already saying incredibly sophisticated cyber attacks because of ai, the binance attack by north korea is a good example of that where they're stringing together a bunch of vulnerabilities and then moving the money at computer speeds and laundering it.
+[159:32] Speaker1: It was it was a really impressive operation but i think we're going to see equally impressive defenses.
+[159:38] Speaker1: Mean defending at computer speeds will change everything.
+[159:42] Speaker1: So i think that's going to happen as well.
+[159:45] Speaker1: I mean, there is that time mismatch.
+[159:47] Speaker1: I mean, it always the the criminals, the dissidents, the the lower class can use a new technology faster because they don't have any bureaucracy, governments, corporations products, that's all slower.
+[160:01] Speaker1: But once it kicks in, i think it works better.
+[160:04] Speaker1: So i think we'll see a lot of volatility there.
+[160:06] Speaker0: So you think the fundamental dynamics, the cat and mouse game of security will stay the same.
+[160:11] Speaker1: I think that's human.
+[160:11] Speaker1: I mean, who has the upper hand changes, but the offense versus defense, not something that's changeable.
+[160:18] Speaker1: I mean, that is just so fundamentally.
+[160:21] Speaker0: human on the topic of ai.
+[160:24] Speaker0: As compared to humans, i think you mentioned there's four different ways that ai can supersede the capabilities of humans early on the conversation.
+[160:32] Speaker0: I was wondering if you can lay out the four.
+[160:34] Speaker1: So, i think of it as speed, scale, scope, and sophistication.
+[160:38] Speaker1: Now, but ai doesn't have to be better than people, but just better in one of those ways.
+[160:43] Speaker1: So, take speed.
+[160:45] Speaker1: I am actually way better at identifying spam email than a computer is.
+[160:49] Speaker1: But if i get a million emails, a second doesn't matter how good i am.
+[160:53] Speaker1: We're going to use the computer because it's faster.
+[160:56] Speaker1: A scale.
+[160:58] Speaker1: 2016 russia hires bunch of people to create propaganda for us election.
+[161:03] Speaker1: It is better propaganda than ai's can create, but ai's can create it at a scale that humans can't.
+[161:11] Speaker1: It could have 100,000.
+[161:13] Speaker1: Chatbots in different rooms talking.
+[161:17] Speaker1: So the scale makes ai superior.
+[161:22] Speaker1: Scope is another example and i think about mathematics there.
+[161:26] Speaker1: A lot of the mathematical results come from the fact that the ai is a is taking this area mathematics and applying it to that area mathematics.
+[161:34] Speaker1: Now, a human could do that as long as we had a human that knew both.
+[161:39] Speaker1: But the scale of the AI's knowledge is that it knows all the areas of mathematics and can put each pair of them together, which makes them superior.
+[161:49] Speaker1: And the less is sophistication and by that, i don't mean the ai is smarter.
+[161:53] Speaker1: I mean that it can work with more variables at once.
+[161:56] Speaker1: Think of the ai playing chess or go or doing protein folding.
+[162:02] Speaker1: It's being able to solve a more complex problem because of larger working memory.
+[162:09] Speaker1: So those are the four speed scale scope and sophistication.
+[162:13] Speaker1: And when i see an ai improving in one of those dimensions, i always look at what happens when it exceeds the capabilities of people.
+[162:23] Speaker1: And i think that's the world we're moving into where ais will do those things.
+[162:27] Speaker0: Better than people.
+[162:28] Speaker0: Nevertheless, as a limited human myself talking to another human, it feels to me that humans are.
+[162:37] Speaker0: extremely special, and maybe it's a difficult thing to articulate, but there's some.
+[162:44] Speaker0: Um, eternal wisdom to us humans.
+[162:48] Speaker0: Wisdom in our compassion towards each other wisdom about the way we interact with the world and reason about the world.
+[162:57] Speaker0: Having a deep understanding.
+[163:00] Speaker0: Of the importance of our world that perhaps the.
+[163:06] Speaker0: Mechanization that ai does, the automation of everything, of collecting all the different variables, understanding can sometimes lose, in the way that the mathematicization of the world can lose.
+[163:18] Speaker0: So what do you think is.
+[163:20] Speaker0: special about us humans.
+[163:22] Speaker1: I think it has to do with the way we interact with each other, that we are a social species.
+[163:28] Speaker1: We've evolved to live in groups to support each other.
+[163:34] Speaker1: To survive or fail as social units.
+[163:40] Speaker1: And that really colors everything about us.
+[163:44] Speaker1: In a way that i think can be mimicked.
+[163:48] Speaker1: But not truly replicated.
+[163:52] Speaker1: Now, maybe when you see ai's instantiated in bodies, when they have a physicality, they can.
+[164:02] Speaker1: They can be in the world in that same way, but as long as they're a little disembodied language and thought, i think it loses a lot of that humanity, that makes us human, but like that makes us alive.
+[164:19] Speaker1: And that makes us primates or mammals, i'm not sure how how far down it goes.
+[164:25] Speaker1: But that to me is the specialness.
+[164:28] Speaker1: You mentioned meaning, right?
+[164:30] Speaker1: I mean, fact that we need to find meaning in things, the fact that understanding is is is is not just a way to survive, but a way to thrive.
+[164:43] Speaker1: When i think about like maslow's hierarchy of needs, or you know some of the some of the the higher needs are are inherently human, and even though ais are are trained on us, right, they replicate our language.
+[164:58] Speaker1: They.
+[164:59] Speaker1: Act very human, because all of their training is human.
+[165:04] Speaker1: They do lack that socialness, and i think the answer is a hole in their training data.
+[165:12] Speaker1: So we think about ai training day, they are trained on the best of us, academic papers, fine literature, the best of humanity's writing.
+[165:22] Speaker1: They're also trained on reddit and fortune.
+[165:26] Speaker0: What are you saying?
+[165:26] Speaker1: What look at what's missing?
+[165:29] Speaker1: What's missing is every single face-to-face human interaction that happens in the world us at our most human with somebody face-to-face talking.
+[165:41] Speaker1: Ais have no visibility into that.
+[165:44] Speaker1: And i think that whole shows.
+[165:48] Speaker0: and it's hard to articulate into words where how that manifests itself.
+[165:52] Speaker1: It's really hard because ais are fantastic mimics.
+[165:56] Speaker1: They can mimic us like nobody's business.
+[166:00] Speaker0: Boy, i think humans are going to make it.
+[166:02] Speaker1: I know there's a lot of i'm i'm on team human.
+[166:05] Speaker0: security threats that we're facing of all different kinds and many of them you've articulated brilliantly throughout your life and there's going to be new interesting ones and nevertheless.
+[166:19] Speaker0: I have faith in us humans.
+[166:22] Speaker0: It's a huge honor that you would talk with me today.
+[166:24] Speaker0: Thank you so much for your work for writing a legendary book and many more after thank you for everything you've done.
+[166:35] Speaker0: For cryptography for security for computer science for our world and thank you for talking to bruce.
+[166:40] Speaker0: Thanks for having me.
+[166:42] Speaker0: Thanks for listening to this conversation with bruce schneier to support this podcast.
+[166:45] Speaker0: Please check out our sponsors in the description where you can also find links to contact me, ask questions, give feedback and so on.
+[166:52] Speaker0: And now let me leave you with some words from diffie and hellman in their classic 1976 paper that introduced public key cryptography to the world quote, we stand today.
+[167:05] Speaker0: On the brink of a revolution in cryptography.
+[167:10] Speaker0: And i can say the same thing about today at the end of 2026 looking into 2027 that we once again friends stand today on the brink of a revolution in cryptography.
+[167:24] Speaker0: Thank you for listening.
+[167:26] Speaker0: I hope to see you.
+[167:27] Speaker0: next time.
